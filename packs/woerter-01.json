@@ -1,0 +1,1871 @@
+{
+ "id": "woerter-01",
+ "title": "Die ersten 100 Wörter",
+ "description": "Grundwortschatz: die wichtigsten Verben, Nomen, Adjektive und kleinen Wörter für den Einstieg.",
+ "lessons": [
+  {
+   "id": "l-0001",
+   "title": "Erste Wörter",
+   "type": "words",
+   "order": 10,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0002",
+   "title": "Essen und Trinken",
+   "type": "words",
+   "order": 20,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0003",
+   "title": "Familie",
+   "type": "words",
+   "order": 30,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0004",
+   "title": "Wichtige Verben",
+   "type": "words",
+   "order": 40,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0005",
+   "title": "Zeit",
+   "type": "words",
+   "order": 50,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0006",
+   "title": "Wie ist es?",
+   "type": "words",
+   "order": 60,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0007",
+   "title": "Alltag und Stadt",
+   "type": "words",
+   "order": 70,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0008",
+   "title": "Können, wollen, müssen",
+   "type": "words",
+   "order": 80,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0009",
+   "title": "Mensch und Welt",
+   "type": "words",
+   "order": 90,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0010",
+   "title": "Kleine Wörter",
+   "type": "words",
+   "order": 100,
+   "chapter": "Grundwortschatz"
+  }
+ ],
+ "words": [
+  {
+   "id": "w-0297",
+   "it": "ciao",
+   "de": "hallo; tschüss",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ciao, Marco! Come stai?",
+     "de": "Hallo, Marco! Wie geht's dir?"
+    }
+   ],
+   "phrases": [],
+   "en": "hello, hi, what's up",
+   "rank": 297,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-0784",
+   "it": "grazie",
+   "de": "danke",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Grazie mille per il caffè.",
+     "de": "Vielen Dank für den Kaffee."
+    }
+   ],
+   "phrases": [],
+   "en": "thank you, thanks",
+   "rank": 784,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-1330",
+   "it": "prego",
+   "de": "bitte; gern geschehen",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Grazie! – Prego!",
+     "de": "Danke! – Gern geschehen!"
+    }
+   ],
+   "phrases": [],
+   "en": "you're welcome! yes, sure!",
+   "rank": 1330,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-1655",
+   "it": "sì",
+   "de": "ja",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sì, sono italiano.",
+     "de": "Ja, ich bin Italiener."
+    }
+   ],
+   "phrases": [],
+   "en": "yes",
+   "rank": 1655,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-1112",
+   "it": "no",
+   "de": "nein",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "it": "No, non ho tempo.",
+     "de": "Nein, ich habe keine Zeit."
+    }
+   ],
+   "phrases": [],
+   "en": "no, not",
+   "rank": 1112,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-0887",
+   "it": "io",
+   "de": "ich",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Io sono Anna.",
+     "de": "Ich bin Anna."
+    }
+   ],
+   "phrases": [],
+   "en": "I (1st sg. subj.)",
+   "rank": 887,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-1892",
+   "it": "tu",
+   "de": "du",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Tu sei di Roma?",
+     "de": "Bist du aus Rom?"
+    }
+   ],
+   "phrases": [],
+   "en": "you, thou (2nd sg. subj.)",
+   "rank": 1892,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-0620",
+   "it": "essere",
+   "de": "sein",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Voglio essere felice.",
+     "de": "Ich will glücklich sein."
+    }
+   ],
+   "phrases": [],
+   "en": "to be",
+   "rank": 620,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-0150",
+   "it": "avere",
+   "de": "haben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vorrei avere più tempo.",
+     "de": "Ich hätte gern mehr Zeit."
+    }
+   ],
+   "phrases": [],
+   "en": "to have [noun m.: the property]",
+   "rank": 150,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-0252",
+   "it": "casa",
+   "de": "das Haus; das Zuhause",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "case",
+   "examples": [
+    {
+     "it": "La casa è molto grande.",
+     "de": "Das Haus ist sehr groß."
+    },
+    {
+     "it": "Torno a casa.",
+     "de": "Ich gehe nach Hause."
+    }
+   ],
+   "phrases": [],
+   "en": "the house, home ⌂",
+   "rank": 252,
+   "lesson": "l-0001"
+  },
+  {
+   "id": "w-0565",
+   "it": "e",
+   "de": "und",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Pane e vino, per favore.",
+     "de": "Brot und Wein, bitte."
+    }
+   ],
+   "phrases": [],
+   "en": "and, &amp;, et.",
+   "rank": 565,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-0962",
+   "it": "ma",
+   "de": "aber",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È piccolo, ma bello.",
+     "de": "Es ist klein, aber schön."
+    }
+   ],
+   "phrases": [],
+   "en": "but",
+   "rank": 962,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-1116",
+   "it": "non",
+   "de": "nicht",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non capisco.",
+     "de": "Ich verstehe nicht."
+    }
+   ],
+   "phrases": [],
+   "en": "not, un-",
+   "rank": 1116,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-0020",
+   "it": "acqua",
+   "de": "das Wasser",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "acque",
+   "examples": [
+    {
+     "it": "Bevo acqua ogni giorno.",
+     "de": "Ich trinke jeden Tag Wasser."
+    }
+   ],
+   "phrases": [],
+   "en": "the water",
+   "rank": 20,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-1208",
+   "it": "pane",
+   "de": "das Brot",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "pani",
+   "examples": [
+    {
+     "it": "Il pane è fresco.",
+     "de": "Das Brot ist frisch."
+    }
+   ],
+   "phrases": [],
+   "en": "the bread, block",
+   "rank": 1208,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-1965",
+   "it": "vino",
+   "de": "der Wein",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "vini",
+   "examples": [
+    {
+     "it": "Un bicchiere di vino rosso, per favore.",
+     "de": "Ein Glas Rotwein, bitte."
+    }
+   ],
+   "phrases": [],
+   "en": "the wine",
+   "rank": 1965,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-0210",
+   "it": "caffè",
+   "de": "der Kaffee; das Café",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "caffè",
+   "examples": [
+    {
+     "it": "Prendo un caffè al bar.",
+     "de": "Ich trinke einen Kaffee in der Bar."
+    }
+   ],
+   "phrases": [],
+   "en": "the coffee, coffee shop, café",
+   "rank": 210,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-0981",
+   "it": "mangiare",
+   "de": "essen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Che cosa vuoi mangiare?",
+     "de": "Was möchtest du essen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to eat, consume",
+   "rank": 981,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-0181",
+   "it": "bere",
+   "de": "trinken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vuoi bere qualcosa?",
+     "de": "Möchtest du etwas trinken?"
+    }
+   ],
+   "phrases": [],
+   "en": "to drink",
+   "rank": 181,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-0204",
+   "it": "buono",
+   "de": "gut (Adjektiv); lecker",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questo vino è molto buono.",
+     "de": "Dieser Wein ist sehr gut."
+    }
+   ],
+   "phrases": [],
+   "en": "good, fair",
+   "rank": 204,
+   "lesson": "l-0002"
+  },
+  {
+   "id": "w-1914",
+   "it": "uomo",
+   "de": "der Mann; der Mensch",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "uomini",
+   "examples": [
+    {
+     "it": "È un uomo gentile.",
+     "de": "Er ist ein freundlicher Mann."
+    }
+   ],
+   "phrases": [],
+   "en": "the man ♂, male being, mankind",
+   "rank": 1914,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0549",
+   "it": "donna",
+   "de": "die Frau",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "donne",
+   "examples": [
+    {
+     "it": "La donna legge un libro.",
+     "de": "Die Frau liest ein Buch."
+    }
+   ],
+   "phrases": [],
+   "en": "the woman, wife",
+   "rank": 549,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0166",
+   "it": "bambino",
+   "de": "das Kind; der Junge",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "bambini",
+   "examples": [
+    {
+     "it": "Il bambino dorme.",
+     "de": "Das Kind schläft."
+    }
+   ],
+   "phrases": [],
+   "en": "the child, (young) boy, baby",
+   "rank": 166,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0644",
+   "it": "famiglia",
+   "de": "die Familie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "famiglie",
+   "examples": [
+    {
+     "it": "La mia famiglia è grande.",
+     "de": "Meine Familie ist groß."
+    }
+   ],
+   "phrases": [],
+   "en": "the family, household",
+   "rank": 644,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0965",
+   "it": "madre",
+   "de": "die Mutter",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "madri",
+   "examples": [
+    {
+     "it": "Mia madre lavora a Milano.",
+     "de": "Meine Mutter arbeitet in Mailand."
+    }
+   ],
+   "phrases": [],
+   "en": "the mother",
+   "rank": 965,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-1199",
+   "it": "padre",
+   "de": "der Vater",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "padri",
+   "examples": [
+    {
+     "it": "Mio padre si chiama Paolo.",
+     "de": "Mein Vater heißt Paolo."
+    }
+   ],
+   "phrases": [],
+   "en": "the father",
+   "rank": 1199,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0673",
+   "it": "figlio",
+   "de": "der Sohn",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "figli",
+   "examples": [
+    {
+     "it": "Ho un figlio di dieci anni.",
+     "de": "Ich habe einen zehnjährigen Sohn."
+    }
+   ],
+   "phrases": [],
+   "en": "the son, child",
+   "rank": 673,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0672",
+   "it": "figlia",
+   "de": "die Tochter",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "figlie",
+   "examples": [
+    {
+     "it": "La figlia di Maria studia a Bologna.",
+     "de": "Marias Tochter studiert in Bologna."
+    }
+   ],
+   "phrases": [],
+   "en": "the daughter, girl",
+   "rank": 672,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0717",
+   "it": "fratello",
+   "de": "der Bruder",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "fratelli",
+   "examples": [
+    {
+     "it": "Mio fratello ha vent'anni.",
+     "de": "Mein Bruder ist zwanzig Jahre alt."
+    }
+   ],
+   "phrases": [],
+   "en": "the brother, sibling",
+   "rank": 717,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-1708",
+   "it": "sorella",
+   "de": "die Schwester",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sorelle",
+   "examples": [
+    {
+     "it": "Hai una sorella?",
+     "de": "Hast du eine Schwester?"
+    }
+   ],
+   "phrases": [],
+   "en": "the sister, sibling",
+   "rank": 1708,
+   "lesson": "l-0003"
+  },
+  {
+   "id": "w-0073",
+   "it": "andare",
+   "de": "gehen; fahren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Domani voglio andare al mare.",
+     "de": "Morgen will ich ans Meer fahren."
+    }
+   ],
+   "phrases": [],
+   "en": "to go",
+   "rank": 73,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-1938",
+   "it": "venire",
+   "de": "kommen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vuoi venire con me?",
+     "de": "Willst du mit mir kommen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to come, arrive",
+   "rank": 1938,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-0649",
+   "it": "fare",
+   "de": "machen; tun",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Che cosa vuoi fare oggi?",
+     "de": "Was willst du heute machen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to do, act, make",
+   "rank": 649,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-0511",
+   "it": "dire",
+   "de": "sagen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo dire una cosa.",
+     "de": "Ich muss etwas sagen."
+    }
+   ],
+   "phrases": [],
+   "en": "to say, tell, mean",
+   "rank": 511,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-1756",
+   "it": "stare",
+   "de": "sein (Befinden); bleiben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Come stai? – Sto bene, grazie.",
+     "de": "Wie geht es dir? – Mir geht es gut, danke."
+    },
+    {
+     "it": "Oggi voglio stare a casa.",
+     "de": "Heute will ich zu Hause bleiben."
+    }
+   ],
+   "phrases": [],
+   "en": "to stay, remain, be, live, keep, stick",
+   "rank": 1756,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-1219",
+   "it": "parlare",
+   "de": "sprechen; reden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Puoi parlare più lentamente?",
+     "de": "Kannst du langsamer sprechen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to talk, speak",
+   "rank": 1219,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-0233",
+   "it": "capire",
+   "de": "verstehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non riesco a capire.",
+     "de": "Ich kann es nicht verstehen."
+    }
+   ],
+   "phrases": [],
+   "en": "to understand",
+   "rank": 233,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-0554",
+   "it": "dove",
+   "de": "wo",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Dove abiti?",
+     "de": "Wo wohnst du?"
+    }
+   ],
+   "phrases": [],
+   "en": "where",
+   "rank": 554,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-1411",
+   "it": "quando",
+   "de": "wann; als",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Quando parte il treno?",
+     "de": "Wann fährt der Zug ab?"
+    }
+   ],
+   "phrases": [],
+   "en": "when",
+   "rank": 1411,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-0334",
+   "it": "come",
+   "de": "wie",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Come ti chiami?",
+     "de": "Wie heißt du?"
+    }
+   ],
+   "phrases": [],
+   "en": "such, as, like, how",
+   "rank": 334,
+   "lesson": "l-0004"
+  },
+  {
+   "id": "w-0764",
+   "it": "giorno",
+   "de": "der Tag",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "giorni",
+   "examples": [
+    {
+     "it": "Lavoro otto ore al giorno.",
+     "de": "Ich arbeite acht Stunden am Tag."
+    }
+   ],
+   "phrases": [],
+   "en": "the day (mostly in the sense of a particular day (i.e. 24 hours) in the year)",
+   "rank": 764,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-1128",
+   "it": "notte",
+   "de": "die Nacht",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "notti",
+   "examples": [
+    {
+     "it": "Buona notte!",
+     "de": "Gute Nacht!"
+    }
+   ],
+   "phrases": [],
+   "en": "the night",
+   "rank": 1128,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-0079",
+   "it": "anno",
+   "de": "das Jahr",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "anni",
+   "examples": [
+    {
+     "it": "Ogni anno andiamo in Italia.",
+     "de": "Jedes Jahr fahren wir nach Italien."
+    }
+   ],
+   "phrases": [],
+   "en": "the year",
+   "rank": 79,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-1647",
+   "it": "settimana",
+   "de": "die Woche",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "settimane",
+   "examples": [
+    {
+     "it": "Ci vediamo la prossima settimana.",
+     "de": "Wir sehen uns nächste Woche."
+    }
+   ],
+   "phrases": [],
+   "en": "the week",
+   "rank": 1647,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-0998",
+   "it": "mattina",
+   "de": "der Morgen; der Vormittag",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "mattine",
+   "examples": [
+    {
+     "it": "La mattina bevo un caffè.",
+     "de": "Morgens trinke ich einen Kaffee."
+    }
+   ],
+   "phrases": [],
+   "en": "the morning",
+   "rank": 998,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-1636",
+   "it": "sera",
+   "de": "der Abend",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sere",
+   "examples": [
+    {
+     "it": "Ci vediamo questa sera.",
+     "de": "Wir sehen uns heute Abend."
+    }
+   ],
+   "phrases": [],
+   "en": "the evening",
+   "rank": 1636,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-1171",
+   "it": "ora",
+   "de": "die Stunde; die Uhrzeit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "ore",
+   "examples": [
+    {
+     "it": "Che ora è?",
+     "de": "Wie spät ist es?"
+    }
+   ],
+   "phrases": [],
+   "en": "the hour, time, blow, breeze",
+   "rank": 1171,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-1152",
+   "it": "oggi",
+   "de": "heute",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Oggi fa caldo.",
+     "de": "Heute ist es heiß."
+    }
+   ],
+   "phrases": [],
+   "en": "today",
+   "rank": 1152,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-0547",
+   "it": "domani",
+   "de": "morgen",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ci vediamo domani!",
+     "de": "Wir sehen uns morgen!"
+    }
+   ],
+   "phrases": [],
+   "en": "tomorrow",
+   "rank": 547,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-0802",
+   "it": "ieri",
+   "de": "gestern",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ieri sono andato al cinema.",
+     "de": "Gestern bin ich ins Kino gegangen."
+    }
+   ],
+   "phrases": [],
+   "en": "yesterday",
+   "rank": 802,
+   "lesson": "l-0005"
+  },
+  {
+   "id": "w-0781",
+   "it": "grande",
+   "de": "groß",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Roma è una città grande.",
+     "de": "Rom ist eine große Stadt."
+    }
+   ],
+   "phrases": [],
+   "en": "big, large, great",
+   "rank": 781,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-1283",
+   "it": "piccolo",
+   "de": "klein",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Abito in un piccolo paese.",
+     "de": "Ich wohne in einem kleinen Dorf."
+    }
+   ],
+   "phrases": [],
+   "en": "little, small",
+   "rank": 1283,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-0178",
+   "it": "bello",
+   "de": "schön",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Che bello!",
+     "de": "Wie schön!"
+    }
+   ],
+   "phrases": [],
+   "en": "nice, beautiful, handsome",
+   "rank": 178,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-1137",
+   "it": "nuovo",
+   "de": "neu",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questo libro è nuovo.",
+     "de": "Dieses Buch ist neu."
+    }
+   ],
+   "phrases": [],
+   "en": "new",
+   "rank": 1137,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-1931",
+   "it": "vecchio",
+   "de": "alt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il mio telefono è vecchio.",
+     "de": "Mein Handy ist alt."
+    }
+   ],
+   "phrases": [],
+   "en": "old, outworn, old-fashioned, mature, ripe",
+   "rank": 1931,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-0765",
+   "it": "giovane",
+   "de": "jung",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Lei è ancora giovane.",
+     "de": "Sie ist noch jung."
+    }
+   ],
+   "phrases": [],
+   "en": "young, youthful",
+   "rank": 765,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-0212",
+   "it": "caldo",
+   "de": "warm; heiß",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Oggi fa molto caldo.",
+     "de": "Heute ist es sehr heiß."
+    }
+   ],
+   "phrases": [],
+   "en": "warm, hot",
+   "rank": 212,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-0718",
+   "it": "freddo",
+   "de": "kalt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "In inverno fa freddo.",
+     "de": "Im Winter ist es kalt."
+    }
+   ],
+   "phrases": [],
+   "en": "cold",
+   "rank": 718,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-0659",
+   "it": "felice",
+   "de": "glücklich; froh",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sono molto felice.",
+     "de": "Ich bin sehr glücklich."
+    }
+   ],
+   "phrases": [],
+   "en": "happy, cheerful, content",
+   "rank": 659,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-1058",
+   "it": "molto",
+   "de": "sehr; viel",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Parli molto bene l'italiano.",
+     "de": "Du sprichst sehr gut Italienisch."
+    }
+   ],
+   "phrases": [],
+   "en": "much, very much, a lot, very, really, far, long",
+   "rank": 1058,
+   "lesson": "l-0006"
+  },
+  {
+   "id": "w-0937",
+   "it": "libro",
+   "de": "das Buch",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "libri",
+   "examples": [
+    {
+     "it": "Sto leggendo un libro interessante.",
+     "de": "Ich lese gerade ein interessantes Buch."
+    }
+   ],
+   "phrases": [],
+   "en": "the book",
+   "rank": 937,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-0912",
+   "it": "lavoro",
+   "de": "die Arbeit; der Job",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "lavori",
+   "examples": [
+    {
+     "it": "Cerco un nuovo lavoro.",
+     "de": "Ich suche eine neue Arbeit."
+    }
+   ],
+   "phrases": [],
+   "en": "the work, job",
+   "rank": 912,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-1602",
+   "it": "scuola",
+   "de": "die Schule",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "scuole",
+   "examples": [
+    {
+     "it": "I bambini vanno a scuola.",
+     "de": "Die Kinder gehen zur Schule."
+    }
+   ],
+   "phrases": [],
+   "en": "the school, class, lesson, grade",
+   "rank": 1602,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-1777",
+   "it": "studente",
+   "de": "der Student",
+   "pos": "noun",
+   "article": "lo",
+   "gender": "m",
+   "plural": "studenti",
+   "examples": [
+    {
+     "it": "Marco è uno studente.",
+     "de": "Marco ist Student."
+    }
+   ],
+   "phrases": [],
+   "en": "the student",
+   "rank": 1777,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-0910",
+   "it": "lavorare",
+   "de": "arbeiten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Domani devo lavorare.",
+     "de": "Morgen muss ich arbeiten."
+    }
+   ],
+   "phrases": [],
+   "en": "to work, run, operate, carve",
+   "rank": 910,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-0006",
+   "it": "abitare",
+   "de": "wohnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi piace abitare in centro.",
+     "de": "Ich wohne gern im Zentrum."
+    }
+   ],
+   "phrases": [],
+   "en": "to reside, live in, inhabit a place",
+   "rank": 6,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-0312",
+   "it": "città",
+   "de": "die Stadt",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "città",
+   "examples": [
+    {
+     "it": "Firenze è una città bellissima.",
+     "de": "Florenz ist eine wunderschöne Stadt."
+    }
+   ],
+   "phrases": [],
+   "en": "the town, city",
+   "rank": 312,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-1766",
+   "it": "strada",
+   "de": "die Straße",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "strade",
+   "examples": [
+    {
+     "it": "Attraversa la strada qui.",
+     "de": "Überquere die Straße hier."
+    }
+   ],
+   "phrases": [],
+   "en": "the road, street",
+   "rank": 1766,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-1307",
+   "it": "porta",
+   "de": "die Tür",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "porte",
+   "examples": [
+    {
+     "it": "Chiudi la porta, per favore.",
+     "de": "Mach bitte die Tür zu."
+    }
+   ],
+   "phrases": [],
+   "en": "the gate, door",
+   "rank": 1307,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-0964",
+   "it": "macchina",
+   "de": "das Auto",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "macchine",
+   "examples": [
+    {
+     "it": "Andiamo in macchina.",
+     "de": "Wir fahren mit dem Auto."
+    }
+   ],
+   "phrases": [],
+   "en": "the machine, car",
+   "rank": 964,
+   "lesson": "l-0007"
+  },
+  {
+   "id": "w-1318",
+   "it": "potere",
+   "de": "können; dürfen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Posso aiutarti?",
+     "de": "Kann ich dir helfen?"
+    }
+   ],
+   "phrases": [],
+   "en": "can, may, be able to",
+   "rank": 1318,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-1982",
+   "it": "volere",
+   "de": "wollen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Voglio un gelato.",
+     "de": "Ich will ein Eis."
+    }
+   ],
+   "phrases": [],
+   "en": "to want",
+   "rank": 1982,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-0555",
+   "it": "dovere",
+   "de": "müssen; sollen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo andare.",
+     "de": "Ich muss gehen."
+    }
+   ],
+   "phrases": [],
+   "en": "to have to, must, owe",
+   "rank": 555,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-1569",
+   "it": "sapere",
+   "de": "wissen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non lo so.",
+     "de": "Ich weiß es nicht."
+    }
+   ],
+   "phrases": [],
+   "en": "to know information, be able to, can, could (know how to)",
+   "rank": 1569,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-1932",
+   "it": "vedere",
+   "de": "sehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Voglio vedere il mare.",
+     "de": "Ich will das Meer sehen."
+    }
+   ],
+   "phrases": [],
+   "en": "to see, view, look at, find out, visit, grasp",
+   "rank": 1932,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-1332",
+   "it": "prendere",
+   "de": "nehmen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Prendo il treno delle otto.",
+     "de": "Ich nehme den Zug um acht."
+    }
+   ],
+   "phrases": [],
+   "en": "to take, catch",
+   "rank": 1332,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-0354",
+   "it": "comprare",
+   "de": "kaufen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo comprare il pane.",
+     "de": "Ich muss Brot kaufen."
+    }
+   ],
+   "phrases": [],
+   "en": "to buy, purchase",
+   "rank": 354,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-0097",
+   "it": "aprire",
+   "de": "öffnen; aufmachen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Puoi aprire la finestra?",
+     "de": "Kannst du das Fenster öffnen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to open, unlock, turn on",
+   "rank": 97,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-0552",
+   "it": "dormire",
+   "de": "schlafen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Stanotte non riesco a dormire.",
+     "de": "Heute Nacht kann ich nicht schlafen."
+    }
+   ],
+   "phrases": [],
+   "en": "to sleep",
+   "rank": 552,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-1886",
+   "it": "treno",
+   "de": "der Zug",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "treni",
+   "examples": [
+    {
+     "it": "Il treno è in ritardo.",
+     "de": "Der Zug hat Verspätung."
+    }
+   ],
+   "phrases": [],
+   "en": "the train",
+   "rank": 1886,
+   "lesson": "l-0008"
+  },
+  {
+   "id": "w-1828",
+   "it": "tempo",
+   "de": "die Zeit; das Wetter",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "tempi",
+   "examples": [
+    {
+     "it": "Non ho tempo.",
+     "de": "Ich habe keine Zeit."
+    },
+    {
+     "it": "Che tempo fa?",
+     "de": "Wie ist das Wetter?"
+    }
+   ],
+   "phrases": [],
+   "en": "the time, age, period, rythm, tense, weather",
+   "rank": 1828,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-0424",
+   "it": "cosa",
+   "de": "die Sache; das Ding",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cose",
+   "examples": [
+    {
+     "it": "Che cosa fai?",
+     "de": "Was machst du?"
+    }
+   ],
+   "phrases": [],
+   "en": "the thing, matter",
+   "rank": 424,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-0985",
+   "it": "mano",
+   "de": "die Hand",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "mani",
+   "examples": [
+    {
+     "it": "Dammi la mano.",
+     "de": "Gib mir die Hand."
+    }
+   ],
+   "phrases": [],
+   "en": "the hand [f.!]",
+   "rank": 985,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-1143",
+   "it": "occhio",
+   "de": "das Auge",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "occhi",
+   "examples": [
+    {
+     "it": "Ho qualcosa nell'occhio.",
+     "de": "Ich habe etwas im Auge."
+    }
+   ],
+   "phrases": [],
+   "en": "the eye",
+   "rank": 1143,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-1114",
+   "it": "nome",
+   "de": "der Name",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "nomi",
+   "examples": [
+    {
+     "it": "Qual è il tuo nome?",
+     "de": "Wie ist dein Name?"
+    }
+   ],
+   "phrases": [],
+   "en": "the name, first name, noun, reputation",
+   "rank": 1114,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-1061",
+   "it": "mondo",
+   "de": "die Welt",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "mondi",
+   "examples": [
+    {
+     "it": "Voglio girare il mondo.",
+     "de": "Ich will um die Welt reisen."
+    }
+   ],
+   "phrases": [],
+   "en": "the world, people, society",
+   "rank": 1061,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-1973",
+   "it": "vita",
+   "de": "das Leben",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "vite",
+   "examples": [
+    {
+     "it": "La vita è bella.",
+     "de": "Das Leben ist schön."
+    }
+   ],
+   "phrases": [],
+   "en": "the life, living; waist (body part) [la convivenza]",
+   "rank": 1973,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-1359",
+   "it": "problema",
+   "de": "das Problem",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "problemi",
+   "examples": [
+    {
+     "it": "Nessun problema!",
+     "de": "Kein Problem!"
+    }
+   ],
+   "phrases": [],
+   "en": "the problem, trouble, issue [m.!]",
+   "rank": 1359,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-1996",
+   "it": "zio",
+   "de": "der Onkel",
+   "pos": "noun",
+   "article": "lo",
+   "gender": "m",
+   "plural": "zii",
+   "examples": [
+    {
+     "it": "Mio zio abita a Napoli.",
+     "de": "Mein Onkel wohnt in Neapel."
+    }
+   ],
+   "phrases": [],
+   "en": "the uncle, slang: dude",
+   "rank": 1996,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-0640",
+   "it": "facile",
+   "de": "leicht; einfach",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È facile!",
+     "de": "Das ist einfach!"
+    }
+   ],
+   "phrases": [],
+   "en": "easy, cosy, effortless",
+   "rank": 640,
+   "lesson": "l-0009"
+  },
+  {
+   "id": "w-0502",
+   "it": "difficile",
+   "de": "schwierig; schwer",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questa domanda è difficile.",
+     "de": "Diese Frage ist schwierig."
+    }
+   ],
+   "phrases": [],
+   "en": "hard, difficult",
+   "rank": 502,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-0071",
+   "it": "anche",
+   "de": "auch",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Parlo anche tedesco.",
+     "de": "Ich spreche auch Deutsch."
+    }
+   ],
+   "phrases": [],
+   "en": "even, also, too, as well, besides",
+   "rank": 71,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-1138",
+   "it": "o",
+   "de": "oder",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vuoi tè o caffè?",
+     "de": "Möchtest du Tee oder Kaffee?"
+    }
+   ],
+   "phrases": [],
+   "en": "or",
+   "rank": 1138,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-0179",
+   "it": "bene",
+   "de": "gut (Adverb)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sto bene, grazie.",
+     "de": "Mir geht es gut, danke."
+    }
+   ],
+   "phrases": [],
+   "en": "well, nicely",
+   "rank": 179,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-1627",
+   "it": "sempre",
+   "de": "immer",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Arriva sempre in ritardo.",
+     "de": "Er kommt immer zu spät."
+    }
+   ],
+   "phrases": [],
+   "en": "always, still",
+   "rank": 1627,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-0972",
+   "it": "mai",
+   "de": "nie; jemals",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non ho mai visto Venezia.",
+     "de": "Ich habe Venedig nie gesehen."
+    }
+   ],
+   "phrases": [],
+   "en": "never, ever, always",
+   "rank": 972,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-1422",
+   "it": "qui",
+   "de": "hier",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Abito qui da due anni.",
+     "de": "Ich wohne seit zwei Jahren hier."
+    }
+   ],
+   "phrases": [],
+   "en": "here",
+   "rank": 1422,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-0026",
+   "it": "adesso",
+   "de": "jetzt",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Adesso non ho tempo.",
+     "de": "Jetzt habe ich keine Zeit."
+    }
+   ],
+   "phrases": [],
+   "en": "now",
+   "rank": 26,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-1248",
+   "it": "perché",
+   "de": "warum; weil",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Perché non vieni?",
+     "de": "Warum kommst du nicht?"
+    }
+   ],
+   "phrases": [],
+   "en": "why, because",
+   "rank": 1248,
+   "lesson": "l-0010"
+  },
+  {
+   "id": "w-0282",
+   "it": "chi",
+   "de": "wer",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Chi è?",
+     "de": "Wer ist da?"
+    }
+   ],
+   "phrases": [],
+   "en": "who, whom, whoever",
+   "rank": 282,
+   "lesson": "l-0010"
+  }
+ ]
+}
