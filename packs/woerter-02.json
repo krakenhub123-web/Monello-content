@@ -1,0 +1,9359 @@
+{
+ "id": "woerter-02",
+ "title": "Grundwortschatz 2",
+ "description": "500 weitere Wörter aus den 2000 häufigsten: Alltag, Gefühle, Arbeit, Stadt und viele wichtige Verben.",
+ "lessons": [
+  {
+   "id": "l-0011",
+   "title": "Grundwortschatz 2 · Teil 1",
+   "type": "words",
+   "order": 110,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0012",
+   "title": "Grundwortschatz 2 · Teil 2",
+   "type": "words",
+   "order": 120,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0013",
+   "title": "Grundwortschatz 2 · Teil 3",
+   "type": "words",
+   "order": 130,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0014",
+   "title": "Grundwortschatz 2 · Teil 4",
+   "type": "words",
+   "order": 140,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0015",
+   "title": "Grundwortschatz 2 · Teil 5",
+   "type": "words",
+   "order": 150,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0016",
+   "title": "Grundwortschatz 2 · Teil 6",
+   "type": "words",
+   "order": 160,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0017",
+   "title": "Grundwortschatz 2 · Teil 7",
+   "type": "words",
+   "order": 170,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0018",
+   "title": "Grundwortschatz 2 · Teil 8",
+   "type": "words",
+   "order": 180,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0019",
+   "title": "Grundwortschatz 2 · Teil 9",
+   "type": "words",
+   "order": 190,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0020",
+   "title": "Grundwortschatz 2 · Teil 10",
+   "type": "words",
+   "order": 200,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0021",
+   "title": "Grundwortschatz 2 · Teil 11",
+   "type": "words",
+   "order": 210,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0022",
+   "title": "Grundwortschatz 2 · Teil 12",
+   "type": "words",
+   "order": 220,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0023",
+   "title": "Grundwortschatz 2 · Teil 13",
+   "type": "words",
+   "order": 230,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0024",
+   "title": "Grundwortschatz 2 · Teil 14",
+   "type": "words",
+   "order": 240,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0025",
+   "title": "Grundwortschatz 2 · Teil 15",
+   "type": "words",
+   "order": 250,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0026",
+   "title": "Grundwortschatz 2 · Teil 16",
+   "type": "words",
+   "order": 260,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0027",
+   "title": "Grundwortschatz 2 · Teil 17",
+   "type": "words",
+   "order": 270,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0028",
+   "title": "Grundwortschatz 2 · Teil 18",
+   "type": "words",
+   "order": 280,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0029",
+   "title": "Grundwortschatz 2 · Teil 19",
+   "type": "words",
+   "order": 290,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0030",
+   "title": "Grundwortschatz 2 · Teil 20",
+   "type": "words",
+   "order": 300,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0031",
+   "title": "Grundwortschatz 2 · Teil 21",
+   "type": "words",
+   "order": 310,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0032",
+   "title": "Grundwortschatz 2 · Teil 22",
+   "type": "words",
+   "order": 320,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0033",
+   "title": "Grundwortschatz 2 · Teil 23",
+   "type": "words",
+   "order": 330,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0034",
+   "title": "Grundwortschatz 2 · Teil 24",
+   "type": "words",
+   "order": 340,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0035",
+   "title": "Grundwortschatz 2 · Teil 25",
+   "type": "words",
+   "order": 350,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0036",
+   "title": "Grundwortschatz 2 · Teil 26",
+   "type": "words",
+   "order": 360,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0037",
+   "title": "Grundwortschatz 2 · Teil 27",
+   "type": "words",
+   "order": 370,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0038",
+   "title": "Grundwortschatz 2 · Teil 28",
+   "type": "words",
+   "order": 380,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0039",
+   "title": "Grundwortschatz 2 · Teil 29",
+   "type": "words",
+   "order": 390,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0040",
+   "title": "Grundwortschatz 2 · Teil 30",
+   "type": "words",
+   "order": 400,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0041",
+   "title": "Grundwortschatz 2 · Teil 31",
+   "type": "words",
+   "order": 410,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0042",
+   "title": "Grundwortschatz 2 · Teil 32",
+   "type": "words",
+   "order": 420,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0043",
+   "title": "Grundwortschatz 2 · Teil 33",
+   "type": "words",
+   "order": 430,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0044",
+   "title": "Grundwortschatz 2 · Teil 34",
+   "type": "words",
+   "order": 440,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0045",
+   "title": "Grundwortschatz 2 · Teil 35",
+   "type": "words",
+   "order": 450,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0046",
+   "title": "Grundwortschatz 2 · Teil 36",
+   "type": "words",
+   "order": 460,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0047",
+   "title": "Grundwortschatz 2 · Teil 37",
+   "type": "words",
+   "order": 470,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0048",
+   "title": "Grundwortschatz 2 · Teil 38",
+   "type": "words",
+   "order": 480,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0049",
+   "title": "Grundwortschatz 2 · Teil 39",
+   "type": "words",
+   "order": 490,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0050",
+   "title": "Grundwortschatz 2 · Teil 40",
+   "type": "words",
+   "order": 500,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0051",
+   "title": "Grundwortschatz 2 · Teil 41",
+   "type": "words",
+   "order": 510,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0052",
+   "title": "Grundwortschatz 2 · Teil 42",
+   "type": "words",
+   "order": 520,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0053",
+   "title": "Grundwortschatz 2 · Teil 43",
+   "type": "words",
+   "order": 530,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0054",
+   "title": "Grundwortschatz 2 · Teil 44",
+   "type": "words",
+   "order": 540,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0055",
+   "title": "Grundwortschatz 2 · Teil 45",
+   "type": "words",
+   "order": 550,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0056",
+   "title": "Grundwortschatz 2 · Teil 46",
+   "type": "words",
+   "order": 560,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0057",
+   "title": "Grundwortschatz 2 · Teil 47",
+   "type": "words",
+   "order": 570,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0058",
+   "title": "Grundwortschatz 2 · Teil 48",
+   "type": "words",
+   "order": 580,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0059",
+   "title": "Grundwortschatz 2 · Teil 49",
+   "type": "words",
+   "order": 590,
+   "chapter": "Grundwortschatz"
+  },
+  {
+   "id": "l-0060",
+   "title": "Grundwortschatz 2 · Teil 50",
+   "type": "words",
+   "order": 600,
+   "chapter": "Grundwortschatz"
+  }
+ ],
+ "words": [
+  {
+   "id": "w-0261",
+   "it": "cattolico",
+   "de": "katholisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mia nonna è molto cattolica.",
+     "de": "Meine Großmutter ist sehr katholisch."
+    }
+   ],
+   "phrases": [],
+   "en": "Catholic",
+   "rank": 261,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-0693",
+   "it": "firmare",
+   "de": "unterschreiben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Deve firmare qui, per favore.",
+     "de": "Sie müssen bitte hier unterschreiben."
+    }
+   ],
+   "phrases": [],
+   "en": "to sign (a document)",
+   "rank": 693,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-1088",
+   "it": "natale",
+   "de": "das Weihnachtsfest; Weihnachten",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "natali",
+   "examples": [
+    {
+     "it": "Buon Natale a tutti!",
+     "de": "Frohe Weihnachten euch allen!"
+    }
+   ],
+   "phrases": [],
+   "en": "the birthday, birth, [il N...: Christmas]",
+   "rank": 1088,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-1107",
+   "it": "nervoso",
+   "de": "nervös; gereizt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Prima dell'esame sono sempre nervoso.",
+     "de": "Vor der Prüfung bin ich immer nervös."
+    }
+   ],
+   "phrases": [],
+   "en": "nervous, irritable, touchy, tense, unquiet",
+   "rank": 1107,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-1852",
+   "it": "ti",
+   "de": "dich; dir",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti amo.",
+     "de": "Ich liebe dich."
+    }
+   ],
+   "phrases": [],
+   "en": "you (2nd sg. compl.)",
+   "rank": 1852,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-0226",
+   "it": "cane",
+   "de": "der Hund",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "cani",
+   "examples": [
+    {
+     "it": "Il cane abbaia tutta la notte.",
+     "de": "Der Hund bellt die ganze Nacht."
+    }
+   ],
+   "phrases": [],
+   "en": "the dog, male dog ♂",
+   "rank": 226,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-1903",
+   "it": "ultimo",
+   "de": "letzter; neuester",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È l'ultimo treno per Roma.",
+     "de": "Das ist der letzte Zug nach Rom."
+    }
+   ],
+   "phrases": [],
+   "en": "last, recent, current",
+   "rank": 1903,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-0481",
+   "it": "destinare",
+   "de": "bestimmen; vorsehen (für)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questi soldi sono destinati alla scuola.",
+     "de": "Dieses Geld ist für die Schule bestimmt."
+    }
+   ],
+   "phrases": [],
+   "en": "to intend, mean, allocate",
+   "rank": 481,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-1926",
+   "it": "valore",
+   "de": "der Wert",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "valori",
+   "examples": [
+    {
+     "it": "Questo anello ha un grande valore.",
+     "de": "Dieser Ring hat einen großen Wert."
+    }
+   ],
+   "phrases": [],
+   "en": "the value, worth",
+   "rank": 1926,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-1303",
+   "it": "popolare",
+   "de": "bevölkern; bewohnen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Molti animali popolano questa foresta.",
+     "de": "Viele Tiere bevölkern diesen Wald."
+    }
+   ],
+   "phrases": [],
+   "en": "to populate, inhabit",
+   "rank": 1303,
+   "lesson": "l-0011"
+  },
+  {
+   "id": "w-1349",
+   "it": "prezzo",
+   "de": "der Preis",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "prezzi",
+   "examples": [
+    {
+     "it": "Il prezzo è troppo alto.",
+     "de": "Der Preis ist zu hoch."
+    }
+   ],
+   "phrases": [],
+   "en": "the price, cost, value, worth, fare, fee",
+   "rank": 1349,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1209",
+   "it": "pantalone",
+   "de": "die Hose",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "pantaloni",
+   "examples": [
+    {
+     "it": "Questi pantaloni sono troppo lunghi.",
+     "de": "Diese Hose ist zu lang."
+    }
+   ],
+   "phrases": [],
+   "en": "the trouser, the trouser suit (chiefly in the plural)",
+   "rank": 1209,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-0908",
+   "it": "latte",
+   "de": "die Milch",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "latti",
+   "examples": [
+    {
+     "it": "Vorrei un caffè con latte.",
+     "de": "Ich hätte gern einen Kaffee mit Milch."
+    }
+   ],
+   "phrases": [],
+   "en": "the milk",
+   "rank": 908,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1690",
+   "it": "sognare",
+   "de": "träumen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Stanotte ho sognato il mare.",
+     "de": "Heute Nacht habe ich vom Meer geträumt."
+    }
+   ],
+   "phrases": [],
+   "en": "to dream",
+   "rank": 1690,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1243",
+   "it": "pensare",
+   "de": "denken; meinen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Penso che tu abbia ragione.",
+     "de": "Ich denke, dass du recht hast."
+    }
+   ],
+   "phrases": [],
+   "en": "to think, realize",
+   "rank": 1243,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1189",
+   "it": "osservare",
+   "de": "beobachten; bemerken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi piace osservare le stelle.",
+     "de": "Ich beobachte gern die Sterne."
+    }
+   ],
+   "phrases": [],
+   "en": "to observe, remark",
+   "rank": 1189,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1815",
+   "it": "tecnica",
+   "de": "die Technik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tecniche",
+   "examples": [
+    {
+     "it": "La sua tecnica è perfetta.",
+     "de": "Seine Technik ist perfekt."
+    }
+   ],
+   "phrases": [],
+   "en": "the technique, technology, skill",
+   "rank": 1815,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1577",
+   "it": "scaricare",
+   "de": "herunterladen; abladen; entladen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo scaricare l'app.",
+     "de": "Ich muss die App herunterladen."
+    }
+   ],
+   "phrases": [],
+   "en": "to unload, discharge, empty, download, dump, dispose, vent, release",
+   "rank": 1577,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1676",
+   "it": "sistema",
+   "de": "das System",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "sistemi",
+   "examples": [
+    {
+     "it": "Il sistema non funziona.",
+     "de": "Das System funktioniert nicht."
+    }
+   ],
+   "phrases": [],
+   "en": "the system, method, process",
+   "rank": 1676,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1659",
+   "it": "sicuramente",
+   "de": "sicher; bestimmt",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Domani sicuramente pioverà.",
+     "de": "Morgen wird es bestimmt regnen."
+    }
+   ],
+   "phrases": [],
+   "en": "surely, definitely, certainly",
+   "rank": 1659,
+   "lesson": "l-0012"
+  },
+  {
+   "id": "w-1064",
+   "it": "monte",
+   "de": "der Berg",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "monti",
+   "examples": [
+    {
+     "it": "Il monte Bianco è molto alto.",
+     "de": "Der Mont Blanc ist sehr hoch."
+    }
+   ],
+   "phrases": [],
+   "en": "the mountain, mount, heap, pile",
+   "rank": 1064,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-1620",
+   "it": "seguente",
+   "de": "folgend; nächster",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il giorno seguente siamo partiti.",
+     "de": "Am folgenden Tag sind wir abgereist."
+    }
+   ],
+   "phrases": [],
+   "en": "following, next, subsequent, succeeding",
+   "rank": 1620,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-1669",
+   "it": "simbolo",
+   "de": "das Symbol; das Zeichen",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "simboli",
+   "examples": [
+    {
+     "it": "La colomba è il simbolo della pace.",
+     "de": "Die Taube ist das Symbol des Friedens."
+    }
+   ],
+   "phrases": [],
+   "en": "the symbol, sign, emblem, icon",
+   "rank": 1669,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-1273",
+   "it": "piacere",
+   "de": "gefallen; mögen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi piace la pizza.",
+     "de": "Ich mag Pizza."
+    }
+   ],
+   "phrases": [],
+   "en": "to like",
+   "rank": 1273,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-0953",
+   "it": "lotta",
+   "de": "der Kampf",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "lotte",
+   "examples": [
+    {
+     "it": "La lotta contro la povertà è difficile.",
+     "de": "Der Kampf gegen die Armut ist schwierig."
+    }
+   ],
+   "phrases": [],
+   "en": "the fight, struggle",
+   "rank": 953,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-0517",
+   "it": "diritto",
+   "de": "das Recht",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "diritti",
+   "examples": [
+    {
+     "it": "Tutti hanno diritto all'istruzione.",
+     "de": "Alle haben ein Recht auf Bildung."
+    }
+   ],
+   "phrases": [],
+   "en": "the law, right, directive",
+   "rank": 517,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-0007",
+   "it": "abito",
+   "de": "das Kleid; der Anzug",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "abiti",
+   "examples": [
+    {
+     "it": "Ha comprato un abito nuovo per la festa.",
+     "de": "Sie hat ein neues Kleid für das Fest gekauft."
+    }
+   ],
+   "phrases": [],
+   "en": "the dress, suit",
+   "rank": 7,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-1334",
+   "it": "preparare",
+   "de": "vorbereiten; zubereiten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo preparare la cena.",
+     "de": "Ich muss das Abendessen zubereiten."
+    }
+   ],
+   "phrases": [],
+   "en": "to prepare, make ready, get ready, arrange, coach, train",
+   "rank": 1334,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-0175",
+   "it": "battere",
+   "de": "schlagen; besiegen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il mio cuore batte forte.",
+     "de": "Mein Herz schlägt schnell."
+    }
+   ],
+   "phrases": [],
+   "en": "to beat, batter, pound, hit, defeat",
+   "rank": 175,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-0243",
+   "it": "carcere",
+   "de": "das Gefängnis",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "carceri",
+   "examples": [
+    {
+     "it": "È stato tre anni in carcere.",
+     "de": "Er war drei Jahre im Gefängnis."
+    }
+   ],
+   "phrases": [],
+   "en": "the jail, prison, imprisonment",
+   "rank": 243,
+   "lesson": "l-0013"
+  },
+  {
+   "id": "w-0621",
+   "it": "essere",
+   "de": "das Wesen; das Sein",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "esseri",
+   "examples": [
+    {
+     "it": "L'uomo è un essere sociale.",
+     "de": "Der Mensch ist ein soziales Wesen."
+    }
+   ],
+   "phrases": [],
+   "en": "the being, state of existence",
+   "rank": 621,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-1760",
+   "it": "stella",
+   "de": "der Stern",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "stelle",
+   "examples": [
+    {
+     "it": "Stasera si vedono tante stelle.",
+     "de": "Heute Abend sieht man viele Sterne."
+    }
+   ],
+   "phrases": [],
+   "en": "the star",
+   "rank": 1760,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-0216",
+   "it": "cambio",
+   "de": "der Wechsel; der Umtausch; die Gangschaltung",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "cambi",
+   "examples": [
+    {
+     "it": "Qual è il cambio oggi?",
+     "de": "Wie ist der Wechselkurs heute?"
+    }
+   ],
+   "phrases": [],
+   "en": "the exchange, change, gear",
+   "rank": 216,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-0974",
+   "it": "malattia",
+   "de": "die Krankheit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "malattie",
+   "examples": [
+    {
+     "it": "È una malattia molto rara.",
+     "de": "Das ist eine sehr seltene Krankheit."
+    }
+   ],
+   "phrases": [],
+   "en": "the illness, disease",
+   "rank": 974,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-0027",
+   "it": "adolescente",
+   "de": "der Jugendliche; die Jugendliche",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "adolescenti",
+   "examples": [
+    {
+     "it": "Mio figlio è un adolescente.",
+     "de": "Mein Sohn ist ein Jugendlicher."
+    }
+   ],
+   "phrases": [],
+   "en": "the adolescent, teen, teenager",
+   "rank": 27,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-1755",
+   "it": "stanza",
+   "de": "das Zimmer; der Raum",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "stanze",
+   "examples": [
+    {
+     "it": "La mia stanza è piccola.",
+     "de": "Mein Zimmer ist klein."
+    }
+   ],
+   "phrases": [],
+   "en": "the room",
+   "rank": 1755,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-1918",
+   "it": "uscire",
+   "de": "hinausgehen; ausgehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Stasera voglio uscire con gli amici.",
+     "de": "Heute Abend will ich mit Freunden ausgehen."
+    }
+   ],
+   "phrases": [],
+   "en": "to go out, leave, exit, get off, disappear, descend, spring (from)",
+   "rank": 1918,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-1483",
+   "it": "richiamare",
+   "de": "zurückrufen; erinnern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "La richiamo più tardi.",
+     "de": "Ich rufe Sie später zurück."
+    }
+   ],
+   "phrases": [],
+   "en": "to recall, call again/ back, remind, attract",
+   "rank": 1483,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-1063",
+   "it": "montagna",
+   "de": "der Berg; das Gebirge",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "montagne",
+   "examples": [
+    {
+     "it": "D'estate andiamo in montagna.",
+     "de": "Im Sommer fahren wir in die Berge."
+    }
+   ],
+   "phrases": [],
+   "en": "the mountain",
+   "rank": 1063,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-1471",
+   "it": "repubblica",
+   "de": "die Republik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "repubbliche",
+   "examples": [
+    {
+     "it": "L'Italia è una repubblica.",
+     "de": "Italien ist eine Republik."
+    }
+   ],
+   "phrases": [],
+   "en": "the republic",
+   "rank": 1471,
+   "lesson": "l-0014"
+  },
+  {
+   "id": "w-0682",
+   "it": "finalmente",
+   "de": "endlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Finalmente sei arrivato!",
+     "de": "Endlich bist du da!"
+    }
+   ],
+   "phrases": [],
+   "en": "at last, finally, lastly",
+   "rank": 682,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-0454",
+   "it": "curioso",
+   "de": "neugierig; merkwürdig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sono curioso di sapere la verità.",
+     "de": "Ich bin neugierig, die Wahrheit zu erfahren."
+    }
+   ],
+   "phrases": [],
+   "en": "curious, inquisitive",
+   "rank": 454,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-0859",
+   "it": "insistere",
+   "de": "bestehen (auf); darauf bestehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Se insisti, vengo con te.",
+     "de": "Wenn du darauf bestehst, komme ich mit."
+    }
+   ],
+   "phrases": [],
+   "en": "to insist (on), persist (in)",
+   "rank": 859,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-0541",
+   "it": "dodici",
+   "de": "zwölf",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mio figlio ha dodici anni.",
+     "de": "Mein Sohn ist zwölf Jahre alt."
+    }
+   ],
+   "phrases": [],
+   "en": "twelve, 12, XII",
+   "rank": 541,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-0753",
+   "it": "giallo",
+   "de": "gelb",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ho comprato una giacca gialla.",
+     "de": "Ich habe eine gelbe Jacke gekauft."
+    }
+   ],
+   "phrases": [],
+   "en": "yellow [noun m.: the color yellow, detective story]",
+   "rank": 753,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-0773",
+   "it": "giungere",
+   "de": "ankommen; gelangen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Siamo giunti a Roma di sera.",
+     "de": "Wir sind am Abend in Rom angekommen."
+    }
+   ],
+   "phrases": [],
+   "en": "to arrive, reach, join, put together",
+   "rank": 773,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-1735",
+   "it": "sperare",
+   "de": "hoffen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Spero di vederti presto.",
+     "de": "Ich hoffe, dich bald zu sehen."
+    }
+   ],
+   "phrases": [],
+   "en": "to hope",
+   "rank": 1735,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-0816",
+   "it": "importante",
+   "de": "wichtig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questa riunione è molto importante.",
+     "de": "Diese Besprechung ist sehr wichtig."
+    }
+   ],
+   "phrases": [],
+   "en": "important",
+   "rank": 816,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-1609",
+   "it": "secondo",
+   "de": "die Sekunde; der Hauptgang",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "secondi",
+   "examples": [
+    {
+     "it": "Aspetta un secondo!",
+     "de": "Warte eine Sekunde!"
+    }
+   ],
+   "phrases": [],
+   "en": "the second (unit of time), latter, II.",
+   "rank": 1609,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-1110",
+   "it": "niente",
+   "de": "nichts",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non ho capito niente.",
+     "de": "Ich habe nichts verstanden."
+    }
+   ],
+   "phrases": [],
+   "en": "nothing, anything",
+   "rank": 1110,
+   "lesson": "l-0015"
+  },
+  {
+   "id": "w-1384",
+   "it": "proteggere",
+   "de": "schützen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devi proteggere la pelle dal sole.",
+     "de": "Du musst die Haut vor der Sonne schützen."
+    }
+   ],
+   "phrases": [],
+   "en": "to protect",
+   "rank": 1384,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-0165",
+   "it": "bambina",
+   "de": "das Mädchen; das Kind",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "bambine",
+   "examples": [
+    {
+     "it": "La bambina gioca in giardino.",
+     "de": "Das Mädchen spielt im Garten."
+    }
+   ],
+   "phrases": [],
+   "en": "the girl, \"babe\"",
+   "rank": 165,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-0738",
+   "it": "gatto",
+   "de": "die Katze; der Kater",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "gatti",
+   "examples": [
+    {
+     "it": "Il gatto dorme sul divano.",
+     "de": "Die Katze schläft auf dem Sofa."
+    }
+   ],
+   "phrases": [],
+   "en": "the cat, tom, tomcat",
+   "rank": 738,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-0196",
+   "it": "brano",
+   "de": "das Stück; der Abschnitt; der Song",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "brani",
+   "examples": [
+    {
+     "it": "Questo brano è bellissimo.",
+     "de": "Dieses Stück ist wunderschön."
+    }
+   ],
+   "phrases": [],
+   "en": "the piece, slip, rag, particle, passage (of text), track (music)",
+   "rank": 196,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-1211",
+   "it": "papà",
+   "de": "der Papa",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "papà",
+   "examples": [
+    {
+     "it": "Il mio papà fa il medico.",
+     "de": "Mein Papa ist Arzt."
+    }
+   ],
+   "phrases": [],
+   "en": "dad, papa",
+   "rank": 1211,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-1168",
+   "it": "opporre",
+   "de": "entgegensetzen; einwenden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non ha opposto resistenza.",
+     "de": "Er hat keinen Widerstand geleistet."
+    }
+   ],
+   "phrases": [],
+   "en": "to put forward, oppose, counter",
+   "rank": 1168,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-0631",
+   "it": "evento",
+   "de": "das Ereignis; die Veranstaltung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "eventi",
+   "examples": [
+    {
+     "it": "È stato un evento importante.",
+     "de": "Es war ein wichtiges Ereignis."
+    }
+   ],
+   "phrases": [],
+   "en": "the event",
+   "rank": 631,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-0622",
+   "it": "essi",
+   "de": "sie (Plural)",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Essi vivono in campagna.",
+     "de": "Sie leben auf dem Land."
+    }
+   ],
+   "phrases": [],
+   "en": "they (3rd m. pl. subj.), them (m. pl)",
+   "rank": 622,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-0992",
+   "it": "maschio",
+   "de": "der Junge; das Männchen",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "maschi",
+   "examples": [
+    {
+     "it": "Hanno due figli: un maschio e una femmina.",
+     "de": "Sie haben zwei Kinder: einen Jungen und ein Mädchen."
+    }
+   ],
+   "phrases": [],
+   "en": "the male, boy, man, son ♂",
+   "rank": 992,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-0308",
+   "it": "circa",
+   "de": "ungefähr; etwa",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ci vogliono circa due ore.",
+     "de": "Es dauert ungefähr zwei Stunden."
+    }
+   ],
+   "phrases": [],
+   "en": "regarding, concerning [adverb: about, approximately]",
+   "rank": 308,
+   "lesson": "l-0016"
+  },
+  {
+   "id": "w-1887",
+   "it": "trenta",
+   "de": "dreißig",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ho trenta anni.",
+     "de": "Ich bin dreißig Jahre alt."
+    }
+   ],
+   "phrases": [],
+   "en": "thirty, 30, XXX",
+   "rank": 1887,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-1398",
+   "it": "pure",
+   "de": "auch; ruhig (Aufforderung)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Entra pure!",
+     "de": "Komm ruhig herein!"
+    }
+   ],
+   "phrases": [],
+   "en": "too, also, as well, well, surely, by all means, if you like",
+   "rank": 1398,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-1521",
+   "it": "rispetto",
+   "de": "der Respekt; die Achtung",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "rispetti",
+   "examples": [
+    {
+     "it": "Bisogna avere rispetto per gli anziani.",
+     "de": "Man muss Respekt vor älteren Menschen haben."
+    }
+   ],
+   "phrases": [],
+   "en": "the respect, deference",
+   "rank": 1521,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-1547",
+   "it": "rosa",
+   "de": "die Rose",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "rose",
+   "examples": [
+    {
+     "it": "Le ha regalato una rosa rossa.",
+     "de": "Er hat ihr eine rote Rose geschenkt."
+    }
+   ],
+   "phrases": [],
+   "en": "the rose [the flower, not the color]",
+   "rank": 1547,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-1254",
+   "it": "perfettamente",
+   "de": "perfekt; vollkommen",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Parla perfettamente l'inglese.",
+     "de": "Sie spricht perfekt Englisch."
+    }
+   ],
+   "phrases": [],
+   "en": "perfectly",
+   "rank": 1254,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-0669",
+   "it": "fianco",
+   "de": "die Seite; die Hüfte",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "fianchi",
+   "examples": [
+    {
+     "it": "Mi fa male il fianco.",
+     "de": "Mir tut die Seite weh."
+    }
+   ],
+   "phrases": [],
+   "en": "the flank (side)",
+   "rank": 669,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-0054",
+   "it": "altrettanto",
+   "de": "ebenso; gleichfalls",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Buon appetito! – Grazie, altrettanto!",
+     "de": "Guten Appetit! – Danke, gleichfalls!"
+    }
+   ],
+   "phrases": [],
+   "en": "as much",
+   "rank": 54,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-1826",
+   "it": "temere",
+   "de": "fürchten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Temo che sia troppo tardi.",
+     "de": "Ich fürchte, dass es zu spät ist."
+    }
+   ],
+   "phrases": [],
+   "en": "to fear, beware",
+   "rank": 1826,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-1535",
+   "it": "riunire",
+   "de": "versammeln; wiedervereinen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vogliamo riunire tutta la famiglia.",
+     "de": "Wir wollen die ganze Familie versammeln."
+    }
+   ],
+   "phrases": [],
+   "en": "to reunite, put together, gather together, convene",
+   "rank": 1535,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-0800",
+   "it": "identità",
+   "de": "die Identität",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "identità",
+   "examples": [
+    {
+     "it": "Mi serve la carta d'identità.",
+     "de": "Ich brauche den Personalausweis."
+    }
+   ],
+   "phrases": [],
+   "en": "the identity",
+   "rank": 800,
+   "lesson": "l-0017"
+  },
+  {
+   "id": "w-0789",
+   "it": "gruppo",
+   "de": "die Gruppe",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "gruppi",
+   "examples": [
+    {
+     "it": "Viaggiamo in gruppo.",
+     "de": "Wir reisen in der Gruppe."
+    }
+   ],
+   "phrases": [],
+   "en": "the group, cluster, party, team, pack, band",
+   "rank": 789,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-1001",
+   "it": "me",
+   "de": "mich; mir (betont)",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vieni con me?",
+     "de": "Kommst du mit mir?"
+    }
+   ],
+   "phrases": [],
+   "en": "to me (1st sg. compl.)",
+   "rank": 1001,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-0198",
+   "it": "breve",
+   "de": "kurz",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha fatto un breve discorso.",
+     "de": "Er hat eine kurze Rede gehalten."
+    }
+   ],
+   "phrases": [],
+   "en": "brief, short",
+   "rank": 198,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-0862",
+   "it": "intelligente",
+   "de": "intelligent; klug",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È una ragazza molto intelligente.",
+     "de": "Sie ist ein sehr kluges Mädchen."
+    }
+   ],
+   "phrases": [],
+   "en": "intelligent, clever, bright, smart",
+   "rank": 862,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-1271",
+   "it": "petto",
+   "de": "die Brust",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "petti",
+   "examples": [
+    {
+     "it": "Ho un dolore al petto.",
+     "de": "Ich habe Schmerzen in der Brust."
+    }
+   ],
+   "phrases": [],
+   "en": "the chest, chicken breast",
+   "rank": 1271,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-1204",
+   "it": "pagina",
+   "de": "die Seite (Buch)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "pagine",
+   "examples": [
+    {
+     "it": "Aprite il libro a pagina dieci.",
+     "de": "Schlagt das Buch auf Seite zehn auf."
+    }
+   ],
+   "phrases": [],
+   "en": "the page",
+   "rank": 1204,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-1079",
+   "it": "museo",
+   "de": "das Museum",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "musei",
+   "examples": [
+    {
+     "it": "Domenica andiamo al museo.",
+     "de": "Am Sonntag gehen wir ins Museum."
+    }
+   ],
+   "phrases": [],
+   "en": "the museum",
+   "rank": 1079,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-1867",
+   "it": "tradurre",
+   "de": "übersetzen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Puoi tradurre questa frase?",
+     "de": "Kannst du diesen Satz übersetzen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to translate, transfer",
+   "rank": 1867,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-0256",
+   "it": "cassa",
+   "de": "die Kasse; die Kiste",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "casse",
+   "examples": [
+    {
+     "it": "Si paga alla cassa.",
+     "de": "Man zahlt an der Kasse."
+    }
+   ],
+   "phrases": [],
+   "en": "the crate, trunk, case, cash register, cash desk, fund (of money)",
+   "rank": 256,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-0920",
+   "it": "leggero",
+   "de": "leicht",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questa valigia è leggera.",
+     "de": "Dieser Koffer ist leicht."
+    }
+   ],
+   "phrases": [],
+   "en": "light, slight, thin",
+   "rank": 920,
+   "lesson": "l-0018"
+  },
+  {
+   "id": "w-1096",
+   "it": "ne",
+   "de": "davon; darüber",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Quanti anni hai? – Ne ho venti.",
+     "de": "Wie alt bist du? – Ich bin zwanzig."
+    }
+   ],
+   "phrases": [],
+   "en": "of it, of them",
+   "rank": 1096,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1730",
+   "it": "specie",
+   "de": "die Art; die Sorte",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "specie",
+   "examples": [
+    {
+     "it": "È una specie di farfalla molto rara.",
+     "de": "Das ist eine sehr seltene Schmetterlingsart."
+    }
+   ],
+   "phrases": [],
+   "en": "the kind, type, sort, species [adv.: especially, particularly]",
+   "rank": 1730,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1618",
+   "it": "segreto",
+   "de": "das Geheimnis",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "segreti",
+   "examples": [
+    {
+     "it": "Ti dico un segreto.",
+     "de": "Ich verrate dir ein Geheimnis."
+    }
+   ],
+   "phrases": [],
+   "en": "the secret",
+   "rank": 1618,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1866",
+   "it": "tradizione",
+   "de": "die Tradition",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tradizioni",
+   "examples": [
+    {
+     "it": "È una vecchia tradizione italiana.",
+     "de": "Das ist eine alte italienische Tradition."
+    }
+   ],
+   "phrases": [],
+   "en": "the tradition, custom, use, heritage",
+   "rank": 1866,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1302",
+   "it": "ponte",
+   "de": "die Brücke",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "ponti",
+   "examples": [
+    {
+     "it": "Il ponte è chiuso.",
+     "de": "Die Brücke ist gesperrt."
+    }
+   ],
+   "phrases": [],
+   "en": "the bridge",
+   "rank": 1302,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1883",
+   "it": "trattenere",
+   "de": "zurückhalten; festhalten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non riesco a trattenere le lacrime.",
+     "de": "Ich kann die Tränen nicht zurückhalten."
+    }
+   ],
+   "phrases": [],
+   "en": "to hold (back), keep (back), restrain, catch, withhold, harness",
+   "rank": 1883,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1975",
+   "it": "vittoria",
+   "de": "der Sieg",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "vittorie",
+   "examples": [
+    {
+     "it": "È stata una vittoria importante.",
+     "de": "Es war ein wichtiger Sieg."
+    }
+   ],
+   "phrases": [],
+   "en": "the victory",
+   "rank": 1975,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-0861",
+   "it": "intanto",
+   "de": "inzwischen; währenddessen",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Intanto io preparo il caffè.",
+     "de": "Inzwischen mache ich den Kaffee."
+    }
+   ],
+   "phrases": [],
+   "en": "in the meantime, (in the) meanwhile, while, anyhow, but",
+   "rank": 861,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1139",
+   "it": "obbligare",
+   "de": "zwingen; verpflichten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Nessuno ti obbliga a venire.",
+     "de": "Niemand zwingt dich zu kommen."
+    }
+   ],
+   "phrases": [],
+   "en": "to oblige",
+   "rank": 1139,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-0560",
+   "it": "dunque",
+   "de": "also; folglich",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Dunque, cosa facciamo?",
+     "de": "Also, was machen wir?"
+    }
+   ],
+   "phrases": [],
+   "en": "then, afterwards, hence, therefore, thus",
+   "rank": 560,
+   "lesson": "l-0019"
+  },
+  {
+   "id": "w-1819",
+   "it": "telefonare",
+   "de": "telefonieren; anrufen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo telefonare a mia madre.",
+     "de": "Ich muss meine Mutter anrufen."
+    }
+   ],
+   "phrases": [],
+   "en": "to telephone, make a phone call",
+   "rank": 1819,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-0907",
+   "it": "lato",
+   "de": "die Seite",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "lati",
+   "examples": [
+    {
+     "it": "Abito dall'altro lato della strada.",
+     "de": "Ich wohne auf der anderen Straßenseite."
+    }
+   ],
+   "phrases": [],
+   "en": "the side",
+   "rank": 907,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-1226",
+   "it": "partire",
+   "de": "abfahren; abreisen; losfahren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Domani partiamo per la Sicilia.",
+     "de": "Morgen fahren wir nach Sizilien."
+    }
+   ],
+   "phrases": [],
+   "en": "to leave, depart; start",
+   "rank": 1226,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-1038",
+   "it": "militare",
+   "de": "der Soldat; das Militär",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "militari",
+   "examples": [
+    {
+     "it": "Suo padre era un militare.",
+     "de": "Sein Vater war Soldat."
+    }
+   ],
+   "phrases": [],
+   "en": "the military, army, serviceman",
+   "rank": 1038,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-1109",
+   "it": "neve",
+   "de": "der Schnee",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "nevi",
+   "examples": [
+    {
+     "it": "In montagna c'è ancora la neve.",
+     "de": "In den Bergen liegt noch Schnee."
+    }
+   ],
+   "phrases": [],
+   "en": "the snow",
+   "rank": 1109,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-1122",
+   "it": "normale",
+   "de": "normal",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È normale avere paura.",
+     "de": "Es ist normal, Angst zu haben."
+    }
+   ],
+   "phrases": [],
+   "en": "normal",
+   "rank": 1122,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-1947",
+   "it": "versare",
+   "de": "gießen; einschenken; einzahlen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi versi un po' d'acqua?",
+     "de": "Schenkst du mir etwas Wasser ein?"
+    }
+   ],
+   "phrases": [],
+   "en": "to spill, pour, pay, deposit",
+   "rank": 1947,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-0055",
+   "it": "altrimenti",
+   "de": "sonst; andernfalls",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sbrigati, altrimenti perdiamo il treno.",
+     "de": "Beeil dich, sonst verpassen wir den Zug."
+    }
+   ],
+   "phrases": [],
+   "en": "otherwise, or else, differently",
+   "rank": 55,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-1250",
+   "it": "percorso",
+   "de": "die Strecke; der Weg",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "percorsi",
+   "examples": [
+    {
+     "it": "Il percorso è lungo dieci chilometri.",
+     "de": "Die Strecke ist zehn Kilometer lang."
+    }
+   ],
+   "phrases": [],
+   "en": "the distance, journey, route, course",
+   "rank": 1250,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-0483",
+   "it": "destra",
+   "de": "die rechte Seite; die Rechte (Politik)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "destre",
+   "examples": [
+    {
+     "it": "Alla prima strada gira a destra.",
+     "de": "Biege an der ersten Straße rechts ab."
+    }
+   ],
+   "phrases": [],
+   "en": "the right (direction), right hand",
+   "rank": 483,
+   "lesson": "l-0020"
+  },
+  {
+   "id": "w-1653",
+   "it": "sfuggire",
+   "de": "entkommen; entgehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il ladro è riuscito a sfuggire alla polizia.",
+     "de": "Der Dieb ist der Polizei entkommen."
+    }
+   ],
+   "phrases": [],
+   "en": "to escape",
+   "rank": 1653,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-0283",
+   "it": "chiamare",
+   "de": "rufen; anrufen; nennen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti chiamo stasera.",
+     "de": "Ich rufe dich heute Abend an."
+    }
+   ],
+   "phrases": [],
+   "en": "to call, telephone, name",
+   "rank": 283,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-1763",
+   "it": "stipendio",
+   "de": "das Gehalt; der Lohn",
+   "pos": "noun",
+   "article": "lo",
+   "gender": "m",
+   "plural": "stipendi",
+   "examples": [
+    {
+     "it": "Lo stipendio arriva a fine mese.",
+     "de": "Das Gehalt kommt am Monatsende."
+    }
+   ],
+   "phrases": [],
+   "en": "the salary, earnings",
+   "rank": 1763,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-0108",
+   "it": "arte",
+   "de": "die Kunst",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "arti",
+   "examples": [
+    {
+     "it": "Firenze è la città dell'arte.",
+     "de": "Florenz ist die Stadt der Kunst."
+    }
+   ],
+   "phrases": [],
+   "en": "the art, arts",
+   "rank": 108,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-1523",
+   "it": "risposta",
+   "de": "die Antwort",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "risposte",
+   "examples": [
+    {
+     "it": "Aspetto ancora una risposta.",
+     "de": "Ich warte noch auf eine Antwort."
+    }
+   ],
+   "phrases": [],
+   "en": "the response, answer",
+   "rank": 1523,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-1134",
+   "it": "nulla",
+   "de": "nichts",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non è successo nulla.",
+     "de": "Es ist nichts passiert."
+    }
+   ],
+   "phrases": [],
+   "en": "nothing, anything",
+   "rank": 1134,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-1453",
+   "it": "recitare",
+   "de": "spielen (Theater); aufsagen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi piace recitare a teatro.",
+     "de": "Ich spiele gern Theater."
+    }
+   ],
+   "phrases": [],
+   "en": "to act, perform, recite",
+   "rank": 1453,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-1991",
+   "it": "voto",
+   "de": "die Note; die Stimme (Wahl)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "voti",
+   "examples": [
+    {
+     "it": "Ho preso un bel voto in matematica.",
+     "de": "Ich habe eine gute Note in Mathe bekommen."
+    }
+   ],
+   "phrases": [],
+   "en": "the grade, vote",
+   "rank": 1991,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-1549",
+   "it": "rovinare",
+   "de": "ruinieren; verderben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "La pioggia ha rovinato la festa.",
+     "de": "Der Regen hat das Fest verdorben."
+    }
+   ],
+   "phrases": [],
+   "en": "to ruin, to wreck, to spoil, collapse, fall, tumble",
+   "rank": 1549,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-1351",
+   "it": "prima",
+   "de": "die Premiere; die erste Klasse",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "prime",
+   "examples": [
+    {
+     "it": "Stasera c'è la prima del film.",
+     "de": "Heute Abend ist die Premiere des Films."
+    }
+   ],
+   "phrases": [],
+   "en": "the first, an opening night; a premier",
+   "rank": 1351,
+   "lesson": "l-0021"
+  },
+  {
+   "id": "w-0928",
+   "it": "lettore",
+   "de": "der Leser; das Lesegerät",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "lettori",
+   "examples": [
+    {
+     "it": "È un grande lettore di romanzi.",
+     "de": "Er ist ein großer Romanleser."
+    }
+   ],
+   "phrases": [],
+   "en": "the reader, scanner, lecturer, lector",
+   "rank": 928,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-1019",
+   "it": "meridionale",
+   "de": "südlich; süditalienisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Napoli è nell'Italia meridionale.",
+     "de": "Neapel liegt in Süditalien."
+    }
+   ],
+   "phrases": [],
+   "en": "southern, south (attribute), meridional, southerly",
+   "rank": 1019,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-0311",
+   "it": "citare",
+   "de": "zitieren; anführen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha citato una frase di Dante.",
+     "de": "Er hat einen Satz von Dante zitiert."
+    }
+   ],
+   "phrases": [],
+   "en": "to quote, cite",
+   "rank": 311,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-1044",
+   "it": "minore",
+   "de": "kleiner; jünger; geringer",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mia sorella minore vive a Torino.",
+     "de": "Meine jüngere Schwester lebt in Turin."
+    }
+   ],
+   "phrases": [],
+   "en": "minor, less, shorter, younger, minor, least, shortest, lowest, youngest",
+   "rank": 1044,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-0492",
+   "it": "diavolo",
+   "de": "der Teufel",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "diavoli",
+   "examples": [
+    {
+     "it": "Quel bambino è un piccolo diavolo.",
+     "de": "Das Kind ist ein kleiner Teufel."
+    }
+   ],
+   "phrases": [],
+   "en": "the devil, demon, fiend, Satan",
+   "rank": 492,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-1831",
+   "it": "tendere",
+   "de": "spannen; ausstrecken; neigen (zu)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi ha teso la mano.",
+     "de": "Er hat mir die Hand gereicht."
+    }
+   ],
+   "phrases": [],
+   "en": "to tighten, stretch, crane",
+   "rank": 1831,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-1361",
+   "it": "procedura",
+   "de": "das Verfahren; der Ablauf",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "procedure",
+   "examples": [
+    {
+     "it": "La procedura è molto semplice.",
+     "de": "Das Verfahren ist sehr einfach."
+    }
+   ],
+   "phrases": [],
+   "en": "the procedure",
+   "rank": 1361,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-1515",
+   "it": "rischio",
+   "de": "das Risiko; die Gefahr",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "rischi",
+   "examples": [
+    {
+     "it": "Non voglio correre rischi.",
+     "de": "Ich will kein Risiko eingehen."
+    }
+   ],
+   "phrases": [],
+   "en": "the risk, chance, hazard, peril, danger",
+   "rank": 1515,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-0991",
+   "it": "maschile",
+   "de": "männlich; maskulin",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "«Libro» è un nome maschile.",
+     "de": "„Libro“ ist ein männliches Nomen."
+    }
+   ],
+   "phrases": [],
+   "en": "masculine, male, manly",
+   "rank": 991,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-1460",
+   "it": "regione",
+   "de": "die Region; das Gebiet",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "regioni",
+   "examples": [
+    {
+     "it": "La Toscana è una regione bellissima.",
+     "de": "Die Toskana ist eine wunderschöne Region."
+    }
+   ],
+   "phrases": [],
+   "en": "the region, area, zone, district",
+   "rank": 1460,
+   "lesson": "l-0022"
+  },
+  {
+   "id": "w-1543",
+   "it": "romano",
+   "de": "römisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi piace la cucina romana.",
+     "de": "Ich mag die römische Küche."
+    }
+   ],
+   "phrases": [],
+   "en": "Roman, Roman Catholic",
+   "rank": 1543,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-1185",
+   "it": "orologio",
+   "de": "die Uhr",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "orologi",
+   "examples": [
+    {
+     "it": "Il mio orologio è fermo.",
+     "de": "Meine Uhr ist stehen geblieben."
+    }
+   ],
+   "phrases": [],
+   "en": "the clock, watch",
+   "rank": 1185,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-0540",
+   "it": "documento",
+   "de": "das Dokument; der Ausweis",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "documenti",
+   "examples": [
+    {
+     "it": "Posso vedere un documento, per favore?",
+     "de": "Kann ich bitte einen Ausweis sehen?"
+    }
+   ],
+   "phrases": [],
+   "en": "the document",
+   "rank": 540,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-1216",
+   "it": "parere",
+   "de": "die Meinung; die Ansicht",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "pareri",
+   "examples": [
+    {
+     "it": "Qual è il tuo parere?",
+     "de": "Was ist deine Meinung?"
+    }
+   ],
+   "phrases": [],
+   "en": "the opinion, view, comment, estimate, judgment",
+   "rank": 1216,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-0869",
+   "it": "internazionale",
+   "de": "international",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È una scuola internazionale.",
+     "de": "Das ist eine internationale Schule."
+    }
+   ],
+   "phrases": [],
+   "en": "international",
+   "rank": 869,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-1451",
+   "it": "recare",
+   "de": "bringen; überbringen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il postino reca una lettera.",
+     "de": "Der Postbote bringt einen Brief."
+    }
+   ],
+   "phrases": [],
+   "en": "to carry, bear",
+   "rank": 1451,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-0667",
+   "it": "festa",
+   "de": "das Fest; die Party; der Feiertag",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "feste",
+   "examples": [
+    {
+     "it": "Sabato faccio una festa a casa mia.",
+     "de": "Am Samstag mache ich eine Party bei mir zu Hause."
+    }
+   ],
+   "phrases": [],
+   "en": "the party, feast, holiday, fair",
+   "rank": 667,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-1190",
+   "it": "osso",
+   "de": "der Knochen",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ossa",
+   "examples": [
+    {
+     "it": "Il cane mangia un osso.",
+     "de": "Der Hund frisst einen Knochen."
+    }
+   ],
+   "phrases": [],
+   "en": "the bone, in fruits: stone, pit",
+   "rank": 1190,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-1724",
+   "it": "sparare",
+   "de": "schießen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il cacciatore ha sparato due volte.",
+     "de": "Der Jäger hat zweimal geschossen."
+    }
+   ],
+   "phrases": [],
+   "en": "to shoot, fire, discharge",
+   "rank": 1724,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-1402",
+   "it": "quadro",
+   "de": "das Bild; das Gemälde",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "quadri",
+   "examples": [
+    {
+     "it": "Questo quadro è di Caravaggio.",
+     "de": "Dieses Gemälde ist von Caravaggio."
+    }
+   ],
+   "phrases": [],
+   "en": "the painting, picture, square ⊡",
+   "rank": 1402,
+   "lesson": "l-0023"
+  },
+  {
+   "id": "w-1086",
+   "it": "naso",
+   "de": "die Nase",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "nasi",
+   "examples": [
+    {
+     "it": "Ho il naso chiuso.",
+     "de": "Meine Nase ist verstopft."
+    }
+   ],
+   "phrases": [],
+   "en": "the nose",
+   "rank": 1086,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-1510",
+   "it": "riportare",
+   "de": "zurückbringen; berichten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo riportare il libro in biblioteca.",
+     "de": "Ich muss das Buch in die Bibliothek zurückbringen."
+    }
+   ],
+   "phrases": [],
+   "en": "to bring (again/ back), take back, carry back, report, publish, receive, get",
+   "rank": 1510,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-1037",
+   "it": "milione",
+   "de": "die Million",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "it": "La città ha un milione di abitanti.",
+     "de": "Die Stadt hat eine Million Einwohner."
+    }
+   ],
+   "phrases": [],
+   "en": "million, 1,000,000",
+   "rank": 1037,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-1890",
+   "it": "troppo",
+   "de": "zu viel; zu sehr",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ho mangiato troppo.",
+     "de": "Ich habe zu viel gegessen."
+    }
+   ],
+   "phrases": [],
+   "en": "too much, too many",
+   "rank": 1890,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-1859",
+   "it": "togliere",
+   "de": "wegnehmen; ausziehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Togliti le scarpe, per favore.",
+     "de": "Zieh bitte die Schuhe aus."
+    }
+   ],
+   "phrases": [],
+   "en": "to take off",
+   "rank": 1859,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-0935",
+   "it": "libero",
+   "de": "frei",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questo posto è libero?",
+     "de": "Ist dieser Platz frei?"
+    }
+   ],
+   "phrases": [],
+   "en": "free, spare",
+   "rank": 935,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-0438",
+   "it": "credito",
+   "de": "der Kredit; das Guthaben",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "crediti",
+   "examples": [
+    {
+     "it": "Ho finito il credito del telefono.",
+     "de": "Mein Handyguthaben ist aufgebraucht."
+    }
+   ],
+   "phrases": [],
+   "en": "the credit",
+   "rank": 438,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-0635",
+   "it": "evitare",
+   "de": "vermeiden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Cerca di evitare il traffico.",
+     "de": "Versuch, den Verkehr zu vermeiden."
+    }
+   ],
+   "phrases": [],
+   "en": "to avoid, prevent",
+   "rank": 635,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-1793",
+   "it": "superare",
+   "de": "überholen; überwinden; bestehen (Prüfung)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ho superato l'esame!",
+     "de": "Ich habe die Prüfung bestanden!"
+    }
+   ],
+   "phrases": [],
+   "en": "to exceed, top, overcome",
+   "rank": 1793,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-0582",
+   "it": "elenco",
+   "de": "die Liste; das Verzeichnis",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "elenchi",
+   "examples": [
+    {
+     "it": "Ecco l'elenco degli invitati.",
+     "de": "Hier ist die Liste der Gäste."
+    }
+   ],
+   "phrases": [],
+   "en": "the list, pile, directory, phone book, calendar",
+   "rank": 582,
+   "lesson": "l-0024"
+  },
+  {
+   "id": "w-0021",
+   "it": "acquistare",
+   "de": "kaufen; erwerben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vorrei acquistare due biglietti.",
+     "de": "Ich möchte zwei Fahrkarten kaufen."
+    }
+   ],
+   "phrases": [],
+   "en": "to buy, purchase, acquire",
+   "rank": 21,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-0072",
+   "it": "ancora",
+   "de": "noch; wieder",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sei ancora qui?",
+     "de": "Bist du noch hier?"
+    }
+   ],
+   "phrases": [],
+   "en": "again, still, yet",
+   "rank": 72,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-0327",
+   "it": "colore",
+   "de": "die Farbe",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "colori",
+   "examples": [
+    {
+     "it": "Qual è il tuo colore preferito?",
+     "de": "Was ist deine Lieblingsfarbe?"
+    }
+   ],
+   "phrases": [],
+   "en": "the color, colour",
+   "rank": 327,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-1421",
+   "it": "questo",
+   "de": "dieser; dieses",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questo è mio fratello.",
+     "de": "Das ist mein Bruder."
+    }
+   ],
+   "phrases": [],
+   "en": "this, these (near)",
+   "rank": 1421,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-1296",
+   "it": "politica",
+   "de": "die Politik",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "politiche",
+   "examples": [
+    {
+     "it": "Non mi interessa la politica.",
+     "de": "Politik interessiert mich nicht."
+    }
+   ],
+   "phrases": [],
+   "en": "the policy, politics",
+   "rank": 1296,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-0994",
+   "it": "massimo",
+   "de": "höchster; maximal",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "La velocità massima è cinquanta.",
+     "de": "Die Höchstgeschwindigkeit ist fünfzig."
+    }
+   ],
+   "phrases": [],
+   "en": "maximum",
+   "rank": 994,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-1732",
+   "it": "spegnere",
+   "de": "ausschalten; löschen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Spegni la luce, per favore.",
+     "de": "Mach bitte das Licht aus."
+    }
+   ],
+   "phrases": [],
+   "en": "to put out, turn off",
+   "rank": 1732,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-1133",
+   "it": "nudo",
+   "de": "nackt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il bambino corre nudo in giardino.",
+     "de": "Das Kind läuft nackt im Garten herum."
+    }
+   ],
+   "phrases": [],
+   "en": "naked, bare, nude",
+   "rank": 1133,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-1060",
+   "it": "mondiale",
+   "de": "Welt-; weltweit",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È un artista famoso a livello mondiale.",
+     "de": "Er ist ein weltweit berühmter Künstler."
+    }
+   ],
+   "phrases": [],
+   "en": "world, worldwide",
+   "rank": 1060,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-0780",
+   "it": "grado",
+   "de": "der Grad; die Stufe",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "gradi",
+   "examples": [
+    {
+     "it": "Oggi ci sono trenta gradi.",
+     "de": "Heute hat es dreißig Grad."
+    }
+   ],
+   "phrases": [],
+   "en": "the grade °, degree",
+   "rank": 780,
+   "lesson": "l-0025"
+  },
+  {
+   "id": "w-0433",
+   "it": "costruire",
+   "de": "bauen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vogliono costruire una casa nuova.",
+     "de": "Sie wollen ein neues Haus bauen."
+    }
+   ],
+   "phrases": [],
+   "en": "to build, construct",
+   "rank": 433,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-0563",
+   "it": "durata",
+   "de": "die Dauer",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "durate",
+   "examples": [
+    {
+     "it": "Qual è la durata del corso?",
+     "de": "Wie lange dauert der Kurs?"
+    }
+   ],
+   "phrases": [],
+   "en": "the duration, length, (product) life",
+   "rank": 563,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1498",
+   "it": "rifiuto",
+   "de": "die Ablehnung; der Abfall (Plural)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "rifiuti",
+   "examples": [
+    {
+     "it": "Dove butto i rifiuti?",
+     "de": "Wo werfe ich den Müll hin?"
+    }
+   ],
+   "phrases": [],
+   "en": "the refusal, declination, rejection, denial, waste, refuse, rubbish, garbage",
+   "rank": 1498,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1051",
+   "it": "mobile",
+   "de": "beweglich; mobil",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il tavolo ha una parte mobile.",
+     "de": "Der Tisch hat einen beweglichen Teil."
+    }
+   ],
+   "phrases": [],
+   "en": "movable, mobile [noun m.: the (piece of) furniture, cell phone]",
+   "rank": 1051,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1012",
+   "it": "mentale",
+   "de": "geistig; mental",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Lo sport fa bene alla salute mentale.",
+     "de": "Sport tut der geistigen Gesundheit gut."
+    }
+   ],
+   "phrases": [],
+   "en": "mental (of the mind)",
+   "rank": 1012,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1106",
+   "it": "nero",
+   "de": "schwarz",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Porta sempre vestiti neri.",
+     "de": "Sie trägt immer schwarze Kleidung."
+    }
+   ],
+   "phrases": [],
+   "en": "black",
+   "rank": 1106,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1656",
+   "it": "si",
+   "de": "sich; man",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Come si dice «Haus» in italiano?",
+     "de": "Wie sagt man „Haus“ auf Italienisch?"
+    }
+   ],
+   "phrases": [],
+   "en": "one-/ him-/ her-/ itself, themselves, one, you, we, they, people",
+   "rank": 1656,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1782",
+   "it": "subire",
+   "de": "erleiden; über sich ergehen lassen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha subito un'operazione al ginocchio.",
+     "de": "Er hat eine Knieoperation hinter sich."
+    }
+   ],
+   "phrases": [],
+   "en": "to undergo, stand, go through, suffer, sustain, experience, receive",
+   "rank": 1782,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1077",
+   "it": "muro",
+   "de": "die Mauer; die Wand",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "muri",
+   "examples": [
+    {
+     "it": "C'è un quadro sul muro.",
+     "de": "An der Wand hängt ein Bild."
+    }
+   ],
+   "phrases": [],
+   "en": "the wall",
+   "rank": 1077,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-1741",
+   "it": "spiegazione",
+   "de": "die Erklärung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "spiegazioni",
+   "examples": [
+    {
+     "it": "Grazie per la spiegazione.",
+     "de": "Danke für die Erklärung."
+    }
+   ],
+   "phrases": [],
+   "en": "the explanation, interpretation, reason, lesson",
+   "rank": 1741,
+   "lesson": "l-0026"
+  },
+  {
+   "id": "w-0939",
+   "it": "limite",
+   "de": "die Grenze; das Limit",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "limiti",
+   "examples": [
+    {
+     "it": "Qui il limite di velocità è trenta.",
+     "de": "Hier liegt die Geschwindigkeitsbegrenzung bei dreißig."
+    }
+   ],
+   "phrases": [],
+   "en": "the limitation, limit, boundary, border",
+   "rank": 939,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-1212",
+   "it": "parco",
+   "de": "der Park",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "parchi",
+   "examples": [
+    {
+     "it": "Andiamo a correre al parco.",
+     "de": "Gehen wir im Park laufen."
+    }
+   ],
+   "phrases": [],
+   "en": "the park, garden",
+   "rank": 1212,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-1439",
+   "it": "raggiungere",
+   "de": "erreichen; einholen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti raggiungo tra dieci minuti.",
+     "de": "Ich komme in zehn Minuten nach."
+    }
+   ],
+   "phrases": [],
+   "en": "to reach, arrive at, get to, catch up, attain, gain, achieve",
+   "rank": 1439,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-0074",
+   "it": "anello",
+   "de": "der Ring",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "anelli",
+   "examples": [
+    {
+     "it": "Le ha regalato un anello d'oro.",
+     "de": "Er hat ihr einen goldenen Ring geschenkt."
+    }
+   ],
+   "phrases": [],
+   "en": "the ring, link (of a chain)",
+   "rank": 74,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-1792",
+   "it": "suora",
+   "de": "die Nonne",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "suore",
+   "examples": [
+    {
+     "it": "La suora lavora in ospedale.",
+     "de": "Die Nonne arbeitet im Krankenhaus."
+    }
+   ],
+   "phrases": [],
+   "en": "the nun",
+   "rank": 1792,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-0627",
+   "it": "estremo",
+   "de": "extrem; äußerster",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Fa un freddo estremo.",
+     "de": "Es ist extrem kalt."
+    }
+   ],
+   "phrases": [],
+   "en": "extreme, drastic, excessive, intense, utmost",
+   "rank": 627,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-0687",
+   "it": "fingere",
+   "de": "so tun als ob; vortäuschen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Finge di dormire.",
+     "de": "Er tut so, als ob er schläft."
+    }
+   ],
+   "phrases": [],
+   "en": "to fake, pretend",
+   "rank": 687,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-0993",
+   "it": "massa",
+   "de": "die Masse; die Menge",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "masse",
+   "examples": [
+    {
+     "it": "Una massa di gente aspettava davanti al teatro.",
+     "de": "Eine Menschenmenge wartete vor dem Theater."
+    }
+   ],
+   "phrases": [],
+   "en": "the mass, crowd",
+   "rank": 993,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-1749",
+   "it": "squadra",
+   "de": "die Mannschaft; das Team",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "squadre",
+   "examples": [
+    {
+     "it": "Qual è la tua squadra preferita?",
+     "de": "Was ist deine Lieblingsmannschaft?"
+    }
+   ],
+   "phrases": [],
+   "en": "the squad, team",
+   "rank": 1749,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-0217",
+   "it": "camera",
+   "de": "das Zimmer; das Schlafzimmer",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "camere",
+   "examples": [
+    {
+     "it": "Vorrei una camera doppia.",
+     "de": "Ich hätte gern ein Doppelzimmer."
+    }
+   ],
+   "phrases": [],
+   "en": "the room, chamber, bedroom, assembly, camera",
+   "rank": 217,
+   "lesson": "l-0027"
+  },
+  {
+   "id": "w-0947",
+   "it": "livello",
+   "de": "das Niveau; die Ebene",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "livelli",
+   "examples": [
+    {
+     "it": "Il mio livello d'italiano è ancora basso.",
+     "de": "Mein Italienischniveau ist noch niedrig."
+    }
+   ],
+   "phrases": [],
+   "en": "the level, tier, standard, plane, grade",
+   "rank": 947,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-1491",
+   "it": "ridurre",
+   "de": "reduzieren; verringern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo ridurre il caffè.",
+     "de": "Ich muss den Kaffee reduzieren."
+    }
+   ],
+   "phrases": [],
+   "en": "to reduce, cut, change, vary",
+   "rank": 1491,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-1988",
+   "it": "volume",
+   "de": "die Lautstärke; der Band (Buch)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "volumi",
+   "examples": [
+    {
+     "it": "Abbassa il volume, per favore!",
+     "de": "Mach bitte leiser!"
+    }
+   ],
+   "phrases": [],
+   "en": "the volume",
+   "rank": 1988,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-1693",
+   "it": "soldato",
+   "de": "der Soldat",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "soldati",
+   "examples": [
+    {
+     "it": "Il soldato torna a casa.",
+     "de": "Der Soldat kehrt nach Hause zurück."
+    }
+   ],
+   "phrases": [],
+   "en": "the soldier",
+   "rank": 1693,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-1117",
+   "it": "nonna",
+   "de": "die Großmutter; die Oma",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "nonne",
+   "examples": [
+    {
+     "it": "La nonna cucina benissimo.",
+     "de": "Die Oma kocht hervorragend."
+    }
+   ],
+   "phrases": [],
+   "en": "the grandmother, granny, grannie",
+   "rank": 1117,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-0561",
+   "it": "durante",
+   "de": "während",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "it": "Durante il film ho dormito.",
+     "de": "Während des Films habe ich geschlafen."
+    }
+   ],
+   "phrases": [],
+   "en": "during, in the course of",
+   "rank": 561,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-0982",
+   "it": "maniera",
+   "de": "die Art; die Weise",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "maniere",
+   "examples": [
+    {
+     "it": "Lo fa sempre alla sua maniera.",
+     "de": "Er macht es immer auf seine Weise."
+    }
+   ],
+   "phrases": [],
+   "en": "the manner, way, style, pl.: manners",
+   "rank": 982,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-0397",
+   "it": "contenuto",
+   "de": "der Inhalt",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "contenuti",
+   "examples": [
+    {
+     "it": "Il contenuto della lettera è segreto.",
+     "de": "Der Inhalt des Briefes ist geheim."
+    }
+   ],
+   "phrases": [],
+   "en": "the content, pl.: contents",
+   "rank": 397,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-1908",
+   "it": "unire",
+   "de": "vereinen; verbinden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il ponte unisce le due città.",
+     "de": "Die Brücke verbindet die beiden Städte."
+    }
+   ],
+   "phrases": [],
+   "en": "to unite, join, put together",
+   "rank": 1908,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-1571",
+   "it": "sbagliato",
+   "de": "falsch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "La risposta è sbagliata.",
+     "de": "Die Antwort ist falsch."
+    }
+   ],
+   "phrases": [],
+   "en": "wrong, mistaken, erroneous, incorrect",
+   "rank": 1571,
+   "lesson": "l-0028"
+  },
+  {
+   "id": "w-1894",
+   "it": "turno",
+   "de": "die Schicht; die Reihe (an der man ist)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "turni",
+   "examples": [
+    {
+     "it": "Adesso è il tuo turno.",
+     "de": "Jetzt bist du an der Reihe."
+    }
+   ],
+   "phrases": [],
+   "en": "the round, turn, shift, duty, guard",
+   "rank": 1894,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-0139",
+   "it": "attraversare",
+   "de": "überqueren; durchqueren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Attraversa la strada sulle strisce.",
+     "de": "Überquere die Straße am Zebrastreifen."
+    }
+   ],
+   "phrases": [],
+   "en": "to cross, go through, span ⤭",
+   "rank": 139,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-1406",
+   "it": "qualcuno",
+   "de": "jemand",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "C'è qualcuno alla porta.",
+     "de": "Da ist jemand an der Tür."
+    }
+   ],
+   "phrases": [],
+   "en": "someone, somebody (persons)",
+   "rank": 1406,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-0577",
+   "it": "effettuare",
+   "de": "durchführen; ausführen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il treno effettua tutte le fermate.",
+     "de": "Der Zug hält an allen Haltestellen."
+    }
+   ],
+   "phrases": [],
+   "en": "to effect, carry out, make",
+   "rank": 577,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-1911",
+   "it": "università",
+   "de": "die Universität",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "università",
+   "examples": [
+    {
+     "it": "Studio all'università di Padova.",
+     "de": "Ich studiere an der Universität Padua."
+    }
+   ],
+   "phrases": [],
+   "en": "the university, college",
+   "rank": 1911,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-0213",
+   "it": "calore",
+   "de": "die Wärme; die Hitze",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "calori",
+   "examples": [
+    {
+     "it": "Sento il calore del sole.",
+     "de": "Ich spüre die Wärme der Sonne."
+    }
+   ],
+   "phrases": [],
+   "en": "the heat, warmth",
+   "rank": 213,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-0421",
+   "it": "corso",
+   "de": "der Kurs; die Hauptstraße",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "corsi",
+   "examples": [
+    {
+     "it": "Faccio un corso d'italiano.",
+     "de": "Ich mache einen Italienischkurs."
+    }
+   ],
+   "phrases": [],
+   "en": "the course (river, academic), stream, avenue, subject",
+   "rank": 421,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-1612",
+   "it": "sedere",
+   "de": "sitzen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Possiamo sedere qui?",
+     "de": "Können wir hier sitzen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to sit, to sit down, take a seat",
+   "rank": 1612,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-0889",
+   "it": "iscrivere",
+   "de": "einschreiben; anmelden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Voglio iscrivere mio figlio in piscina.",
+     "de": "Ich will meinen Sohn im Schwimmbad anmelden."
+    }
+   ],
+   "phrases": [],
+   "en": "to enroll, register, record, inscribe",
+   "rank": 889,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-0320",
+   "it": "cogliere",
+   "de": "pflücken; ergreifen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devi cogliere l'occasione.",
+     "de": "Du musst die Gelegenheit ergreifen."
+    }
+   ],
+   "phrases": [],
+   "en": "to pick, gather, grasp, seize, take",
+   "rank": 320,
+   "lesson": "l-0029"
+  },
+  {
+   "id": "w-1960",
+   "it": "vicino",
+   "de": "der Nachbar",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "vicini",
+   "examples": [
+    {
+     "it": "Il mio vicino è molto gentile.",
+     "de": "Mein Nachbar ist sehr freundlich."
+    }
+   ],
+   "phrases": [],
+   "en": "the neighboring, neighbor",
+   "rank": 1960,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-0032",
+   "it": "affare",
+   "de": "das Geschäft; die Angelegenheit",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "affari",
+   "examples": [
+    {
+     "it": "È un buon affare.",
+     "de": "Das ist ein gutes Geschäft."
+    }
+   ],
+   "phrases": [],
+   "en": "the affair, matter, deal, thing, pl.: business",
+   "rank": 32,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-0201",
+   "it": "buco",
+   "de": "das Loch",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "buchi",
+   "examples": [
+    {
+     "it": "C'è un buco nei miei calzini.",
+     "de": "In meinen Socken ist ein Loch."
+    }
+   ],
+   "phrases": [],
+   "en": "the hole, small opening, gap, aperture",
+   "rank": 201,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-0001",
+   "it": "a",
+   "de": "in; nach; zu; an",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vado a Roma domani.",
+     "de": "Ich fahre morgen nach Rom."
+    }
+   ],
+   "phrases": [],
+   "en": "in, at, to",
+   "rank": 1,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-0978",
+   "it": "mancanza",
+   "de": "der Mangel; das Fehlen",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "mancanze",
+   "examples": [
+    {
+     "it": "Sento la tua mancanza.",
+     "de": "Ich vermisse dich."
+    }
+   ],
+   "phrases": [],
+   "en": "the lack, deficit, absence, shortage, defect, fault",
+   "rank": 978,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-1261",
+   "it": "però",
+   "de": "aber; jedoch",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È caro, però è bello.",
+     "de": "Es ist teuer, aber schön."
+    }
+   ],
+   "phrases": [],
+   "en": "but",
+   "rank": 1261,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-1187",
+   "it": "ospitare",
+   "de": "beherbergen; zu Gast haben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Possiamo ospitarti per una notte.",
+     "de": "Wir können dich eine Nacht bei uns aufnehmen."
+    }
+   ],
+   "phrases": [],
+   "en": "to accommodate, host",
+   "rank": 1187,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-0183",
+   "it": "bicchiere",
+   "de": "das Glas",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "bicchieri",
+   "examples": [
+    {
+     "it": "Un bicchiere d'acqua, per favore.",
+     "de": "Ein Glas Wasser, bitte."
+    }
+   ],
+   "phrases": [],
+   "en": "the glass, cup, beaker",
+   "rank": 183,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-1324",
+   "it": "pratico",
+   "de": "praktisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questa borsa è molto pratica.",
+     "de": "Diese Tasche ist sehr praktisch."
+    }
+   ],
+   "phrases": [],
+   "en": "practical, experienced, skilled",
+   "rank": 1324,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-1712",
+   "it": "sorta",
+   "de": "die Art; die Sorte",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sorte",
+   "examples": [
+    {
+     "it": "È una sorta di torta salata.",
+     "de": "Das ist eine Art herzhafter Kuchen."
+    }
+   ],
+   "phrases": [],
+   "en": "the sort, type, kind",
+   "rank": 1712,
+   "lesson": "l-0030"
+  },
+  {
+   "id": "w-0431",
+   "it": "costo",
+   "de": "die Kosten; der Preis",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "costi",
+   "examples": [
+    {
+     "it": "Il costo della vita è aumentato.",
+     "de": "Die Lebenshaltungskosten sind gestiegen."
+    }
+   ],
+   "phrases": [],
+   "en": "the cost",
+   "rank": 431,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-0533",
+   "it": "divano",
+   "de": "das Sofa",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "divani",
+   "examples": [
+    {
+     "it": "Mi siedo sul divano.",
+     "de": "Ich setze mich aufs Sofa."
+    }
+   ],
+   "phrases": [],
+   "en": "the couch, sofa",
+   "rank": 533,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-0265",
+   "it": "cavallo",
+   "de": "das Pferd",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "cavalli",
+   "examples": [
+    {
+     "it": "Sai andare a cavallo?",
+     "de": "Kannst du reiten?"
+    }
+   ],
+   "phrases": [],
+   "en": "the horse, horsepower ♘",
+   "rank": 265,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-1348",
+   "it": "prezioso",
+   "de": "wertvoll; kostbar",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il tempo è prezioso.",
+     "de": "Zeit ist kostbar."
+    }
+   ],
+   "phrases": [],
+   "en": "valuable, precious",
+   "rank": 1348,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-0099",
+   "it": "arco",
+   "de": "der Bogen",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "archi",
+   "examples": [
+    {
+     "it": "Passiamo sotto l'arco di Tito.",
+     "de": "Wir gehen unter dem Titusbogen hindurch."
+    }
+   ],
+   "phrases": [],
+   "en": "the bow (weapon, instrument), arc, arch",
+   "rank": 99,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-1621",
+   "it": "seguire",
+   "de": "folgen; verfolgen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Seguimi, ti mostro la strada.",
+     "de": "Folge mir, ich zeige dir den Weg."
+    }
+   ],
+   "phrases": [],
+   "en": "to follow, pursue",
+   "rank": 1621,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-1785",
+   "it": "successivo",
+   "de": "folgend; nächster",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ci vediamo la settimana successiva.",
+     "de": "Wir sehen uns in der darauffolgenden Woche."
+    }
+   ],
+   "phrases": [],
+   "en": "following, next, subsequent, successive, consecutive",
+   "rank": 1785,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-0581",
+   "it": "elemento",
+   "de": "das Element; der Bestandteil",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "elementi",
+   "examples": [
+    {
+     "it": "L'acqua è un elemento essenziale.",
+     "de": "Wasser ist ein wesentliches Element."
+    }
+   ],
+   "phrases": [],
+   "en": "the element",
+   "rank": 581,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-1449",
+   "it": "reato",
+   "de": "die Straftat; das Verbrechen",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "reati",
+   "examples": [
+    {
+     "it": "Rubare è un reato.",
+     "de": "Stehlen ist eine Straftat."
+    }
+   ],
+   "phrases": [],
+   "en": "the offense, crime",
+   "rank": 1449,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-1634",
+   "it": "senza",
+   "de": "ohne",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "it": "Prendo il caffè senza zucchero.",
+     "de": "Ich trinke den Kaffee ohne Zucker."
+    }
+   ],
+   "phrases": [],
+   "en": "without",
+   "rank": 1634,
+   "lesson": "l-0031"
+  },
+  {
+   "id": "w-1379",
+   "it": "proprietario",
+   "de": "der Besitzer; der Vermieter",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "proprietari",
+   "examples": [
+    {
+     "it": "Il proprietario dell'appartamento abita qui sopra.",
+     "de": "Der Vermieter der Wohnung wohnt hier oben."
+    }
+   ],
+   "phrases": [],
+   "en": "the owner, proprietary, proprietor, landlord",
+   "rank": 1379,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-0774",
+   "it": "giurare",
+   "de": "schwören",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti giuro che non è vero.",
+     "de": "Ich schwöre dir, dass es nicht stimmt."
+    }
+   ],
+   "phrases": [],
+   "en": "to swear, vow",
+   "rank": 774,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-0338",
+   "it": "commerciale",
+   "de": "kommerziell; Handels-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "C'è un nuovo centro commerciale in città.",
+     "de": "In der Stadt gibt es ein neues Einkaufszentrum."
+    }
+   ],
+   "phrases": [],
+   "en": "commercial, trade (attribute)",
+   "rank": 338,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-0012",
+   "it": "accendere",
+   "de": "anzünden; einschalten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Puoi accendere la luce?",
+     "de": "Kannst du das Licht einschalten?"
+    }
+   ],
+   "phrases": [],
+   "en": "to light, ignite, turn on (a device)",
+   "rank": 12,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-0680",
+   "it": "filosofia",
+   "de": "die Philosophie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "filosofie",
+   "examples": [
+    {
+     "it": "Studia filosofia a Bologna.",
+     "de": "Sie studiert Philosophie in Bologna."
+    }
+   ],
+   "phrases": [],
+   "en": "the philosophy",
+   "rank": 680,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-1441",
+   "it": "rapido",
+   "de": "schnell",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il treno rapido arriva alle nove.",
+     "de": "Der Schnellzug kommt um neun an."
+    }
+   ],
+   "phrases": [],
+   "en": "quick, fast, rapid",
+   "rank": 1441,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-1266",
+   "it": "personale",
+   "de": "persönlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È una domanda molto personale.",
+     "de": "Das ist eine sehr persönliche Frage."
+    }
+   ],
+   "phrases": [],
+   "en": "personal, private",
+   "rank": 1266,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-1247",
+   "it": "percepire",
+   "de": "wahrnehmen; spüren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il cane percepisce la paura.",
+     "de": "Der Hund spürt die Angst."
+    }
+   ],
+   "phrases": [],
+   "en": "to sense, feel, perceive",
+   "rank": 1247,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-1661",
+   "it": "sicuro",
+   "de": "sicher",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sei sicuro?",
+     "de": "Bist du sicher?"
+    }
+   ],
+   "phrases": [],
+   "en": "sure, safe, secure",
+   "rank": 1661,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-1066",
+   "it": "morire",
+   "de": "sterben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sto morendo di fame!",
+     "de": "Ich sterbe vor Hunger!"
+    }
+   ],
+   "phrases": [],
+   "en": "to die, pass away",
+   "rank": 1066,
+   "lesson": "l-0032"
+  },
+  {
+   "id": "w-1492",
+   "it": "riempire",
+   "de": "füllen; ausfüllen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devi riempire questo modulo.",
+     "de": "Du musst dieses Formular ausfüllen."
+    }
+   ],
+   "phrases": [],
+   "en": "to stuff, heap, fill (in/ out)",
+   "rank": 1492,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-1555",
+   "it": "sacco",
+   "de": "der Sack; der Beutel",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "sacchi",
+   "examples": [
+    {
+     "it": "Ho un sacco di lavoro.",
+     "de": "Ich habe jede Menge Arbeit."
+    }
+   ],
+   "phrases": [],
+   "en": "the sack, bag",
+   "rank": 1555,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-0295",
+   "it": "chiuso",
+   "de": "geschlossen; zu",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il negozio è chiuso la domenica.",
+     "de": "Der Laden ist sonntags geschlossen."
+    }
+   ],
+   "phrases": [],
+   "en": "closed, shut, locked",
+   "rank": 295,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-1862",
+   "it": "totale",
+   "de": "gesamt; total",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il prezzo totale è cinquanta euro.",
+     "de": "Der Gesamtpreis beträgt fünfzig Euro."
+    }
+   ],
+   "phrases": [],
+   "en": "total",
+   "rank": 1862,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-0480",
+   "it": "desiderio",
+   "de": "der Wunsch",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "desideri",
+   "examples": [
+    {
+     "it": "Esprimi un desiderio!",
+     "de": "Wünsch dir etwas!"
+    }
+   ],
+   "phrases": [],
+   "en": "the wish, desire",
+   "rank": 480,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-1025",
+   "it": "metà",
+   "de": "die Hälfte",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "metà",
+   "examples": [
+    {
+     "it": "Ho mangiato metà della pizza.",
+     "de": "Ich habe die Hälfte der Pizza gegessen."
+    }
+   ],
+   "phrases": [],
+   "en": "the half, centre, mid-",
+   "rank": 1025,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-1276",
+   "it": "piangere",
+   "de": "weinen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Perché piangi?",
+     "de": "Warum weinst du?"
+    }
+   ],
+   "phrases": [],
+   "en": "to weep, cry",
+   "rank": 1276,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-0287",
+   "it": "chiave",
+   "de": "der Schlüssel",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "chiavi",
+   "examples": [
+    {
+     "it": "Non trovo le chiavi di casa.",
+     "de": "Ich finde den Hausschlüssel nicht."
+    }
+   ],
+   "phrases": [],
+   "en": "the key ⚿",
+   "rank": 287,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-1297",
+   "it": "politico",
+   "de": "der Politiker",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "politici",
+   "examples": [
+    {
+     "it": "È un politico molto famoso.",
+     "de": "Er ist ein sehr bekannter Politiker."
+    }
+   ],
+   "phrases": [],
+   "en": "the politician, political",
+   "rank": 1297,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-1092",
+   "it": "nave",
+   "de": "das Schiff",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "navi",
+   "examples": [
+    {
+     "it": "La nave parte per la Sardegna.",
+     "de": "Das Schiff fährt nach Sardinien."
+    }
+   ],
+   "phrases": [],
+   "en": "the ship",
+   "rank": 1092,
+   "lesson": "l-0033"
+  },
+  {
+   "id": "w-0628",
+   "it": "età",
+   "de": "das Alter; das Zeitalter",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "età",
+   "examples": [
+    {
+     "it": "Alla tua età giocavo a calcio.",
+     "de": "In deinem Alter habe ich Fußball gespielt."
+    }
+   ],
+   "phrases": [],
+   "en": "the age, era, period",
+   "rank": 628,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-0185",
+   "it": "bisognare",
+   "de": "nötig sein; man muss",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Bisogna partire presto.",
+     "de": "Man muss früh losfahren."
+    }
+   ],
+   "phrases": [],
+   "en": "to be necessary, have to, must, should, ought to",
+   "rank": 185,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-0902",
+   "it": "lago",
+   "de": "der See",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "laghi",
+   "examples": [
+    {
+     "it": "Il lago di Garda è molto grande.",
+     "de": "Der Gardasee ist sehr groß."
+    }
+   ],
+   "phrases": [],
+   "en": "the lake, pond",
+   "rank": 902,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-1772",
+   "it": "stretto",
+   "de": "eng; schmal",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questa strada è molto stretta.",
+     "de": "Diese Straße ist sehr eng."
+    }
+   ],
+   "phrases": [],
+   "en": "narrow, tight",
+   "rank": 1772,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-0349",
+   "it": "completamente",
+   "de": "völlig; komplett",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ho completamente dimenticato!",
+     "de": "Ich habe es völlig vergessen!"
+    }
+   ],
+   "phrases": [],
+   "en": "thoroughly, completely",
+   "rank": 349,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-0296",
+   "it": "ci",
+   "de": "uns; dort; hier",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ci vediamo domani!",
+     "de": "Wir sehen uns morgen!"
+    }
+   ],
+   "phrases": [],
+   "en": "us (1st pl. compl.), ourselves, on it, about it [adverb: here, there]",
+   "rank": 296,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-1983",
+   "it": "volo",
+   "de": "der Flug",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "voli",
+   "examples": [
+    {
+     "it": "Il volo per Palermo è in ritardo.",
+     "de": "Der Flug nach Palermo hat Verspätung."
+    }
+   ],
+   "phrases": [],
+   "en": "the flight (of a bird; trip in a plane)",
+   "rank": 1983,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-1688",
+   "it": "soggetto",
+   "de": "das Thema; das Subjekt",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "soggetti",
+   "examples": [
+    {
+     "it": "Il soggetto del quadro è una donna.",
+     "de": "Das Motiv des Bildes ist eine Frau."
+    }
+   ],
+   "phrases": [],
+   "en": "the subject, matter, theme, topic",
+   "rank": 1688,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-1272",
+   "it": "pezzo",
+   "de": "das Stück",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "pezzi",
+   "examples": [
+    {
+     "it": "Vuoi un pezzo di torta?",
+     "de": "Möchtest du ein Stück Kuchen?"
+    }
+   ],
+   "phrases": [],
+   "en": "the piece, bit, chunk",
+   "rank": 1272,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-0663",
+   "it": "ferita",
+   "de": "die Wunde; die Verletzung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "ferite",
+   "examples": [
+    {
+     "it": "La ferita non è grave.",
+     "de": "Die Wunde ist nicht schlimm."
+    }
+   ],
+   "phrases": [],
+   "en": "the wound, injury, wounded person",
+   "rank": 663,
+   "lesson": "l-0034"
+  },
+  {
+   "id": "w-1098",
+   "it": "necessario",
+   "de": "notwendig; nötig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non è necessario prenotare.",
+     "de": "Man muss nicht reservieren."
+    }
+   ],
+   "phrases": [],
+   "en": "necessary, required, inevitable",
+   "rank": 1098,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-0890",
+   "it": "isola",
+   "de": "die Insel",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "isole",
+   "examples": [
+    {
+     "it": "Capri è un'isola meravigliosa.",
+     "de": "Capri ist eine wunderbare Insel."
+    }
+   ],
+   "phrases": [],
+   "en": "the island, isle",
+   "rank": 890,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-0845",
+   "it": "informare",
+   "de": "informieren; benachrichtigen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti informo appena so qualcosa.",
+     "de": "Ich informiere dich, sobald ich etwas weiß."
+    }
+   ],
+   "phrases": [],
+   "en": "to inform, tell, report, notify",
+   "rank": 845,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-0325",
+   "it": "collo",
+   "de": "der Hals",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "colli",
+   "examples": [
+    {
+     "it": "Mi fa male il collo.",
+     "de": "Mir tut der Hals weh."
+    }
+   ],
+   "phrases": [],
+   "en": "the neck, collar",
+   "rank": 325,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-1127",
+   "it": "noto",
+   "de": "bekannt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È un attore molto noto.",
+     "de": "Er ist ein sehr bekannter Schauspieler."
+    }
+   ],
+   "phrases": [],
+   "en": "well-known, known, famous, notorious",
+   "rank": 1127,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-0426",
+   "it": "così",
+   "de": "so; also",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non parlare così!",
+     "de": "Sprich nicht so!"
+    }
+   ],
+   "phrases": [],
+   "en": "thus, so",
+   "rank": 426,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-1946",
+   "it": "vero",
+   "de": "wahr; echt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È una storia vera.",
+     "de": "Das ist eine wahre Geschichte."
+    }
+   ],
+   "phrases": [],
+   "en": "actual, real, true",
+   "rank": 1946,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-1790",
+   "it": "suonare",
+   "de": "spielen (Instrument); klingeln",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Suoni il pianoforte?",
+     "de": "Spielst du Klavier?"
+    }
+   ],
+   "phrases": [],
+   "en": "to ring, sound, play (an instrument)",
+   "rank": 1790,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-0234",
+   "it": "capitale",
+   "de": "die Hauptstadt",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "capitali",
+   "examples": [
+    {
+     "it": "Roma è la capitale d'Italia.",
+     "de": "Rom ist die Hauptstadt Italiens."
+    }
+   ],
+   "phrases": [],
+   "en": "the capital city [m.: financial capital, asset]",
+   "rank": 234,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-0843",
+   "it": "infine",
+   "de": "schließlich; zuletzt",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Infine, vorrei ringraziare tutti.",
+     "de": "Schließlich möchte ich allen danken."
+    }
+   ],
+   "phrases": [],
+   "en": "finally, in the end, at last, lastly, ultimately",
+   "rank": 843,
+   "lesson": "l-0035"
+  },
+  {
+   "id": "w-0159",
+   "it": "azione",
+   "de": "die Handlung; die Tat; die Aktie",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "azioni",
+   "examples": [
+    {
+     "it": "È stata una buona azione.",
+     "de": "Das war eine gute Tat."
+    }
+   ],
+   "phrases": [],
+   "en": "the action, act (of doing something), deed, acting",
+   "rank": 159,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-0113",
+   "it": "aspettare",
+   "de": "warten; erwarten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti aspetto davanti al cinema.",
+     "de": "Ich warte vor dem Kino auf dich."
+    }
+   ],
+   "phrases": [],
+   "en": "to wait for, await, wait",
+   "rank": 113,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-0751",
+   "it": "già",
+   "de": "schon; bereits",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Hai già mangiato?",
+     "de": "Hast du schon gegessen?"
+    }
+   ],
+   "phrases": [],
+   "en": "already, yet",
+   "rank": 751,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-1401",
+   "it": "qua",
+   "de": "hier; hierher",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vieni qua!",
+     "de": "Komm her!"
+    }
+   ],
+   "phrases": [],
+   "en": "here (relatively close to the speaker)",
+   "rank": 1401,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-0766",
+   "it": "girare",
+   "de": "drehen; abbiegen; herumfahren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Alla rotonda gira a sinistra.",
+     "de": "Am Kreisverkehr links abbiegen."
+    }
+   ],
+   "phrases": [],
+   "en": "to turn, spin",
+   "rank": 766,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-1662",
+   "it": "sigaretta",
+   "de": "die Zigarette",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sigarette",
+   "examples": [
+    {
+     "it": "Ha smesso di fumare sigarette.",
+     "de": "Er hat aufgehört, Zigaretten zu rauchen."
+    }
+   ],
+   "phrases": [],
+   "en": "the cigarette",
+   "rank": 1662,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-0056",
+   "it": "altro",
+   "de": "anderer; weiterer",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vuoi altro?",
+     "de": "Möchtest du noch etwas?"
+    }
+   ],
+   "phrases": [],
+   "en": "other, else, more, else, further",
+   "rank": 56,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-1721",
+   "it": "sottoporre",
+   "de": "unterziehen; vorlegen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti sottopongo una proposta.",
+     "de": "Ich unterbreite dir einen Vorschlag."
+    }
+   ],
+   "phrases": [],
+   "en": "to subject so. to sth., put/ submit sth. to so.",
+   "rank": 1721,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-1104",
+   "it": "nemmeno",
+   "de": "nicht einmal; auch nicht",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non lo so nemmeno io.",
+     "de": "Ich weiß es auch nicht."
+    }
+   ],
+   "phrases": [],
+   "en": "even, either, neither, not even",
+   "rank": 1104,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-1031",
+   "it": "mica",
+   "de": "gar nicht; etwa (umgangssprachlich)",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non è mica facile!",
+     "de": "Das ist gar nicht so einfach!"
+    }
+   ],
+   "phrases": [],
+   "en": "not, hardly, bit, at all (colloquial)",
+   "rank": 1031,
+   "lesson": "l-0036"
+  },
+  {
+   "id": "w-0710",
+   "it": "fortuna",
+   "de": "das Glück; das Vermögen",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "fortune",
+   "examples": [
+    {
+     "it": "Buona fortuna!",
+     "de": "Viel Glück!"
+    }
+   ],
+   "phrases": [],
+   "en": "the luck, fortune [la sorte]",
+   "rank": 710,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-1478",
+   "it": "rete",
+   "de": "das Netz; das Netzwerk",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "reti",
+   "examples": [
+    {
+     "it": "Non c'è rete qui.",
+     "de": "Hier gibt es kein Netz."
+    }
+   ],
+   "phrases": [],
+   "en": "the net, network, www",
+   "rank": 1478,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-0657",
+   "it": "febbraio",
+   "de": "der Februar",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "febbrai",
+   "examples": [
+    {
+     "it": "Il mio compleanno è a febbraio.",
+     "de": "Mein Geburtstag ist im Februar."
+    }
+   ],
+   "phrases": [],
+   "en": "(the) February [2nd month]",
+   "rank": 657,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-0975",
+   "it": "male",
+   "de": "schlecht; schlimm",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Oggi mi sento male.",
+     "de": "Heute fühle ich mich schlecht."
+    }
+   ],
+   "phrases": [],
+   "en": "badly, wrongly",
+   "rank": 975,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-0706",
+   "it": "formula",
+   "de": "die Formel",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "formule",
+   "examples": [
+    {
+     "it": "Non ricordo la formula.",
+     "de": "Ich erinnere mich nicht an die Formel."
+    }
+   ],
+   "phrases": [],
+   "en": "the formula (esp. in mathematics, chemistry)",
+   "rank": 706,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-1078",
+   "it": "muscolo",
+   "de": "der Muskel",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "muscoli",
+   "examples": [
+    {
+     "it": "Dopo la palestra mi fanno male i muscoli.",
+     "de": "Nach dem Fitnessstudio tun mir die Muskeln weh."
+    }
+   ],
+   "phrases": [],
+   "en": "the muscle",
+   "rank": 1078,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-1829",
+   "it": "tenda",
+   "de": "das Zelt; der Vorhang",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "tende",
+   "examples": [
+    {
+     "it": "Dormiamo in tenda al mare.",
+     "de": "Wir schlafen am Meer im Zelt."
+    }
+   ],
+   "phrases": [],
+   "en": "the tent, curtain, blind, shade",
+   "rank": 1829,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-1241",
+   "it": "pelle",
+   "de": "die Haut; das Leder",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "pelli",
+   "examples": [
+    {
+     "it": "Ho comprato una borsa di pelle.",
+     "de": "Ich habe eine Ledertasche gekauft."
+    }
+   ],
+   "phrases": [],
+   "en": "the skin, leather",
+   "rank": 1241,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-1343",
+   "it": "presto",
+   "de": "früh; bald",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "A presto!",
+     "de": "Bis bald!"
+    }
+   ],
+   "phrases": [],
+   "en": "early, soon",
+   "rank": 1343,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-0372",
+   "it": "condannare",
+   "de": "verurteilen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il giudice lo ha condannato a due anni.",
+     "de": "Der Richter hat ihn zu zwei Jahren verurteilt."
+    }
+   ],
+   "phrases": [],
+   "en": "to condemn, convict",
+   "rank": 372,
+   "lesson": "l-0037"
+  },
+  {
+   "id": "w-0337",
+   "it": "commento",
+   "de": "der Kommentar",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "commenti",
+   "examples": [
+    {
+     "it": "Ha lasciato un commento sotto la foto.",
+     "de": "Er hat einen Kommentar unter dem Foto hinterlassen."
+    }
+   ],
+   "phrases": [],
+   "en": "the comment, commentary",
+   "rank": 337,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-1282",
+   "it": "piazza",
+   "de": "der Platz (in der Stadt)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "piazze",
+   "examples": [
+    {
+     "it": "Ci vediamo in piazza alle otto.",
+     "de": "Wir treffen uns um acht auf dem Platz."
+    }
+   ],
+   "phrases": [],
+   "en": "the square, market ⊡",
+   "rank": 1282,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-1126",
+   "it": "notizia",
+   "de": "die Nachricht",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "notizie",
+   "examples": [
+    {
+     "it": "Ho una bella notizia!",
+     "de": "Ich habe eine gute Nachricht!"
+    }
+   ],
+   "phrases": [],
+   "en": "the item of news, piece of information, snippet",
+   "rank": 1126,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-0447",
+   "it": "cui",
+   "de": "dem; der; dessen (Relativpronomen)",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "È la città in cui sono nato.",
+     "de": "Das ist die Stadt, in der ich geboren bin."
+    }
+   ],
+   "phrases": [],
+   "en": "whom, which, whose",
+   "rank": 447,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-0938",
+   "it": "limitare",
+   "de": "begrenzen; einschränken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo limitare gli zuccheri.",
+     "de": "Ich muss den Zucker einschränken."
+    }
+   ],
+   "phrases": [],
+   "en": "to limit, restrict, bound",
+   "rank": 938,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-1353",
+   "it": "primo",
+   "de": "der Erste; der erste Gang (Essen)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "primi",
+   "examples": [
+    {
+     "it": "Come primo prendo gli spaghetti.",
+     "de": "Als ersten Gang nehme ich Spaghetti."
+    }
+   ],
+   "phrases": [],
+   "en": "the first, first one, initial one, main one, principal one I",
+   "rank": 1353,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-0729",
+   "it": "funzionare",
+   "de": "funktionieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il telefono non funziona.",
+     "de": "Das Telefon funktioniert nicht."
+    }
+   ],
+   "phrases": [],
+   "en": "to work, function",
+   "rank": 729,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-0995",
+   "it": "materia",
+   "de": "das Fach; der Stoff; die Materie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "materie",
+   "examples": [
+    {
+     "it": "La mia materia preferita è la storia.",
+     "de": "Mein Lieblingsfach ist Geschichte."
+    }
+   ],
+   "phrases": [],
+   "en": "the matter, substance, material, stuff, subject, topic",
+   "rank": 995,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-1298",
+   "it": "polizia",
+   "de": "die Polizei",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "polizie",
+   "examples": [
+    {
+     "it": "Chiama la polizia!",
+     "de": "Ruf die Polizei!"
+    }
+   ],
+   "phrases": [],
+   "en": "the police",
+   "rank": 1298,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-0501",
+   "it": "differenza",
+   "de": "der Unterschied",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "differenze",
+   "examples": [
+    {
+     "it": "Qual è la differenza?",
+     "de": "Was ist der Unterschied?"
+    }
+   ],
+   "phrases": [],
+   "en": "the difference",
+   "rank": 501,
+   "lesson": "l-0038"
+  },
+  {
+   "id": "w-1469",
+   "it": "religioso",
+   "de": "religiös",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È una festa religiosa.",
+     "de": "Das ist ein religiöses Fest."
+    }
+   ],
+   "phrases": [],
+   "en": "religious, devout",
+   "rank": 1469,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-1921",
+   "it": "utente",
+   "de": "der Nutzer; der Benutzer",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "utenti",
+   "examples": [
+    {
+     "it": "L'utente deve inserire la password.",
+     "de": "Der Nutzer muss das Passwort eingeben."
+    }
+   ],
+   "phrases": [],
+   "en": "the user, consumer, subscriber",
+   "rank": 1921,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-0151",
+   "it": "avvenire",
+   "de": "geschehen; sich ereignen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "L'incidente è avvenuto ieri sera.",
+     "de": "Der Unfall ist gestern Abend passiert."
+    }
+   ],
+   "phrases": [],
+   "en": "to happen, occur; arrive, turn up",
+   "rank": 151,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-1188",
+   "it": "ospite",
+   "de": "der Gast; der Gastgeber",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ospiti",
+   "examples": [
+    {
+     "it": "Stasera abbiamo ospiti a cena.",
+     "de": "Heute Abend haben wir Gäste zum Essen."
+    }
+   ],
+   "phrases": [],
+   "en": "the guest, host, hostess",
+   "rank": 1188,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-0863",
+   "it": "intendere",
+   "de": "meinen; beabsichtigen; verstehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Cosa intendi dire?",
+     "de": "Was meinst du damit?"
+    }
+   ],
+   "phrases": [],
+   "en": "to intend, mean, grasp, hear, listen",
+   "rank": 863,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-0075",
+   "it": "angelo",
+   "de": "der Engel",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "angeli",
+   "examples": [
+    {
+     "it": "Sei un angelo!",
+     "de": "Du bist ein Engel!"
+    }
+   ],
+   "phrases": [],
+   "en": "the angel",
+   "rank": 75,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-0423",
+   "it": "corto",
+   "de": "kurz",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha i capelli corti.",
+     "de": "Sie hat kurze Haare."
+    }
+   ],
+   "phrases": [],
+   "en": "short",
+   "rank": 423,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-1993",
+   "it": "web",
+   "de": "das Internet; das Web",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": null,
+   "examples": [
+    {
+     "it": "Ho trovato la ricetta sul web.",
+     "de": "Ich habe das Rezept im Internet gefunden."
+    }
+   ],
+   "phrases": [],
+   "en": "the web, internet",
+   "rank": 1993,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-0378",
+   "it": "confondere",
+   "de": "verwechseln; verwirren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Confondo sempre i nomi.",
+     "de": "Ich verwechsle immer die Namen."
+    }
+   ],
+   "phrases": [],
+   "en": "to confuse, mix up, bewilder, puzzle, embarrass",
+   "rank": 378,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-0100",
+   "it": "area",
+   "de": "der Bereich; die Fläche",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "aree",
+   "examples": [
+    {
+     "it": "Qui c'è un'area per i bambini.",
+     "de": "Hier gibt es einen Bereich für Kinder."
+    }
+   ],
+   "phrases": [],
+   "en": "the area, surface, ground, field, sector",
+   "rank": 100,
+   "lesson": "l-0039"
+  },
+  {
+   "id": "w-1405",
+   "it": "qualcosa",
+   "de": "etwas",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vuoi bere qualcosa?",
+     "de": "Möchtest du etwas trinken?"
+    }
+   ],
+   "phrases": [],
+   "en": "something, anything (things)",
+   "rank": 1405,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-1183",
+   "it": "ormai",
+   "de": "inzwischen; nun schon",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ormai è troppo tardi.",
+     "de": "Jetzt ist es schon zu spät."
+    }
+   ],
+   "phrases": [],
+   "en": "by now, by this time, now, at this point, by then, already, yet, nearly, almost",
+   "rank": 1183,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-0106",
+   "it": "arrivare",
+   "de": "ankommen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "A che ora arriva il treno?",
+     "de": "Um wie viel Uhr kommt der Zug an?"
+    }
+   ],
+   "phrases": [],
+   "en": "to arrive, come, reach",
+   "rank": 106,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-0979",
+   "it": "mancare",
+   "de": "fehlen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi manchi tanto.",
+     "de": "Du fehlst mir sehr."
+    }
+   ],
+   "phrases": [],
+   "en": "to lack, be lacking, missing, absent, fail, miss",
+   "rank": 979,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-1628",
+   "it": "seno",
+   "de": "die Brust; der Busen",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "seni",
+   "examples": [
+    {
+     "it": "La madre tiene il bambino al seno.",
+     "de": "Die Mutter hält das Kind an der Brust."
+    }
+   ],
+   "phrases": [],
+   "en": "the breast",
+   "rank": 1628,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-1390",
+   "it": "pubblicare",
+   "de": "veröffentlichen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha pubblicato il suo primo libro.",
+     "de": "Sie hat ihr erstes Buch veröffentlicht."
+    }
+   ],
+   "phrases": [],
+   "en": "to publish",
+   "rank": 1390,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-0409",
+   "it": "copia",
+   "de": "die Kopie; das Exemplar",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "copie",
+   "examples": [
+    {
+     "it": "Mi serve una copia del documento.",
+     "de": "Ich brauche eine Kopie des Dokuments."
+    }
+   ],
+   "phrases": [],
+   "en": "the copy, duplicate",
+   "rank": 409,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-1047",
+   "it": "miracolo",
+   "de": "das Wunder",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "miracoli",
+   "examples": [
+    {
+     "it": "È un miracolo che sia vivo.",
+     "de": "Es ist ein Wunder, dass er lebt."
+    }
+   ],
+   "phrases": [],
+   "en": "the miracle, marvel, wonder",
+   "rank": 1047,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-1536",
+   "it": "riuscire",
+   "de": "schaffen; gelingen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non riesco a dormire.",
+     "de": "Ich kann nicht schlafen."
+    }
+   ],
+   "phrases": [],
+   "en": "to succeed, manage, be able, turn out, prove",
+   "rank": 1536,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-1695",
+   "it": "sole",
+   "de": "die Sonne",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "soli",
+   "examples": [
+    {
+     "it": "Oggi c'è il sole.",
+     "de": "Heute scheint die Sonne."
+    }
+   ],
+   "phrases": [],
+   "en": "the sun",
+   "rank": 1695,
+   "lesson": "l-0040"
+  },
+  {
+   "id": "w-0045",
+   "it": "alba",
+   "de": "die Morgendämmerung; der Tagesanbruch",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "albe",
+   "examples": [
+    {
+     "it": "Ci siamo alzati all'alba.",
+     "de": "Wir sind im Morgengrauen aufgestanden."
+    }
+   ],
+   "phrases": [],
+   "en": "the dawn, daybreak, break of day",
+   "rank": 45,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-1884",
+   "it": "tratto",
+   "de": "der Abschnitt; der Zug (Merkmal)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "tratti",
+   "examples": [
+    {
+     "it": "Questo tratto di strada è pericoloso.",
+     "de": "Dieser Straßenabschnitt ist gefährlich."
+    }
+   ],
+   "phrases": [],
+   "en": "the stroke, line, part, section, time, period, plot, pl.: feature, trait",
+   "rank": 1884,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-1400",
+   "it": "purtroppo",
+   "de": "leider",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Purtroppo non posso venire.",
+     "de": "Leider kann ich nicht kommen."
+    }
+   ],
+   "phrases": [],
+   "en": "unfortunately, regretfully, regrettably",
+   "rank": 1400,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-1151",
+   "it": "oggetto",
+   "de": "der Gegenstand; das Objekt",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "oggetti",
+   "examples": [
+    {
+     "it": "Ho perso un oggetto di valore.",
+     "de": "Ich habe einen Wertgegenstand verloren."
+    }
+   ],
+   "phrases": [],
+   "en": "the item, object",
+   "rank": 1151,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-0471",
+   "it": "democrazia",
+   "de": "die Demokratie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "democrazie",
+   "examples": [
+    {
+     "it": "L'Italia è una democrazia.",
+     "de": "Italien ist eine Demokratie."
+    }
+   ],
+   "phrases": [],
+   "en": "the democracy",
+   "rank": 471,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-1120",
+   "it": "nord",
+   "de": "der Norden",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": null,
+   "examples": [
+    {
+     "it": "Milano si trova nel nord Italia.",
+     "de": "Mailand liegt in Norditalien."
+    }
+   ],
+   "phrases": [],
+   "en": "the north",
+   "rank": 1120,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-0302",
+   "it": "cinema",
+   "de": "das Kino",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "cinema",
+   "examples": [
+    {
+     "it": "Andiamo al cinema stasera?",
+     "de": "Gehen wir heute Abend ins Kino?"
+    }
+   ],
+   "phrases": [],
+   "en": "the movie theater, cinema [m.!]",
+   "rank": 302,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-0350",
+   "it": "completo",
+   "de": "vollständig; voll; ausgebucht",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "L'albergo è completo.",
+     "de": "Das Hotel ist ausgebucht."
+    }
+   ],
+   "phrases": [],
+   "en": "complete, entire, full, whole, total",
+   "rank": 350,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-1434",
+   "it": "radio",
+   "de": "das Radio",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "radio",
+   "examples": [
+    {
+     "it": "Ascolto la radio in macchina.",
+     "de": "Ich höre im Auto Radio."
+    }
+   ],
+   "phrases": [],
+   "en": "the radio [f. !]",
+   "rank": 1434,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-0403",
+   "it": "contratto",
+   "de": "der Vertrag",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "contratti",
+   "examples": [
+    {
+     "it": "Ho firmato il contratto di lavoro.",
+     "de": "Ich habe den Arbeitsvertrag unterschrieben."
+    }
+   ],
+   "phrases": [],
+   "en": "the contract, agreement, deed",
+   "rank": 403,
+   "lesson": "l-0041"
+  },
+  {
+   "id": "w-0844",
+   "it": "infinito",
+   "de": "unendlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "La pazienza di mia madre è infinita.",
+     "de": "Die Geduld meiner Mutter ist unendlich."
+    }
+   ],
+   "phrases": [],
+   "en": "infinite, boundless, unlimited, unbounded, immeasurable, endless",
+   "rank": 844,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0590",
+   "it": "enorme",
+   "de": "riesig; enorm",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Hanno una casa enorme.",
+     "de": "Sie haben ein riesiges Haus."
+    }
+   ],
+   "phrases": [],
+   "en": "enormous, massive, huge",
+   "rank": 590,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-1804",
+   "it": "tale",
+   "de": "solch; derartig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non ho mai visto una tale confusione.",
+     "de": "Ich habe noch nie so ein Durcheinander gesehen."
+    }
+   ],
+   "phrases": [],
+   "en": "such",
+   "rank": 1804,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-1158",
+   "it": "oltre",
+   "de": "über … hinaus; jenseits; mehr als",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "it": "Abbiamo aspettato oltre un'ora.",
+     "de": "Wir haben über eine Stunde gewartet."
+    }
+   ],
+   "phrases": [],
+   "en": "beyond, over, on the other side of, besides, above, more than, except, apart",
+   "rank": 1158,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0895",
+   "it": "istruzione",
+   "de": "die Bildung; die Anleitung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "istruzioni",
+   "examples": [
+    {
+     "it": "Leggi le istruzioni prima di cominciare.",
+     "de": "Lies die Anleitung, bevor du anfängst."
+    }
+   ],
+   "phrases": [],
+   "en": "the instruction, education",
+   "rank": 895,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0171",
+   "it": "base",
+   "de": "die Basis; die Grundlage",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "basi",
+   "examples": [
+    {
+     "it": "Il pane è alla base della dieta.",
+     "de": "Brot ist die Grundlage der Ernährung."
+    }
+   ],
+   "phrases": [],
+   "en": "the basis, base",
+   "rank": 171,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0830",
+   "it": "indicare",
+   "de": "zeigen; angeben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi può indicare la strada per la stazione?",
+     "de": "Können Sie mir den Weg zum Bahnhof zeigen?"
+    }
+   ],
+   "phrases": [],
+   "en": "to indicate, point to/out, show, mark, advise",
+   "rank": 830,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0661",
+   "it": "femminile",
+   "de": "weiblich; Frauen-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "La squadra femminile ha vinto.",
+     "de": "Die Frauenmannschaft hat gewonnen."
+    }
+   ],
+   "phrases": [],
+   "en": "feminine, female",
+   "rank": 661,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0406",
+   "it": "controllo",
+   "de": "die Kontrolle",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "controlli",
+   "examples": [
+    {
+     "it": "C'è un controllo dei biglietti.",
+     "de": "Es gibt eine Fahrkartenkontrolle."
+    }
+   ],
+   "phrases": [],
+   "en": "the control, check",
+   "rank": 406,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0745",
+   "it": "gente",
+   "de": "die Leute",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "genti",
+   "examples": [
+    {
+     "it": "C'è tanta gente in piazza.",
+     "de": "Auf dem Platz sind viele Leute."
+    }
+   ],
+   "phrases": [],
+   "en": "the people, guys, folk",
+   "rank": 745,
+   "lesson": "l-0042"
+  },
+  {
+   "id": "w-0380",
+   "it": "conoscenza",
+   "de": "das Wissen; die Bekanntschaft",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "conoscenze",
+   "examples": [
+    {
+     "it": "Piacere di fare la tua conoscenza.",
+     "de": "Freut mich, dich kennenzulernen."
+    }
+   ],
+   "phrases": [],
+   "en": "the knowledge, cognition, acquaintance, consciousness",
+   "rank": 380,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0571",
+   "it": "edificio",
+   "de": "das Gebäude",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "edifici",
+   "examples": [
+    {
+     "it": "È l'edificio più alto della città.",
+     "de": "Das ist das höchste Gebäude der Stadt."
+    }
+   ],
+   "phrases": [],
+   "en": "the building, organisation",
+   "rank": 571,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-1007",
+   "it": "medio",
+   "de": "mittlerer; durchschnittlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È un uomo di statura media.",
+     "de": "Er ist ein Mann von mittlerer Größe."
+    }
+   ],
+   "phrases": [],
+   "en": "mean, average",
+   "rank": 1007,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-1711",
+   "it": "sorriso",
+   "de": "das Lächeln",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "sorrisi",
+   "examples": [
+    {
+     "it": "Ha un sorriso bellissimo.",
+     "de": "Sie hat ein wunderschönes Lächeln."
+    }
+   ],
+   "phrases": [],
+   "en": "the smile",
+   "rank": 1711,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-1934",
+   "it": "velocità",
+   "de": "die Geschwindigkeit",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "velocità",
+   "examples": [
+    {
+     "it": "Rispetta i limiti di velocità!",
+     "de": "Halte dich an die Geschwindigkeitsbegrenzung!"
+    }
+   ],
+   "phrases": [],
+   "en": "the speed, velocity, rate, pace, rapidity",
+   "rank": 1934,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-1014",
+   "it": "mentire",
+   "de": "lügen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non mentire, ti ho visto!",
+     "de": "Lüg nicht, ich habe dich gesehen!"
+    }
+   ],
+   "phrases": [],
+   "en": "to lie, tell an untruth",
+   "rank": 1014,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0385",
+   "it": "consentire",
+   "de": "erlauben; ermöglichen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Qui non è consentito fumare.",
+     "de": "Rauchen ist hier nicht erlaubt."
+    }
+   ],
+   "phrases": [],
+   "en": "to agree, assent, consent, allow, let, give, enable",
+   "rank": 385,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-1713",
+   "it": "sospetto",
+   "de": "der Verdacht; der Verdächtige",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "sospetti",
+   "examples": [
+    {
+     "it": "Ho un sospetto.",
+     "de": "Ich habe einen Verdacht."
+    }
+   ],
+   "phrases": [],
+   "en": "the suspect, suspicion",
+   "rank": 1713,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-1125",
+   "it": "notare",
+   "de": "bemerken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Hai notato qualcosa di strano?",
+     "de": "Hast du etwas Seltsames bemerkt?"
+    }
+   ],
+   "phrases": [],
+   "en": "to note, notice",
+   "rank": 1125,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-1872",
+   "it": "tranquillo",
+   "de": "ruhig; gelassen",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Stai tranquillo, va tutto bene.",
+     "de": "Bleib ruhig, alles ist gut."
+    }
+   ],
+   "phrases": [],
+   "en": "calm, sober, tranquil",
+   "rank": 1872,
+   "lesson": "l-0043"
+  },
+  {
+   "id": "w-0960",
+   "it": "luogo",
+   "de": "der Ort",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "luoghi",
+   "examples": [
+    {
+     "it": "Questo è il luogo dell'incontro.",
+     "de": "Das ist der Treffpunkt."
+    }
+   ],
+   "phrases": [],
+   "en": "the place",
+   "rank": 960,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0263",
+   "it": "causare",
+   "de": "verursachen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "La pioggia ha causato molti problemi.",
+     "de": "Der Regen hat viele Probleme verursacht."
+    }
+   ],
+   "phrases": [],
+   "en": "to cause",
+   "rank": 263,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-1145",
+   "it": "occorrere",
+   "de": "nötig sein; brauchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi occorre più tempo.",
+     "de": "Ich brauche mehr Zeit."
+    }
+   ],
+   "phrases": [],
+   "en": "(to) must, need, be necessary, take, be needed, be necessary, be required, happen, occur",
+   "rank": 1145,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-1899",
+   "it": "ufficiale",
+   "de": "offiziell; amtlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È la notizia ufficiale.",
+     "de": "Das ist die offizielle Nachricht."
+    }
+   ],
+   "phrases": [],
+   "en": "official",
+   "rank": 1899,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0592",
+   "it": "entrambi",
+   "de": "beide",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Entrambi i miei fratelli vivono a Roma.",
+     "de": "Meine beiden Brüder leben in Rom."
+    }
+   ],
+   "phrases": [],
+   "en": "both",
+   "rank": 592,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0207",
+   "it": "cacciare",
+   "de": "jagen; verjagen; rauswerfen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Lo hanno cacciato dal locale.",
+     "de": "Sie haben ihn aus dem Lokal geworfen."
+    }
+   ],
+   "phrases": [],
+   "en": "to hunt, prey on, shoot, chase, expel, kick out",
+   "rank": 207,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0462",
+   "it": "debito",
+   "de": "die Schuld (Geld)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "debiti",
+   "examples": [
+    {
+     "it": "Ha molti debiti con la banca.",
+     "de": "Er hat viele Schulden bei der Bank."
+    }
+   ],
+   "phrases": [],
+   "en": "the debt, due",
+   "rank": 462,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0497",
+   "it": "dietro",
+   "de": "hinter",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il gatto è dietro la porta.",
+     "de": "Die Katze ist hinter der Tür."
+    }
+   ],
+   "phrases": [],
+   "en": "behind, at the back",
+   "rank": 497,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-1767",
+   "it": "straniero",
+   "de": "der Ausländer; der Fremde",
+   "pos": "noun",
+   "article": "lo",
+   "gender": "m",
+   "plural": "stranieri",
+   "examples": [
+    {
+     "it": "Molti stranieri visitano Firenze.",
+     "de": "Viele Ausländer besuchen Florenz."
+    }
+   ],
+   "phrases": [],
+   "en": "the foreigner, alien, stranger, outlander",
+   "rank": 1767,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0203",
+   "it": "buongiorno",
+   "de": "guten Morgen; guten Tag",
+   "pos": "interj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Buongiorno, signora!",
+     "de": "Guten Tag, gnädige Frau!"
+    }
+   ],
+   "phrases": [],
+   "en": "good morning! good day! hello!",
+   "rank": 203,
+   "lesson": "l-0044"
+  },
+  {
+   "id": "w-0986",
+   "it": "mantenere",
+   "de": "halten; erhalten; einhalten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devi mantenere la promessa.",
+     "de": "Du musst das Versprechen halten."
+    }
+   ],
+   "phrases": [],
+   "en": "to maintain, keep",
+   "rank": 986,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-1673",
+   "it": "sinistra",
+   "de": "die linke Seite; die Linke",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sinistre",
+   "examples": [
+    {
+     "it": "La farmacia è sulla sinistra.",
+     "de": "Die Apotheke ist auf der linken Seite."
+    }
+   ],
+   "phrases": [],
+   "en": "the left (hand, direction)",
+   "rank": 1673,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0715",
+   "it": "francese",
+   "de": "französisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi piace la cucina francese.",
+     "de": "Ich mag die französische Küche."
+    }
+   ],
+   "phrases": [],
+   "en": "French",
+   "rank": 715,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0881",
+   "it": "invece",
+   "de": "stattdessen; dagegen",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Io bevo vino, lui invece beve birra.",
+     "de": "Ich trinke Wein, er dagegen Bier."
+    }
+   ],
+   "phrases": [],
+   "en": "instead, but, whereas, on the contrary",
+   "rank": 881,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-1184",
+   "it": "oro",
+   "de": "das Gold",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ori",
+   "examples": [
+    {
+     "it": "È un anello d'oro.",
+     "de": "Das ist ein Goldring."
+    }
+   ],
+   "phrases": [],
+   "en": "the gold, Au (metal, chemical element) gold medal [not la medaglia",
+   "rank": 1184,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-1452",
+   "it": "recente",
+   "de": "neu; kürzlich",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È un film molto recente.",
+     "de": "Das ist ein ganz neuer Film."
+    }
+   ],
+   "phrases": [],
+   "en": "recent",
+   "rank": 1452,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0396",
+   "it": "contento",
+   "de": "zufrieden; froh",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sono contento di vederti.",
+     "de": "Ich freue mich, dich zu sehen."
+    }
+   ],
+   "phrases": [],
+   "en": "glad, content, pleased",
+   "rank": 396,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0059",
+   "it": "amare",
+   "de": "lieben",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti amo.",
+     "de": "Ich liebe dich."
+    }
+   ],
+   "phrases": [],
+   "en": "to love, like",
+   "rank": 59,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0761",
+   "it": "giornale",
+   "de": "die Zeitung",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "giornali",
+   "examples": [
+    {
+     "it": "Leggo il giornale ogni mattina.",
+     "de": "Ich lese jeden Morgen die Zeitung."
+    }
+   ],
+   "phrases": [],
+   "en": "the newspaper, journal",
+   "rank": 761,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-0343",
+   "it": "compagnia",
+   "de": "die Gesellschaft; die Firma",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "compagnie",
+   "examples": [
+    {
+     "it": "Grazie della compagnia!",
+     "de": "Danke für die Gesellschaft!"
+    }
+   ],
+   "phrases": [],
+   "en": "the company, fellowship, society, gathering, party, corporation",
+   "rank": 343,
+   "lesson": "l-0045"
+  },
+  {
+   "id": "w-1622",
+   "it": "seguito",
+   "de": "die Fortsetzung; die Anhängerschaft",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "seguiti",
+   "examples": [
+    {
+     "it": "Il seguito del film è uscito.",
+     "de": "Die Fortsetzung des Films ist erschienen."
+    }
+   ],
+   "phrases": [],
+   "en": "the sequel, rest, follow-up, continuation, followers, supporters, following, audience",
+   "rank": 1622,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-1221",
+   "it": "parte",
+   "de": "der Teil; die Seite",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "parti",
+   "examples": [
+    {
+     "it": "Da che parte vai?",
+     "de": "In welche Richtung gehst du?"
+    }
+   ],
+   "phrases": [],
+   "en": "the part, deal",
+   "rank": 1221,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-1487",
+   "it": "riconoscere",
+   "de": "erkennen; anerkennen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non ti avevo riconosciuto!",
+     "de": "Ich hatte dich nicht erkannt!"
+    }
+   ],
+   "phrases": [],
+   "en": "to recognize, acknowledge",
+   "rank": 1487,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-1981",
+   "it": "volare",
+   "de": "fliegen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Gli uccelli volano verso sud.",
+     "de": "Die Vögel fliegen nach Süden."
+    }
+   ],
+   "phrases": [],
+   "en": "to fly, go quickly",
+   "rank": 1981,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-1169",
+   "it": "opposto",
+   "de": "gegenüberliegend; entgegengesetzt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Abita dalla parte opposta della città.",
+     "de": "Er wohnt am anderen Ende der Stadt."
+    }
+   ],
+   "phrases": [],
+   "en": "opposite, facing, conflicting",
+   "rank": 1169,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0467",
+   "it": "dedicare",
+   "de": "widmen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Dedico questa canzone a mia moglie.",
+     "de": "Ich widme dieses Lied meiner Frau."
+    }
+   ],
+   "phrases": [],
+   "en": "to dedicate",
+   "rank": 467,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0241",
+   "it": "caratteristica",
+   "de": "das Merkmal; die Eigenschaft",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "caratteristiche",
+   "examples": [
+    {
+     "it": "Qual è la caratteristica principale?",
+     "de": "Was ist das Hauptmerkmal?"
+    }
+   ],
+   "phrases": [],
+   "en": "the characteristic, feature, character, nature, trait",
+   "rank": 241,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-1778",
+   "it": "studiare",
+   "de": "lernen; studieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Studio l'italiano da un anno.",
+     "de": "Ich lerne seit einem Jahr Italienisch."
+    }
+   ],
+   "phrases": [],
+   "en": "to study",
+   "rank": 1778,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-1546",
+   "it": "rosa",
+   "de": "rosa",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha comprato una maglietta rosa.",
+     "de": "Sie hat ein rosa T-Shirt gekauft."
+    }
+   ],
+   "phrases": [],
+   "en": "pink [color, not the flower la r...]",
+   "rank": 1546,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-0606",
+   "it": "escludere",
+   "de": "ausschließen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non posso escludere niente.",
+     "de": "Ich kann nichts ausschließen."
+    }
+   ],
+   "phrases": [],
+   "en": "to exclude, rule out, lock out, leave out",
+   "rank": 606,
+   "lesson": "l-0046"
+  },
+  {
+   "id": "w-1207",
+   "it": "palla",
+   "de": "der Ball",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "palle",
+   "examples": [
+    {
+     "it": "I bambini giocano a palla.",
+     "de": "Die Kinder spielen Ball."
+    }
+   ],
+   "phrases": [],
+   "en": "the ball, bullet, shot, testicle",
+   "rank": 1207,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-1234",
+   "it": "pasta",
+   "de": "die Nudeln; der Teig; das Gebäckstück",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "paste",
+   "examples": [
+    {
+     "it": "Stasera mangiamo pasta al pomodoro.",
+     "de": "Heute Abend essen wir Nudeln mit Tomatensoße."
+    }
+   ],
+   "phrases": [],
+   "en": "the pasta, noodles, dough, cake, tart",
+   "rank": 1234,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-1578",
+   "it": "scarpa",
+   "de": "der Schuh",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "scarpe",
+   "examples": [
+    {
+     "it": "Queste scarpe sono troppo strette.",
+     "de": "Diese Schuhe sind zu eng."
+    }
+   ],
+   "phrases": [],
+   "en": "the shoe",
+   "rank": 1578,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0463",
+   "it": "debole",
+   "de": "schwach",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi sento ancora debole.",
+     "de": "Ich fühle mich noch schwach."
+    }
+   ],
+   "phrases": [],
+   "en": "faint, weak",
+   "rank": 463,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-1238",
+   "it": "pazienza",
+   "de": "die Geduld",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": null,
+   "examples": [
+    {
+     "it": "Abbi pazienza!",
+     "de": "Hab Geduld!"
+    }
+   ],
+   "phrases": [],
+   "en": "the patience, endurance, forbearance",
+   "rank": 1238,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0636",
+   "it": "ex",
+   "de": "der Ex; die Ex (Ex-Partner)",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "ex",
+   "examples": [
+    {
+     "it": "Ho incontrato il mio ex al bar.",
+     "de": "Ich habe meinen Ex in der Bar getroffen."
+    }
+   ],
+   "phrases": [],
+   "en": "the ex (ex-boyfriend, girlfriend)",
+   "rank": 636,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-1223",
+   "it": "partenza",
+   "de": "die Abfahrt; der Abflug",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "partenze",
+   "examples": [
+    {
+     "it": "La partenza è alle sette.",
+     "de": "Die Abfahrt ist um sieben."
+    }
+   ],
+   "phrases": [],
+   "en": "the departure, leaving, starting, start, take-off",
+   "rank": 1223,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-1773",
+   "it": "stringere",
+   "de": "drücken; festziehen; enger machen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi ha stretto la mano.",
+     "de": "Er hat mir die Hand gedrückt."
+    }
+   ],
+   "phrases": [],
+   "en": "to tighten, reduce",
+   "rank": 1773,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-1625",
+   "it": "semplice",
+   "de": "einfach",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È più semplice di quanto pensi.",
+     "de": "Es ist einfacher, als du denkst."
+    }
+   ],
+   "phrases": [],
+   "en": "plain, simple, mere",
+   "rank": 1625,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-1610",
+   "it": "secondo",
+   "de": "laut; nach; gemäß (auch: zweiter)",
+   "pos": "prep",
+   "article": null,
+   "examples": [
+    {
+     "it": "Secondo me hai ragione.",
+     "de": "Meiner Meinung nach hast du recht."
+    }
+   ],
+   "phrases": [],
+   "en": "1. second, II 2. according to, as per",
+   "rank": 1610,
+   "lesson": "l-0047"
+  },
+  {
+   "id": "w-0290",
+   "it": "chilometro",
+   "de": "der Kilometer",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "chilometri",
+   "examples": [
+    {
+     "it": "La spiaggia è a due chilometri.",
+     "de": "Der Strand ist zwei Kilometer entfernt."
+    }
+   ],
+   "phrases": [],
+   "en": "(the) kilometre, kilometer, km, 1000 m",
+   "rank": 290,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0223",
+   "it": "canale",
+   "de": "der Kanal; der Sender",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "canali",
+   "examples": [
+    {
+     "it": "A Venezia ci sono tanti canali.",
+     "de": "In Venedig gibt es viele Kanäle."
+    }
+   ],
+   "phrases": [],
+   "en": "the channel, canal, conduit",
+   "rank": 223,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0572",
+   "it": "editore",
+   "de": "der Verleger; der Verlag",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "editori",
+   "examples": [
+    {
+     "it": "L'editore ha accettato il mio libro.",
+     "de": "Der Verlag hat mein Buch angenommen."
+    }
+   ],
+   "phrases": [],
+   "en": "the publisher, editor",
+   "rank": 572,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-1796",
+   "it": "supporto",
+   "de": "die Unterstützung; die Halterung",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "supporti",
+   "examples": [
+    {
+     "it": "Grazie per il tuo supporto.",
+     "de": "Danke für deine Unterstützung."
+    }
+   ],
+   "phrases": [],
+   "en": "the helper, support, stand, holder",
+   "rank": 1796,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0943",
+   "it": "liquido",
+   "de": "flüssig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il sapone liquido è finito.",
+     "de": "Die Flüssigseife ist alle."
+    }
+   ],
+   "phrases": [],
+   "en": "liquid, solvent",
+   "rank": 943,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0373",
+   "it": "condividere",
+   "de": "teilen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Condivido la stanza con mia sorella.",
+     "de": "Ich teile das Zimmer mit meiner Schwester."
+    }
+   ],
+   "phrases": [],
+   "en": "to share",
+   "rank": 373,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-1729",
+   "it": "speciale",
+   "de": "besonderer; speziell",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Oggi è un giorno speciale.",
+     "de": "Heute ist ein besonderer Tag."
+    }
+   ],
+   "phrases": [],
+   "en": "special, particular, peculiar",
+   "rank": 1729,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-1481",
+   "it": "ricetta",
+   "de": "das Rezept",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "ricette",
+   "examples": [
+    {
+     "it": "Mi dai la ricetta del tiramisù?",
+     "de": "Gibst du mir das Tiramisu-Rezept?"
+    }
+   ],
+   "phrases": [],
+   "en": "the prescription, recipe, remedy, cure",
+   "rank": 1481,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0131",
+   "it": "attenzione",
+   "de": "die Aufmerksamkeit; Achtung!",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "attenzioni",
+   "examples": [
+    {
+     "it": "Attenzione, il pavimento è bagnato!",
+     "de": "Achtung, der Boden ist nass!"
+    }
+   ],
+   "phrases": [],
+   "en": "the attention (interjection: watch out!)",
+   "rank": 131,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-0772",
+   "it": "giugno",
+   "de": "der Juni",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "giugni",
+   "examples": [
+    {
+     "it": "In giugno andiamo al mare.",
+     "de": "Im Juni fahren wir ans Meer."
+    }
+   ],
+   "phrases": [],
+   "en": "the June [6th month]",
+   "rank": 772,
+   "lesson": "l-0048"
+  },
+  {
+   "id": "w-1559",
+   "it": "salutare",
+   "de": "grüßen; sich verabschieden",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Saluta tua madre da parte mia!",
+     "de": "Grüß deine Mutter von mir!"
+    }
+   ],
+   "phrases": [],
+   "en": "to greet, say hello, welcome",
+   "rank": 1559,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0402",
+   "it": "contrario",
+   "de": "gegensätzlich; dagegen",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sono contrario a questa idea.",
+     "de": "Ich bin gegen diese Idee."
+    }
+   ],
+   "phrases": [],
+   "en": "contrary, opposite, alien, opposed, reluctant, adverse",
+   "rank": 402,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-1630",
+   "it": "senso",
+   "de": "der Sinn; die Richtung",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "sensi",
+   "examples": [
+    {
+     "it": "Non ha senso.",
+     "de": "Das ergibt keinen Sinn."
+    }
+   ],
+   "phrases": [],
+   "en": "the sense, direction, purpose",
+   "rank": 1630,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-1368",
+   "it": "profilo",
+   "de": "das Profil",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "profili",
+   "examples": [
+    {
+     "it": "Ho cambiato la foto del profilo.",
+     "de": "Ich habe mein Profilbild geändert."
+    }
+   ],
+   "phrases": [],
+   "en": "the profile",
+   "rank": 1368,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-1593",
+   "it": "scoperta",
+   "de": "die Entdeckung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "scoperte",
+   "examples": [
+    {
+     "it": "È stata una grande scoperta.",
+     "de": "Das war eine große Entdeckung."
+    }
+   ],
+   "phrases": [],
+   "en": "the finding, discovery, detection",
+   "rank": 1593,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-1907",
+   "it": "unico",
+   "de": "einzig; einzigartig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sei l'unico che mi capisce.",
+     "de": "Du bist der Einzige, der mich versteht."
+    }
+   ],
+   "phrases": [],
+   "en": "sole, unique",
+   "rank": 1907,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0681",
+   "it": "finale",
+   "de": "End-; letzter",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il risultato finale è due a uno.",
+     "de": "Das Endergebnis ist zwei zu eins."
+    }
+   ],
+   "phrases": [],
+   "en": "final, ending",
+   "rank": 681,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0598",
+   "it": "eppure",
+   "de": "und doch; trotzdem",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Eppure ero sicuro di averlo messo qui.",
+     "de": "Dabei war ich sicher, es hierhin gelegt zu haben."
+    }
+   ],
+   "phrases": [],
+   "en": "and yet, but, all the same, still",
+   "rank": 598,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-1752",
+   "it": "stagione",
+   "de": "die Jahreszeit; die Saison",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "stagioni",
+   "examples": [
+    {
+     "it": "La primavera è la mia stagione preferita.",
+     "de": "Der Frühling ist meine Lieblingsjahreszeit."
+    }
+   ],
+   "phrases": [],
+   "en": "the season, weather",
+   "rank": 1752,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0138",
+   "it": "attorno",
+   "de": "herum; ringsum",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Si sono seduti attorno al tavolo.",
+     "de": "Sie haben sich um den Tisch gesetzt."
+    }
+   ],
+   "phrases": [],
+   "en": "around, round",
+   "rank": 138,
+   "lesson": "l-0049"
+  },
+  {
+   "id": "w-0629",
+   "it": "euro",
+   "de": "der Euro",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "euro",
+   "examples": [
+    {
+     "it": "Costa dieci euro.",
+     "de": "Es kostet zehn Euro."
+    }
+   ],
+   "phrases": [],
+   "en": "(the) euro (currency)",
+   "rank": 629,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0683",
+   "it": "finanziario",
+   "de": "finanziell; Finanz-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "L'azienda ha problemi finanziari.",
+     "de": "Die Firma hat finanzielle Probleme."
+    }
+   ],
+   "phrases": [],
+   "en": "financial",
+   "rank": 683,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0352",
+   "it": "comportamento",
+   "de": "das Verhalten",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "comportamenti",
+   "examples": [
+    {
+     "it": "Il suo comportamento è strano.",
+     "de": "Sein Verhalten ist seltsam."
+    }
+   ],
+   "phrases": [],
+   "en": "the behavior, conduct, actions",
+   "rank": 352,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0566",
+   "it": "ebreo",
+   "de": "jüdisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il quartiere ebreo di Roma si chiama Ghetto.",
+     "de": "Das jüdische Viertel Roms heißt Ghetto."
+    }
+   ],
+   "phrases": [],
+   "en": "Hebrew, Jewish",
+   "rank": 566,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0553",
+   "it": "dottore",
+   "de": "der Arzt; der Doktor",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "dottori",
+   "examples": [
+    {
+     "it": "Devo andare dal dottore.",
+     "de": "Ich muss zum Arzt gehen."
+    }
+   ],
+   "phrases": [],
+   "en": "the (♂ male) doctor (medical and academic title)",
+   "rank": 553,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0136",
+   "it": "atto",
+   "de": "die Tat; der Akt",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "atti",
+   "examples": [
+    {
+     "it": "Il primo atto dura un'ora.",
+     "de": "Der erste Akt dauert eine Stunde."
+    }
+   ],
+   "phrases": [],
+   "en": "the act",
+   "rank": 136,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-1736",
+   "it": "spesa",
+   "de": "der Einkauf; die Ausgabe",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "spese",
+   "examples": [
+    {
+     "it": "Vado a fare la spesa.",
+     "de": "Ich gehe einkaufen."
+    }
+   ],
+   "phrases": [],
+   "en": "the expense, expenditure, spending, cost, charge, purchase, buy",
+   "rank": 1736,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0557",
+   "it": "droga",
+   "de": "die Droge",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "droghe",
+   "examples": [
+    {
+     "it": "La droga rovina la vita.",
+     "de": "Drogen ruinieren das Leben."
+    }
+   ],
+   "phrases": [],
+   "en": "the drug, spice",
+   "rank": 557,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-1761",
+   "it": "stesso",
+   "de": "selbe; gleich; selbst",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Abbiamo la stessa età.",
+     "de": "Wir sind gleich alt."
+    }
+   ],
+   "phrases": [],
+   "en": "same, equal, my-/ your-/ him-/ itself",
+   "rank": 1761,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0035",
+   "it": "affidare",
+   "de": "anvertrauen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti affido le chiavi di casa.",
+     "de": "Ich vertraue dir die Hausschlüssel an."
+    }
+   ],
+   "phrases": [],
+   "en": "to entrust, commit, give, leave",
+   "rank": 35,
+   "lesson": "l-0050"
+  },
+  {
+   "id": "w-0125",
+   "it": "atmosfera",
+   "de": "die Atmosphäre; die Stimmung",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "atmosfere",
+   "examples": [
+    {
+     "it": "In questo ristorante c'è una bella atmosfera.",
+     "de": "In diesem Restaurant herrscht eine schöne Atmosphäre."
+    }
+   ],
+   "phrases": [],
+   "en": "the atmosphere, air",
+   "rank": 125,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-1596",
+   "it": "scoprire",
+   "de": "entdecken; aufdecken",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ho scoperto un piccolo bar in centro.",
+     "de": "Ich habe eine kleine Bar im Zentrum entdeckt."
+    }
+   ],
+   "phrases": [],
+   "en": "to uncover, discover",
+   "rank": 1596,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0506",
+   "it": "dimenticare",
+   "de": "vergessen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non dimenticare il passaporto!",
+     "de": "Vergiss den Reisepass nicht!"
+    }
+   ],
+   "phrases": [],
+   "en": "to forget",
+   "rank": 506,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0051",
+   "it": "almeno",
+   "de": "wenigstens; mindestens",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Dormi almeno otto ore.",
+     "de": "Schlaf mindestens acht Stunden."
+    }
+   ],
+   "phrases": [],
+   "en": "at least",
+   "rank": 51,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0671",
+   "it": "fiducia",
+   "de": "das Vertrauen",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "fiducie",
+   "examples": [
+    {
+     "it": "Ho fiducia in te.",
+     "de": "Ich vertraue dir."
+    }
+   ],
+   "phrases": [],
+   "en": "the trust, confidence",
+   "rank": 671,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0269",
+   "it": "cellula",
+   "de": "die Zelle",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cellule",
+   "examples": [
+    {
+     "it": "Il corpo è fatto di cellule.",
+     "de": "Der Körper besteht aus Zellen."
+    }
+   ],
+   "phrases": [],
+   "en": "the cell",
+   "rank": 269,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0206",
+   "it": "caccia",
+   "de": "die Jagd",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cacce",
+   "examples": [
+    {
+     "it": "Mio zio va a caccia in autunno.",
+     "de": "Mein Onkel geht im Herbst auf die Jagd."
+    }
+   ],
+   "phrases": [],
+   "en": "the hunting (game), shooting, pursuit",
+   "rank": 206,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-1484",
+   "it": "richiedere",
+   "de": "verlangen; beantragen; erfordern",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questo lavoro richiede molta pazienza.",
+     "de": "Diese Arbeit erfordert viel Geduld."
+    }
+   ],
+   "phrases": [],
+   "en": "to require, request, demand, require, need, ask for",
+   "rank": 1484,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-1220",
+   "it": "parola",
+   "de": "das Wort",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "parole",
+   "examples": [
+    {
+     "it": "Come si dice questa parola in italiano?",
+     "de": "Wie sagt man dieses Wort auf Italienisch?"
+    }
+   ],
+   "phrases": [],
+   "en": "the word, speech",
+   "rank": 1220,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-1252",
+   "it": "perdita",
+   "de": "der Verlust",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "perdite",
+   "examples": [
+    {
+     "it": "È una perdita di tempo.",
+     "de": "Das ist Zeitverschwendung."
+    }
+   ],
+   "phrases": [],
+   "en": "the waste, loss",
+   "rank": 1252,
+   "lesson": "l-0051"
+  },
+  {
+   "id": "w-0758",
+   "it": "giocatore",
+   "de": "der Spieler",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "giocatori",
+   "examples": [
+    {
+     "it": "È il miglior giocatore della squadra.",
+     "de": "Er ist der beste Spieler der Mannschaft."
+    }
+   ],
+   "phrases": [],
+   "en": "the player (esp. gamers, musicians)",
+   "rank": 758,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0684",
+   "it": "finché",
+   "de": "bis; solange",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Aspetto finché non arrivi.",
+     "de": "Ich warte, bis du kommst."
+    }
+   ],
+   "phrases": [],
+   "en": "until, till, as long as",
+   "rank": 684,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0989",
+   "it": "marito",
+   "de": "der Ehemann",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "mariti",
+   "examples": [
+    {
+     "it": "Ti presento mio marito.",
+     "de": "Ich stelle dir meinen Mann vor."
+    }
+   ],
+   "phrases": [],
+   "en": "the husband",
+   "rank": 989,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-1317",
+   "it": "potente",
+   "de": "mächtig; stark",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È un uomo molto potente.",
+     "de": "Er ist ein sehr mächtiger Mann."
+    }
+   ],
+   "phrases": [],
+   "en": "powerful, potent, mighty",
+   "rank": 1317,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-1358",
+   "it": "probabilmente",
+   "de": "wahrscheinlich",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Probabilmente pioverà domani.",
+     "de": "Morgen wird es wahrscheinlich regnen."
+    }
+   ],
+   "phrases": [],
+   "en": "probably, likely",
+   "rank": 1358,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-1419",
+   "it": "quello",
+   "de": "jener; der/die/das dort",
+   "pos": "pron",
+   "article": null,
+   "examples": [
+    {
+     "it": "Quello è mio fratello.",
+     "de": "Das dort ist mein Bruder."
+    }
+   ],
+   "phrases": [],
+   "en": "that, those (distant)",
+   "rank": 1419,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-1542",
+   "it": "roba",
+   "de": "das Zeug; die Sachen",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "robe",
+   "examples": [
+    {
+     "it": "Prendi la tua roba e andiamo.",
+     "de": "Nimm deine Sachen und lass uns gehen."
+    }
+   ],
+   "phrases": [],
+   "en": "the things, stuff, goods, property, belongings, clothes",
+   "rank": 1542,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-1336",
+   "it": "presentare",
+   "de": "vorstellen; präsentieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti presento la mia ragazza.",
+     "de": "Ich stelle dir meine Freundin vor."
+    }
+   ],
+   "phrases": [],
+   "en": "to present, submit",
+   "rank": 1336,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0084",
+   "it": "anziano",
+   "de": "alt; älter",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Aiuta una signora anziana ad attraversare.",
+     "de": "Er hilft einer älteren Dame über die Straße."
+    }
+   ],
+   "phrases": [],
+   "en": "elderly, senior",
+   "rank": 84,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0873",
+   "it": "interpretare",
+   "de": "deuten; darstellen; spielen (Rolle)",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Chi interpreta il protagonista?",
+     "de": "Wer spielt die Hauptrolle?"
+    }
+   ],
+   "phrases": [],
+   "en": "to interpret, perform",
+   "rank": 873,
+   "lesson": "l-0052"
+  },
+  {
+   "id": "w-0686",
+   "it": "finestra",
+   "de": "das Fenster",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "finestre",
+   "examples": [
+    {
+     "it": "Apri la finestra, fa caldo.",
+     "de": "Mach das Fenster auf, es ist warm."
+    }
+   ],
+   "phrases": [],
+   "en": "the window",
+   "rank": 686,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-1319",
+   "it": "potere",
+   "de": "die Macht",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "poteri",
+   "examples": [
+    {
+     "it": "Il potere cambia le persone.",
+     "de": "Macht verändert die Menschen."
+    }
+   ],
+   "phrases": [],
+   "en": "the power, might",
+   "rank": 1319,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0465",
+   "it": "decina",
+   "de": "die Zehnerzahl; etwa zehn",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "decine",
+   "examples": [
+    {
+     "it": "C'erano una decina di persone.",
+     "de": "Es waren etwa zehn Leute da."
+    }
+   ],
+   "phrases": [],
+   "en": "the quantity of ten or so, ~10, dozen(s)",
+   "rank": 465,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-1289",
+   "it": "più",
+   "de": "mehr; plus",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Vorrei un po' più di pane.",
+     "de": "Ich hätte gern etwas mehr Brot."
+    }
+   ],
+   "phrases": [],
+   "en": "more, plus",
+   "rank": 1289,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-1004",
+   "it": "media",
+   "de": "der Durchschnitt",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "medie",
+   "examples": [
+    {
+     "it": "Ho la media del sette.",
+     "de": "Ich habe einen Notendurchschnitt von sieben."
+    }
+   ],
+   "phrases": [],
+   "en": "the average, mean ø [f.! not il m...]",
+   "rank": 1004,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0921",
+   "it": "legno",
+   "de": "das Holz",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "legni",
+   "examples": [
+    {
+     "it": "Il tavolo è di legno.",
+     "de": "Der Tisch ist aus Holz."
+    }
+   ],
+   "phrases": [],
+   "en": "the wood (material), sailing ship",
+   "rank": 921,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-1464",
+   "it": "regno",
+   "de": "das Königreich; das Reich",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "regni",
+   "examples": [
+    {
+     "it": "Il Regno Unito non è nell'Unione Europea.",
+     "de": "Das Vereinigte Königreich ist nicht in der EU."
+    }
+   ],
+   "phrases": [],
+   "en": "the kingdom",
+   "rank": 1464,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0262",
+   "it": "causa",
+   "de": "die Ursache; der Prozess (Gericht)",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "cause",
+   "examples": [
+    {
+     "it": "Qual è la causa del problema?",
+     "de": "Was ist die Ursache des Problems?"
+    }
+   ],
+   "phrases": [],
+   "en": "the cause, lawsuit",
+   "rank": 262,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-1485",
+   "it": "richiesta",
+   "de": "die Anfrage; die Bitte",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "richieste",
+   "examples": [
+    {
+     "it": "Ho una richiesta da farti.",
+     "de": "Ich habe eine Bitte an dich."
+    }
+   ],
+   "phrases": [],
+   "en": "the request, demand, claim, call",
+   "rank": 1485,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-0812",
+   "it": "impegno",
+   "de": "die Verpflichtung; der Einsatz; der Termin",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "impegni",
+   "examples": [
+    {
+     "it": "Domani ho molti impegni.",
+     "de": "Morgen habe ich viele Termine."
+    }
+   ],
+   "phrases": [],
+   "en": "the engagement, commitment",
+   "rank": 812,
+   "lesson": "l-0053"
+  },
+  {
+   "id": "w-1085",
+   "it": "nascosto",
+   "de": "versteckt; verborgen",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il tesoro è nascosto in giardino.",
+     "de": "Der Schatz ist im Garten versteckt."
+    }
+   ],
+   "phrases": [],
+   "en": "hidden",
+   "rank": 1085,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-1475",
+   "it": "responsabilità",
+   "de": "die Verantwortung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "responsabilità",
+   "examples": [
+    {
+     "it": "È una grande responsabilità.",
+     "de": "Das ist eine große Verantwortung."
+    }
+   ],
+   "phrases": [],
+   "en": "the responsibility, liability",
+   "rank": 1475,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-1950",
+   "it": "verso",
+   "de": "der Vers; die Richtung; der Laut (Tier)",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "versi",
+   "examples": [
+    {
+     "it": "Qual è il verso del gatto?",
+     "de": "Welchen Laut macht die Katze?"
+    }
+   ],
+   "phrases": [],
+   "en": "(poetry) verse",
+   "rank": 1950,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0842",
+   "it": "infilare",
+   "de": "hineinstecken; einfädeln; anziehen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Infila la chiave nella serratura.",
+     "de": "Steck den Schlüssel ins Schloss."
+    }
+   ],
+   "phrases": [],
+   "en": "to insert, tuck in, thread (a needle), take (a route)",
+   "rank": 842,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0630",
+   "it": "europeo",
+   "de": "europäisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Viviamo nell'Unione Europea.",
+     "de": "Wir leben in der Europäischen Union."
+    }
+   ],
+   "phrases": [],
+   "en": "European",
+   "rank": 630,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-1590",
+   "it": "scienza",
+   "de": "die Wissenschaft",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "scienze",
+   "examples": [
+    {
+     "it": "Mi interessa la scienza.",
+     "de": "Ich interessiere mich für Wissenschaft."
+    }
+   ],
+   "phrases": [],
+   "en": "the science, learning, knowledge",
+   "rank": 1590,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0126",
+   "it": "attaccare",
+   "de": "angreifen; ankleben; aufhängen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Attacca il poster al muro.",
+     "de": "Häng das Poster an die Wand."
+    }
+   ],
+   "phrases": [],
+   "en": "to attack, stick, attach, append",
+   "rank": 126,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0052",
+   "it": "altezza",
+   "de": "die Höhe; die Körpergröße",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "altezze",
+   "examples": [
+    {
+     "it": "Qual è la tua altezza?",
+     "de": "Wie groß bist du?"
+    }
+   ],
+   "phrases": [],
+   "en": "the height, altitude, tallness, stature",
+   "rank": 52,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-0608",
+   "it": "esempio",
+   "de": "das Beispiel",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "esempi",
+   "examples": [
+    {
+     "it": "Puoi farmi un esempio?",
+     "de": "Kannst du mir ein Beispiel geben?"
+    }
+   ],
+   "phrases": [],
+   "en": "the example, specimen",
+   "rank": 608,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-1503",
+   "it": "riguardo",
+   "de": "die Rücksicht; die Hinsicht",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "riguardi",
+   "examples": [
+    {
+     "it": "Non ho niente da dire al riguardo.",
+     "de": "Dazu habe ich nichts zu sagen."
+    }
+   ],
+   "phrases": [],
+   "en": "the respect, connection, regard, consideration, care",
+   "rank": 1503,
+   "lesson": "l-0054"
+  },
+  {
+   "id": "w-1629",
+   "it": "sensazione",
+   "de": "das Gefühl; die Empfindung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "sensazioni",
+   "examples": [
+    {
+     "it": "Ho la sensazione che qualcosa non va.",
+     "de": "Ich habe das Gefühl, dass etwas nicht stimmt."
+    }
+   ],
+   "phrases": [],
+   "en": "the sensation, feeling",
+   "rank": 1629,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0626",
+   "it": "estero",
+   "de": "ausländisch; Auslands-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha studiato in un paese estero.",
+     "de": "Sie hat im Ausland studiert."
+    }
+   ],
+   "phrases": [],
+   "en": "foreign, overseas",
+   "rank": 626,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0268",
+   "it": "cedere",
+   "de": "nachgeben; abtreten",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ha ceduto il posto a una signora.",
+     "de": "Er hat einer Dame seinen Platz überlassen."
+    }
+   ],
+   "phrases": [],
+   "en": "to retreat, yield, surrender",
+   "rank": 268,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0642",
+   "it": "falso",
+   "de": "falsch; gefälscht",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Questa banconota è falsa.",
+     "de": "Dieser Geldschein ist gefälscht."
+    }
+   ],
+   "phrases": [],
+   "en": "false, not true",
+   "rank": 642,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0900",
+   "it": "laboratorio",
+   "de": "das Labor; die Werkstatt",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "laboratori",
+   "examples": [
+    {
+     "it": "Lavora in un laboratorio di ricerca.",
+     "de": "Sie arbeitet in einem Forschungslabor."
+    }
+   ],
+   "phrases": [],
+   "en": "the lab, laboratory, workshop",
+   "rank": 900,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0692",
+   "it": "firma",
+   "de": "die Unterschrift",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "firme",
+   "examples": [
+    {
+     "it": "Serve la tua firma qui.",
+     "de": "Hier brauche ich deine Unterschrift."
+    }
+   ],
+   "phrases": [],
+   "en": "the signature",
+   "rank": 692,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-1913",
+   "it": "uno",
+   "de": "eins; ein (vor s+Konsonant, z, gn …)",
+   "pos": "num",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ho uno zaino nuovo.",
+     "de": "Ich habe einen neuen Rucksack."
+    }
+   ],
+   "phrases": [],
+   "en": "one, an, a, 1 (indef. article, m. sg.)",
+   "rank": 1913,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-1178",
+   "it": "organizzare",
+   "de": "organisieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Organizziamo una festa per Marco.",
+     "de": "Wir organisieren eine Party für Marco."
+    }
+   ],
+   "phrases": [],
+   "en": "to organize, arrange",
+   "rank": 1178,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0742",
+   "it": "genere",
+   "de": "die Art; die Gattung; das Genre; das Geschlecht",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "generi",
+   "examples": [
+    {
+     "it": "Che genere di musica ascolti?",
+     "de": "Welche Art von Musik hörst du?"
+    }
+   ],
+   "phrases": [],
+   "en": "the gender, genre",
+   "rank": 742,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-0428",
+   "it": "costa",
+   "de": "die Küste",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "coste",
+   "examples": [
+    {
+     "it": "Abbiamo fatto un giro lungo la costa.",
+     "de": "Wir haben eine Tour entlang der Küste gemacht."
+    }
+   ],
+   "phrases": [],
+   "en": "the coast, shore, slope, rib",
+   "rank": 428,
+   "lesson": "l-0055"
+  },
+  {
+   "id": "w-1218",
+   "it": "pari",
+   "de": "gleich; gerade (Zahl)",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Due e quattro sono numeri pari.",
+     "de": "Zwei und vier sind gerade Zahlen."
+    }
+   ],
+   "phrases": [],
+   "en": "equal, even",
+   "rank": 1218,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0122",
+   "it": "assoluto",
+   "de": "absolut; völlig",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "È il silenzio assoluto.",
+     "de": "Es ist absolute Stille."
+    }
+   ],
+   "phrases": [],
+   "en": "absolute, complete, total",
+   "rank": 122,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0247",
+   "it": "carino",
+   "de": "hübsch; nett; süß",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Che vestito carino!",
+     "de": "Was für ein hübsches Kleid!"
+    }
+   ],
+   "phrases": [],
+   "en": "cute, pretty",
+   "rank": 247,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0355",
+   "it": "comprendere",
+   "de": "verstehen; umfassen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il prezzo comprende la colazione.",
+     "de": "Der Preis beinhaltet das Frühstück."
+    }
+   ],
+   "phrases": [],
+   "en": "to comprise, grasp",
+   "rank": 355,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-1344",
+   "it": "prete",
+   "de": "der Priester",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "preti",
+   "examples": [
+    {
+     "it": "Il prete celebra la messa.",
+     "de": "Der Priester hält die Messe."
+    }
+   ],
+   "phrases": [],
+   "en": "the priest, clergyman, minister, pastor",
+   "rank": 1344,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-1562",
+   "it": "saluto",
+   "de": "der Gruß",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "saluti",
+   "examples": [
+    {
+     "it": "Tanti saluti da Roma!",
+     "de": "Viele Grüße aus Rom!"
+    }
+   ],
+   "phrases": [],
+   "en": "(the) hello, good morning, good night, goodbye, farewell, geetings, regards",
+   "rank": 1562,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0260",
+   "it": "cattivo",
+   "de": "böse; schlecht",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il cane non è cattivo.",
+     "de": "Der Hund ist nicht böse."
+    }
+   ],
+   "phrases": [],
+   "en": "bad, wicked, naughty",
+   "rank": 260,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0083",
+   "it": "anzi",
+   "de": "im Gegenteil; vielmehr",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non sono stanco, anzi!",
+     "de": "Ich bin nicht müde, im Gegenteil!"
+    }
+   ],
+   "phrases": [],
+   "en": "on the contrary, (or) rather, (or) better still, indeed",
+   "rank": 83,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0275",
+   "it": "centro",
+   "de": "die Mitte; das Zentrum; die Innenstadt",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "centri",
+   "examples": [
+    {
+     "it": "Andiamo in centro a fare shopping.",
+     "de": "Wir gehen in die Stadt zum Einkaufen."
+    }
+   ],
+   "phrases": [],
+   "en": "the centre, center, core, heart, downtown, midpoint ✛",
+   "rank": 275,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-1836",
+   "it": "teoria",
+   "de": "die Theorie",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "teorie",
+   "examples": [
+    {
+     "it": "In teoria è facile.",
+     "de": "Theoretisch ist es einfach."
+    }
+   ],
+   "phrases": [],
+   "en": "the theory",
+   "rank": 1836,
+   "lesson": "l-0056"
+  },
+  {
+   "id": "w-0768",
+   "it": "giù",
+   "de": "unten; hinunter",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ti aspetto giù.",
+     "de": "Ich warte unten auf dich."
+    }
+   ],
+   "phrases": [],
+   "en": "down, downstairs, below, low, depressed",
+   "rank": 768,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-1295",
+   "it": "poiché",
+   "de": "da; weil",
+   "pos": "conj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Poiché pioveva, siamo rimasti a casa.",
+     "de": "Da es regnete, sind wir zu Hause geblieben."
+    }
+   ],
+   "phrases": [],
+   "en": "since, because, as",
+   "rank": 1295,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-1404",
+   "it": "qualche",
+   "de": "einige; ein paar",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Resto qualche giorno a Napoli.",
+     "de": "Ich bleibe ein paar Tage in Neapel."
+    }
+   ],
+   "phrases": [],
+   "en": "a few, any, some",
+   "rank": 1404,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-1423",
+   "it": "quindi",
+   "de": "also; deshalb",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Sono stanco, quindi vado a letto.",
+     "de": "Ich bin müde, also gehe ich ins Bett."
+    }
+   ],
+   "phrases": [],
+   "en": "thus, so, thereby, hence, then",
+   "rank": 1423,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0654",
+   "it": "fatto",
+   "de": "die Tatsache; das Ereignis",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "fatti",
+   "examples": [
+    {
+     "it": "Il fatto è che non ho soldi.",
+     "de": "Tatsache ist, dass ich kein Geld habe."
+    }
+   ],
+   "phrases": [],
+   "en": "the fact, event, occurrence, matter, affair, business, action, story",
+   "rank": 654,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0062",
+   "it": "americano",
+   "de": "amerikanisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mi piace il cinema americano.",
+     "de": "Ich mag das amerikanische Kino."
+    }
+   ],
+   "phrases": [],
+   "en": "American, pertaining to America (often: US)",
+   "rank": 62,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0918",
+   "it": "legge",
+   "de": "das Gesetz",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "leggi",
+   "examples": [
+    {
+     "it": "Nessuno è sopra la legge.",
+     "de": "Niemand steht über dem Gesetz."
+    }
+   ],
+   "phrases": [],
+   "en": "the law, body of rules ⚖",
+   "rank": 918,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-1256",
+   "it": "perfino",
+   "de": "sogar",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "È venuto perfino il nonno.",
+     "de": "Sogar der Opa ist gekommen."
+    }
+   ],
+   "phrases": [],
+   "en": "even, just",
+   "rank": 1256,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0276",
+   "it": "cercare",
+   "de": "suchen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Cerco le mie chiavi.",
+     "de": "Ich suche meine Schlüssel."
+    }
+   ],
+   "phrases": [],
+   "en": "to look for, seek, search",
+   "rank": 276,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-1532",
+   "it": "ritorno",
+   "de": "die Rückkehr; die Rückfahrt",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "ritorni",
+   "examples": [
+    {
+     "it": "Il biglietto di ritorno costa meno.",
+     "de": "Die Rückfahrkarte kostet weniger."
+    }
+   ],
+   "phrases": [],
+   "en": "the return, comeback",
+   "rank": 1532,
+   "lesson": "l-0057"
+  },
+  {
+   "id": "w-0897",
+   "it": "là",
+   "de": "dort; da drüben",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Mettilo là, sul tavolo.",
+     "de": "Leg es da drüben auf den Tisch."
+    }
+   ],
+   "phrases": [],
+   "en": "there, over there (not la, lì, ci)",
+   "rank": 897,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0832",
+   "it": "indice",
+   "de": "der Zeigefinger; das Inhaltsverzeichnis; der Index",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "indici",
+   "examples": [
+    {
+     "it": "Guarda l'indice del libro.",
+     "de": "Schau ins Inhaltsverzeichnis des Buches."
+    }
+   ],
+   "phrases": [],
+   "en": "the index, index finger, indication, sign, rating ☚",
+   "rank": 832,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0818",
+   "it": "importare",
+   "de": "wichtig sein; importieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Non importa.",
+     "de": "Das macht nichts."
+    }
+   ],
+   "phrases": [],
+   "en": "to import, heed",
+   "rank": 818,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0516",
+   "it": "dirigere",
+   "de": "leiten; dirigieren",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Dirige un'azienda di cinquanta persone.",
+     "de": "Sie leitet eine Firma mit fünfzig Leuten."
+    }
+   ],
+   "phrases": [],
+   "en": "to direct, head",
+   "rank": 516,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0909",
+   "it": "lavare",
+   "de": "waschen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Lava i piatti, per favore.",
+     "de": "Spül bitte das Geschirr."
+    }
+   ],
+   "phrases": [],
+   "en": "to wash",
+   "rank": 909,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-1436",
+   "it": "ragazzino",
+   "de": "der kleine Junge; der Bub",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "ragazzini",
+   "examples": [
+    {
+     "it": "Un ragazzino gioca a pallone in strada.",
+     "de": "Ein kleiner Junge spielt auf der Straße Fußball."
+    }
+   ],
+   "phrases": [],
+   "en": "the young boy, little boy, kid, teenager",
+   "rank": 1436,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0473",
+   "it": "dente",
+   "de": "der Zahn",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "denti",
+   "examples": [
+    {
+     "it": "Mi fa male un dente.",
+     "de": "Mir tut ein Zahn weh."
+    }
+   ],
+   "phrases": [],
+   "en": "the tooth, cog",
+   "rank": 473,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0274",
+   "it": "centrale",
+   "de": "zentral; Haupt-",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "La stazione centrale è vicina.",
+     "de": "Der Hauptbahnhof ist in der Nähe."
+    }
+   ],
+   "phrases": [],
+   "en": "central, main",
+   "rank": 274,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-0398",
+   "it": "contesto",
+   "de": "der Zusammenhang; der Kontext",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "contesti",
+   "examples": [
+    {
+     "it": "Dipende dal contesto.",
+     "de": "Das hängt vom Zusammenhang ab."
+    }
+   ],
+   "phrases": [],
+   "en": "the context",
+   "rank": 398,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-1179",
+   "it": "organizzazione",
+   "de": "die Organisation",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "f",
+   "plural": "organizzazioni",
+   "examples": [
+    {
+     "it": "L'organizzazione della festa è stata perfetta.",
+     "de": "Die Organisation des Festes war perfekt."
+    }
+   ],
+   "phrases": [],
+   "en": "the organization, arrangement, planning",
+   "rank": 1179,
+   "lesson": "l-0058"
+  },
+  {
+   "id": "w-1500",
+   "it": "riflettere",
+   "de": "nachdenken; spiegeln",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Devo riflettere prima di decidere.",
+     "de": "Ich muss nachdenken, bevor ich entscheide."
+    }
+   ],
+   "phrases": [],
+   "en": "to reflect, mirror, think over, consider",
+   "rank": 1500,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-1667",
+   "it": "signorina",
+   "de": "das Fräulein; die junge Dame",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "signorine",
+   "examples": [
+    {
+     "it": "Signorina, ha dimenticato la borsa!",
+     "de": "Junge Frau, Sie haben Ihre Tasche vergessen!"
+    }
+   ],
+   "phrases": [],
+   "en": "young lady, miss",
+   "rank": 1667,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-1176",
+   "it": "orecchio",
+   "de": "das Ohr",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "orecchie",
+   "examples": [
+    {
+     "it": "Mi fa male l'orecchio.",
+     "de": "Mir tut das Ohr weh."
+    }
+   ],
+   "phrases": [],
+   "en": "the ear, hearing",
+   "rank": 1176,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-1480",
+   "it": "ricerca",
+   "de": "die Suche; die Forschung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "ricerche",
+   "examples": [
+    {
+     "it": "Lavora nella ricerca medica.",
+     "de": "Er arbeitet in der medizinischen Forschung."
+    }
+   ],
+   "phrases": [],
+   "en": "the quest, search, research, hunt, pursuit, study, paper, investigation, survey ⌕",
+   "rank": 1480,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-1205",
+   "it": "paio",
+   "de": "das Paar",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "paia",
+   "examples": [
+    {
+     "it": "Ho comprato un paio di scarpe.",
+     "de": "Ich habe ein Paar Schuhe gekauft."
+    }
+   ],
+   "phrases": [],
+   "en": "the pair",
+   "rank": 1205,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0858",
+   "it": "insieme",
+   "de": "zusammen",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Andiamo insieme?",
+     "de": "Gehen wir zusammen?"
+    }
+   ],
+   "phrases": [],
+   "en": "together, at the same time",
+   "rank": 858,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0550",
+   "it": "dopo",
+   "de": "danach; später; nach",
+   "pos": "adv",
+   "article": null,
+   "examples": [
+    {
+     "it": "Ci vediamo dopo!",
+     "de": "Bis später!"
+    }
+   ],
+   "phrases": [],
+   "en": "afterwards, later, after",
+   "rank": 550,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0323",
+   "it": "collega",
+   "de": "der Kollege",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "colleghi",
+   "examples": [
+    {
+     "it": "Vado a pranzo con un collega.",
+     "de": "Ich gehe mit einem Kollegen zu Mittag essen."
+    }
+   ],
+   "phrases": [],
+   "en": "the colleague [m.! (f.)]",
+   "rank": 323,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0491",
+   "it": "diamante",
+   "de": "der Diamant",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "diamanti",
+   "examples": [
+    {
+     "it": "L'anello ha un piccolo diamante.",
+     "de": "Der Ring hat einen kleinen Diamanten."
+    }
+   ],
+   "phrases": [],
+   "en": "the diamond",
+   "rank": 491,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-1564",
+   "it": "salvo",
+   "de": "gerettet; unversehrt",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Per fortuna sono tutti salvi.",
+     "de": "Zum Glück sind alle gerettet."
+    }
+   ],
+   "phrases": [],
+   "en": "safe, out of danger, saved, secure from, intact, undamaged",
+   "rank": 1564,
+   "lesson": "l-0059"
+  },
+  {
+   "id": "w-0037",
+   "it": "agente",
+   "de": "der Polizist; der Vertreter; der Agent",
+   "pos": "noun",
+   "article": "l'",
+   "gender": "m",
+   "plural": "agenti",
+   "examples": [
+    {
+     "it": "L'agente mi ha chiesto i documenti.",
+     "de": "Der Polizist hat mich nach meinen Papieren gefragt."
+    }
+   ],
+   "phrases": [],
+   "en": "the agent, representative, constable (rank)",
+   "rank": 37,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1582",
+   "it": "scelta",
+   "de": "die Wahl; die Auswahl",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "scelte",
+   "examples": [
+    {
+     "it": "Hai fatto la scelta giusta.",
+     "de": "Du hast die richtige Wahl getroffen."
+    }
+   ],
+   "phrases": [],
+   "en": "the choice, selection, pleasure",
+   "rank": 1582,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1956",
+   "it": "via",
+   "de": "die Straße; der Weg",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "vie",
+   "examples": [
+    {
+     "it": "Abito in via Garibaldi.",
+     "de": "Ich wohne in der Via Garibaldi."
+    }
+   ],
+   "phrases": [],
+   "en": "the road, street, path",
+   "rank": 1956,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1851",
+   "it": "tetto",
+   "de": "das Dach",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "tetti",
+   "examples": [
+    {
+     "it": "Il gatto è sul tetto.",
+     "de": "Die Katze ist auf dem Dach."
+    }
+   ],
+   "phrases": [],
+   "en": "the roof, cap",
+   "rank": 1851,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1745",
+   "it": "sport",
+   "de": "der Sport",
+   "pos": "noun",
+   "article": "lo",
+   "gender": "m",
+   "plural": "sport",
+   "examples": [
+    {
+     "it": "Qual è il tuo sport preferito?",
+     "de": "Was ist dein Lieblingssport?"
+    }
+   ],
+   "phrases": [],
+   "en": "the sport",
+   "rank": 1745,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1597",
+   "it": "scorrere",
+   "de": "fließen; vergehen; scrollen",
+   "pos": "verb",
+   "article": null,
+   "examples": [
+    {
+     "it": "Il fiume scorre verso il mare.",
+     "de": "Der Fluss fließt zum Meer."
+    }
+   ],
+   "phrases": [],
+   "en": "to run, flow, stream, slide, glide, pass, skim, glance through",
+   "rank": 1597,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1608",
+   "it": "secolo",
+   "de": "das Jahrhundert",
+   "pos": "noun",
+   "article": "il",
+   "gender": "m",
+   "plural": "secoli",
+   "examples": [
+    {
+     "it": "Questa chiesa è del quindicesimo secolo.",
+     "de": "Diese Kirche stammt aus dem fünfzehnten Jahrhundert."
+    }
+   ],
+   "phrases": [],
+   "en": "the century (100yrs), age time, era",
+   "rank": 1608,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-0303",
+   "it": "cinese",
+   "de": "chinesisch",
+   "pos": "adj",
+   "article": null,
+   "examples": [
+    {
+     "it": "Stasera mangiamo cinese?",
+     "de": "Essen wir heute Abend chinesisch?"
+    }
+   ],
+   "phrases": [],
+   "en": "Chinese",
+   "rank": 303,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1868",
+   "it": "traduzione",
+   "de": "die Übersetzung",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "traduzioni",
+   "examples": [
+    {
+     "it": "La traduzione non è corretta.",
+     "de": "Die Übersetzung ist nicht korrekt."
+    }
+   ],
+   "phrases": [],
+   "en": "the translation",
+   "rank": 1868,
+   "lesson": "l-0060"
+  },
+  {
+   "id": "w-1288",
+   "it": "pistola",
+   "de": "die Pistole",
+   "pos": "noun",
+   "article": "la",
+   "gender": "f",
+   "plural": "pistole",
+   "examples": [
+    {
+     "it": "Il poliziotto ha una pistola.",
+     "de": "Der Polizist hat eine Pistole."
+    }
+   ],
+   "phrases": [],
+   "en": "the pistol, gun, revolver",
+   "rank": 1288,
+   "lesson": "l-0060"
+  }
+ ]
+}

@@ -1,11 +1,17 @@
 {
-  "contentVersion": 1,
+  "contentVersion": 2,
   "packs": [
     {
       "id": "woerter-01",
       "file": "packs/woerter-01.json",
       "version": 1,
       "sha256": "6b984ca89e7317f320bdef48d6883a1063edd10e1b7ba4dc1b8236d3ac3ddb0e"
+    },
+    {
+      "id": "woerter-02",
+      "file": "packs/woerter-02.json",
+      "version": 1,
+      "sha256": "c400b11bbecad1ee4b6aee39dedb476029a90b729babea2a89a81026204383dc"
     }
   ]
 }
