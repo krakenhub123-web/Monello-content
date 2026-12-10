@@ -1,494 +1,583 @@
 {
- "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://krakenhub123-web.github.io/Monello-content/schema/pack.schema.json",
- "title": "Monello Inhaltspaket",
- "description": "Ein Paket mit Lektionen, Wörtern und/oder Sätzen. Beschreibung: docs/CONTENT_FORMAT.md",
- "type": "object",
- "required": [
-  "id",
-  "title",
-  "lessons"
- ],
- "additionalProperties": false,
- "properties": {
-  "id": {
-   "type": "string",
-   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-   "description": "Paket-ID, entspricht dem Dateinamen ohne .json"
-  },
-  "title": {
-   "type": "string",
-   "minLength": 1
-  },
-  "description": {
-   "type": "string"
-  },
-  "lessons": {
-   "type": "array",
-   "items": {
-    "$ref": "#/$defs/lesson"
-   }
-  },
-  "words": {
-   "type": "array",
-   "items": {
-    "$ref": "#/$defs/word"
-   }
-  },
-  "sentences": {
-   "type": "array",
-   "items": {
-    "$ref": "#/$defs/sentence"
-   }
-  },
-  "prepositions": {
-   "type": "array",
-   "items": {
-    "$ref": "#/$defs/preposition"
-   }
-  },
-  "tenses": {
-   "type": "array",
-   "items": {
-    "$ref": "#/$defs/tense"
-   }
-  },
-  "guides": {
-   "type": "array",
-   "description": "Grammatik-Erklärungen zum Nachlesen (siehe data/grammar/erklaerungen.md)",
-   "items": {
-    "$ref": "#/$defs/guide"
-   }
-  }
- },
- "$defs": {
-  "lesson": {
-   "type": "object",
-   "required": [
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://krakenhub123-web.github.io/Monello-content/schema/pack.schema.json",
+  "title": "Monello Inhaltspaket",
+  "description": "Ein Paket mit Lektionen, Wörtern und/oder Sätzen. Beschreibung: docs/CONTENT_FORMAT.md",
+  "type": "object",
+  "required": [
     "id",
     "title",
-    "type",
-    "order"
-   ],
-   "additionalProperties": false,
-   "properties": {
+    "lessons"
+  ],
+  "additionalProperties": false,
+  "properties": {
     "id": {
-     "type": "string",
-     "pattern": "^l-[0-9]{4,}$"
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Paket-ID, entspricht dem Dateinamen ohne .json"
     },
     "title": {
-     "type": "string",
-     "minLength": 1
-    },
-    "type": {
-     "enum": [
-      "words",
-      "sentences"
-     ]
-    },
-    "order": {
-     "type": "integer",
-     "minimum": 0,
-     "description": "Sortierung innerhalb des Typs (aufsteigend)"
-    },
-    "chapter": {
-     "type": "string",
-     "minLength": 1,
-     "description": "Gruppierung auf dem Startbildschirm"
-    },
-    "retired": {
-     "type": "boolean"
-    }
-   }
-  },
-  "example": {
-   "type": "object",
-   "required": [
-    "it",
-    "de"
-   ],
-   "additionalProperties": false,
-   "properties": {
-    "it": {
-     "type": "string",
-     "minLength": 1
-    },
-    "de": {
-     "type": "string",
-     "minLength": 1
-    }
-   }
-  },
-  "word": {
-   "type": "object",
-   "required": [
-    "id",
-    "it",
-    "de",
-    "pos",
-    "article",
-    "examples",
-    "lesson"
-   ],
-   "additionalProperties": false,
-   "properties": {
-    "id": {
-     "type": "string",
-     "pattern": "^w-[0-9]{4,}$"
-    },
-    "it": {
-     "type": "string",
-     "minLength": 1
-    },
-    "de": {
-     "type": "string",
-     "minLength": 1
-    },
-    "pos": {
-     "enum": [
-      "noun",
-      "verb",
-      "vprep",
-      "adj",
-      "adv",
-      "pron",
-      "prep",
-      "conj",
-      "num",
-      "art",
-      "interj",
-      "other"
-     ],
-     "description": "vprep = Verb + Präposition (z. B. wachten op)"
-    },
-    "article": {
-     "type": [
-      "string",
-      "null"
-     ],
-     "enum": [
-      "il",
-      "lo",
-      "la",
-      "l'",
-      "i",
-      "gli",
-      "le",
-      null
-     ],
-     "description": "bestimmter Artikel (nur Nomen). Singular il/lo/la/l', reine Pluralwörter i/gli/le"
-    },
-    "examples": {
-     "type": "array",
-     "items": {
-      "$ref": "#/$defs/example"
-     }
-    },
-    "lesson": {
-     "type": "string",
-     "pattern": "^l-[0-9]{4,}$"
-    },
-    "phrases": {
-     "type": "array",
-     "items": {
-      "type": "object",
-      "required": [
-       "it",
-       "de",
-       "example"
-      ],
-      "additionalProperties": false,
-      "properties": {
-       "it": {
-        "type": "string",
-        "minLength": 1
-       },
-       "de": {
-        "type": "string",
-        "minLength": 1
-       },
-       "example": {
-        "$ref": "#/$defs/example"
-       }
-      }
-     }
-    },
-    "en": {
-     "type": "string"
-    },
-    "rank": {
-     "type": "integer",
-     "minimum": 1,
-     "description": "Zeile in Resources/Italienisch_5000_Woerter.csv (= Nummer der ID)"
-    },
-    "retired": {
-     "type": "boolean"
-    },
-    "plural": {
-     "type": [
-      "string",
-      "null"
-     ],
-     "description": "Pluralform ohne Artikel (z. B. libri). Bei reinen Pluralwörtern = it."
-    },
-    "articleMeaning": {
-     "type": "boolean",
-     "description": "true = der Artikel ändert die Bedeutung (z. B. il capitale / la capitale) → nicht in der Artikel-Übung"
-    },
-    "prep": {
-     "type": "string",
-     "description": "nur vprep: Präposition(en), Varianten mit /"
-    },
-    "reflexive": {
-     "enum": [
-      "ja",
-      "nein",
-      "optional"
-     ]
-    },
-    "level": {
-     "type": "string",
-     "description": "nur vprep: Stufe (basis, 2000-3000, …)"
-    },
-    "expr": {
-     "type": "boolean",
-     "description": "nur vprep: Ausdruck statt einfaches Verb (z. B. trots zijn op)"
-    },
-    "gender": {
-     "type": [
-      "string",
-      "null"
-     ],
-     "enum": [
-      "m",
-      "f",
-      null
-     ],
-     "description": "Geschlecht (nur Nomen): m = maskulin, f = feminin"
-    }
-   }
-  },
-  "sentence": {
-   "type": "object",
-   "required": [
-    "id",
-    "it",
-    "de",
-    "category",
-    "hint",
-    "lesson"
-   ],
-   "additionalProperties": false,
-   "properties": {
-    "id": {
-     "type": "string",
-     "pattern": "^s-[0-9]{4,}$"
-    },
-    "it": {
-     "type": "string",
-     "minLength": 1
-    },
-    "de": {
-     "type": "string",
-     "minLength": 1
-    },
-    "category": {
-     "type": "string",
-     "minLength": 1
-    },
-    "hint": {
-     "type": [
-      "string",
-      "null"
-     ]
-    },
-    "lesson": {
-     "type": "string",
-     "pattern": "^l-[0-9]{4,}$"
-    },
-    "retired": {
-     "type": "boolean"
-    }
-   }
-  },
-  "preposition": {
-   "type": "object",
-   "required": [
-    "id",
-    "it",
-    "answer",
-    "de"
-   ],
-   "additionalProperties": false,
-   "properties": {
-    "id": {
-     "type": "string",
-     "pattern": "^p-[0-9]{4,}$"
-    },
-    "it": {
-     "type": "string",
-     "minLength": 1,
-     "pattern": "___"
-    },
-    "answer": {
-     "type": "string",
-     "minLength": 1,
-     "description": "richtige Präposition, Varianten mit |"
-    },
-    "de": {
-     "type": "string",
-     "minLength": 1
-    },
-    "retired": {
-     "type": "boolean"
-    }
-   }
-  },
-  "tense": {
-   "type": "object",
-   "required": [
-    "id",
-    "inf",
-    "de",
-    "pres",
-    "cong",
-    "impf",
-    "fut",
-    "part",
-    "aux",
-    "obj"
-   ],
-   "additionalProperties": false,
-   "properties": {
-    "id": {
-     "type": "string",
-     "pattern": "^t-[0-9]{4,}$"
-    },
-    "inf": {
-     "type": "string",
-     "minLength": 1
-    },
-    "de": {
-     "type": "string",
-     "minLength": 1
-    },
-    "pres": {
-     "type": "array",
-     "minItems": 6,
-     "maxItems": 6,
-     "items": {
       "type": "string",
       "minLength": 1
-     },
-     "description": "Presente: io, tu, lui/lei, noi, voi, loro; Varianten mit |"
     },
-    "cong": {
-     "type": "string",
-     "minLength": 1,
-     "description": "Congiuntivo presente Einzahl (che io/tu/lui)"
+    "description": {
+      "type": "string"
     },
-    "impf": {
-     "type": "string",
-     "minLength": 1,
-     "description": "Imperfetto-Stamm (Endungen -vo … -vano; essere fest eingebaut)"
+    "lessons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lesson"
+      }
     },
-    "fut": {
-     "type": "string",
-     "minLength": 1,
-     "description": "Futur-Stamm (Futuro und Condizionale)"
+    "words": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/word"
+      }
     },
-    "part": {
-     "type": "string",
-     "minLength": 1,
-     "description": "Partizip, männlich Einzahl"
+    "sentences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sentence"
+      }
     },
-    "aux": {
-     "type": "string",
-     "enum": [
-      "avere",
-      "essere"
-     ]
+    "prepositions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/preposition"
+      }
     },
-    "obj": {
-     "type": "string"
+    "tenses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tense"
+      }
     },
-    "retired": {
-     "type": "boolean"
+    "guides": {
+      "type": "array",
+      "description": "Grammatik-Erklärungen zum Nachlesen (siehe data/grammar/erklaerungen.md)",
+      "items": {
+        "$ref": "#/$defs/guide"
+      }
+    },
+    "book": {
+      "$ref": "#/$defs/book"
     }
-   }
   },
-  "guide": {
-   "type": "object",
-   "required": [
-    "id",
-    "title",
-    "short",
-    "group",
-    "sections"
-   ],
-   "additionalProperties": false,
-   "properties": {
-    "id": {
-     "type": "string",
-     "pattern": "^[a-z0-9-]+$"
-    },
-    "title": {
-     "type": "string",
-     "minLength": 1
-    },
-    "short": {
-     "type": "string"
-    },
-    "group": {
-     "type": "string",
-     "minLength": 1
-    },
-    "practice": {
-     "type": [
-      "string",
-      "null"
-     ]
-    },
-    "source": {
-     "type": "string"
-    },
-    "retired": {
-     "type": "boolean"
-    },
-    "sections": {
-     "type": "array",
-     "minItems": 1,
-     "items": {
+  "$defs": {
+    "lesson": {
       "type": "object",
       "required": [
-       "type",
-       "title",
-       "blocks"
+        "id",
+        "title",
+        "type",
+        "order"
       ],
       "additionalProperties": false,
       "properties": {
-       "type": {
-        "enum": [
-         "rule",
-         "how",
-         "when",
-         "examples",
-         "exceptions",
-         "mistakes",
-         "tip",
-         "summary"
-        ]
-       },
-       "title": {
-        "type": "string"
-       },
-       "blocks": {
-        "type": "array"
-       }
+        "id": {
+          "type": "string",
+          "pattern": "^l-[0-9]{4,}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "words",
+            "sentences"
+          ]
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Sortierung innerhalb des Typs (aufsteigend)"
+        },
+        "chapter": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Gruppierung auf dem Startbildschirm"
+        },
+        "retired": {
+          "type": "boolean"
+        }
       }
-     }
+    },
+    "example": {
+      "type": "object",
+      "required": [
+        "it",
+        "de"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "it": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "word": {
+      "type": "object",
+      "required": [
+        "id",
+        "it",
+        "de",
+        "pos",
+        "article",
+        "examples",
+        "lesson"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^w-[0-9]{4,}$"
+        },
+        "it": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pos": {
+          "enum": [
+            "noun",
+            "verb",
+            "vprep",
+            "adj",
+            "adv",
+            "pron",
+            "prep",
+            "conj",
+            "num",
+            "art",
+            "interj",
+            "other"
+          ],
+          "description": "vprep = Verb + Präposition (z. B. wachten op)"
+        },
+        "article": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "il",
+            "lo",
+            "la",
+            "l'",
+            "i",
+            "gli",
+            "le",
+            null
+          ],
+          "description": "bestimmter Artikel (nur Nomen). Singular il/lo/la/l', reine Pluralwörter i/gli/le"
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/example"
+          }
+        },
+        "lesson": {
+          "type": "string",
+          "pattern": "^l-[0-9]{4,}$"
+        },
+        "phrases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "it",
+              "de",
+              "example"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "it": {
+                "type": "string",
+                "minLength": 1
+              },
+              "de": {
+                "type": "string",
+                "minLength": 1
+              },
+              "example": {
+                "$ref": "#/$defs/example"
+              }
+            }
+          }
+        },
+        "en": {
+          "type": "string"
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Zeile in Resources/Italienisch_5000_Woerter.csv (= Nummer der ID)"
+        },
+        "retired": {
+          "type": "boolean"
+        },
+        "plural": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Pluralform ohne Artikel (z. B. libri). Bei reinen Pluralwörtern = it."
+        },
+        "articleMeaning": {
+          "type": "boolean",
+          "description": "true = der Artikel ändert die Bedeutung (z. B. il capitale / la capitale) → nicht in der Artikel-Übung"
+        },
+        "prep": {
+          "type": "string",
+          "description": "nur vprep: Präposition(en), Varianten mit /"
+        },
+        "reflexive": {
+          "enum": [
+            "ja",
+            "nein",
+            "optional"
+          ]
+        },
+        "level": {
+          "type": "string",
+          "description": "nur vprep: Stufe (basis, 2000-3000, …)"
+        },
+        "expr": {
+          "type": "boolean",
+          "description": "nur vprep: Ausdruck statt einfaches Verb (z. B. trots zijn op)"
+        },
+        "gender": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "m",
+            "f",
+            null
+          ],
+          "description": "Geschlecht (nur Nomen): m = maskulin, f = feminin"
+        }
+      }
+    },
+    "sentence": {
+      "type": "object",
+      "required": [
+        "id",
+        "it",
+        "de",
+        "category",
+        "hint",
+        "lesson"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^s-[0-9]{4,}$"
+        },
+        "it": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lesson": {
+          "type": "string",
+          "pattern": "^l-[0-9]{4,}$"
+        },
+        "retired": {
+          "type": "boolean"
+        }
+      }
+    },
+    "preposition": {
+      "type": "object",
+      "required": [
+        "id",
+        "it",
+        "answer",
+        "de"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^p-[0-9]{4,}$"
+        },
+        "it": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "___"
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1,
+          "description": "richtige Präposition, Varianten mit |"
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retired": {
+          "type": "boolean"
+        }
+      }
+    },
+    "tense": {
+      "type": "object",
+      "required": [
+        "id",
+        "inf",
+        "de",
+        "pres",
+        "cong",
+        "impf",
+        "fut",
+        "part",
+        "aux",
+        "obj"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^t-[0-9]{4,}$"
+        },
+        "inf": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pres": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Presente: io, tu, lui/lei, noi, voi, loro; Varianten mit |"
+        },
+        "cong": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Congiuntivo presente Einzahl (che io/tu/lui)"
+        },
+        "impf": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Imperfetto-Stamm (Endungen -vo … -vano; essere fest eingebaut)"
+        },
+        "fut": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Futur-Stamm (Futuro und Condizionale)"
+        },
+        "part": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Partizip, männlich Einzahl"
+        },
+        "aux": {
+          "type": "string",
+          "enum": [
+            "avere",
+            "essere"
+          ]
+        },
+        "obj": {
+          "type": "string"
+        },
+        "retired": {
+          "type": "boolean"
+        }
+      }
+    },
+    "guide": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "short",
+        "group",
+        "sections"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "short": {
+          "type": "string"
+        },
+        "group": {
+          "type": "string",
+          "minLength": 1
+        },
+        "practice": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "retired": {
+          "type": "boolean"
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "title",
+              "blocks"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "rule",
+                  "how",
+                  "when",
+                  "examples",
+                  "exceptions",
+                  "mistakes",
+                  "tip",
+                  "summary"
+                ]
+              },
+              "title": {
+                "type": "string"
+              },
+              "blocks": {
+                "type": "array"
+              }
+            }
+          }
+        }
+      }
+    },
+    "book": {
+      "type": "object",
+      "description": "Buch-Paket: welche Wörter in welchem Kapitel vorkommen (kein Buchtext). Mehrere Pakete eines Buchs werden über id zusammengeführt.",
+      "required": [
+        "id",
+        "title",
+        "author",
+        "chapterCount",
+        "chapters",
+        "entries"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string"
+        },
+        "credit": {
+          "type": "string",
+          "description": "Übersetzung, Verlag"
+        },
+        "chapterCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "n",
+              "title"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "title": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "entries": {
+          "type": "array",
+          "description": "Wörter in Buchreihenfolge: Kapitel des ersten Vorkommens, Anzahl, Formen im Text",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "ch"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^w-[0-9]{4,}$"
+              },
+              "ch": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "forms": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
     }
-   }
   }
- }
 }

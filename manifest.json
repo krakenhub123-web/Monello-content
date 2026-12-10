@@ -1,5 +1,5 @@
 {
-  "contentVersion": 4,
+  "contentVersion": 5,
   "packs": [
     {
       "id": "woerter-01",
@@ -30,6 +30,12 @@
       "file": "packs/verben-praeposition.json",
       "version": 1,
       "sha256": "3b433e24fdc252363e3e6f9d956f22507c7c9a4f9e439a0963eabd1398f13377"
+    },
+    {
+      "id": "buch-nessuno-1",
+      "file": "packs/buch-nessuno-1.json",
+      "version": 1,
+      "sha256": "628fa750a34967c33c3a46d48a476e9614d96c24ca8eedb72f8c02cb2e84a237"
     }
   ]
 }
