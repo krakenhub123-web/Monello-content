@@ -1,5 +1,5 @@
 {
-  "contentVersion": 3,
+  "contentVersion": 4,
   "packs": [
     {
       "id": "woerter-01",
@@ -16,8 +16,20 @@
     {
       "id": "grammatik",
       "file": "packs/grammatik.json",
+      "version": 2,
+      "sha256": "2834444bc649e03b2ca9d57c22f27f2cfbc22826789399a4f5f0a3bbda5591e7"
+    },
+    {
+      "id": "saetze-01",
+      "file": "packs/saetze-01.json",
       "version": 1,
-      "sha256": "7b33cb01e4c3ed6f66405d01bc38a892c9e7d6ff7ebfa204f39ab0949523270e"
+      "sha256": "deff781124f86841a8fa7f7d5d5b3dd6df79972d968eeb633e55162fb466de4f"
+    },
+    {
+      "id": "verben-praeposition",
+      "file": "packs/verben-praeposition.json",
+      "version": 1,
+      "sha256": "3b433e24fdc252363e3e6f9d956f22507c7c9a4f9e439a0963eabd1398f13377"
     }
   ]
 }

@@ -1,0 +1,644 @@
+{
+ "id": "verben-praeposition",
+ "title": "Verben mit Präposition",
+ "description": "pensare a, parlare di, aver bisogno di … – Verben und Ausdrücke mit fester Präposition.",
+ "lessons": [
+  {
+   "id": "l-0301",
+   "title": "Verben mit Präposition 1",
+   "chapter": "Verben mit Präposition",
+   "type": "words",
+   "order": 5010
+  },
+  {
+   "id": "l-0302",
+   "title": "Verben mit Präposition 2",
+   "chapter": "Verben mit Präposition",
+   "type": "words",
+   "order": 5020
+  },
+  {
+   "id": "l-0303",
+   "title": "Verben mit Präposition 3",
+   "chapter": "Verben mit Präposition",
+   "type": "words",
+   "order": 5030
+  },
+  {
+   "id": "l-0304",
+   "title": "Verben mit Präposition 4",
+   "chapter": "Verben mit Präposition",
+   "type": "words",
+   "order": 5040
+  },
+  {
+   "id": "l-0305",
+   "title": "Verben mit Präposition 5",
+   "chapter": "Verben mit Präposition",
+   "type": "words",
+   "order": 5050
+  }
+ ],
+ "words": [
+  {
+   "id": "w-6001",
+   "it": "pensare a",
+   "de": "denken an",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Penso spesso a mia nonna.",
+     "de": "Ich denke oft an meine Großmutter."
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6002",
+   "it": "parlare di",
+   "de": "sprechen über; reden von",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Di che cosa parlate?",
+     "de": "Worüber redet ihr?"
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6003",
+   "it": "aver bisogno di",
+   "de": "brauchen",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Ho bisogno di un caffè.",
+     "de": "Ich brauche einen Kaffee."
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6004",
+   "it": "aver voglia di",
+   "de": "Lust haben auf; Lust haben zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Ho voglia di un gelato.",
+     "de": "Ich habe Lust auf ein Eis."
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6005",
+   "it": "aver paura di",
+   "de": "Angst haben vor",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Ha paura del buio.",
+     "de": "Er hat Angst vor der Dunkelheit."
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6006",
+   "it": "credere a",
+   "de": "glauben (jemandem, etwas)",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Non credo a questa storia.",
+     "de": "Ich glaube diese Geschichte nicht."
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6007",
+   "it": "credere in",
+   "de": "glauben an",
+   "pos": "vprep",
+   "article": null,
+   "prep": "in",
+   "examples": [
+    {
+     "it": "Credo in te.",
+     "de": "Ich glaube an dich."
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6008",
+   "it": "cominciare a",
+   "de": "anfangen zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Comincio a capire.",
+     "de": "Ich fange an zu verstehen."
+    }
+   ],
+   "lesson": "l-0301"
+  },
+  {
+   "id": "w-6009",
+   "it": "finire di",
+   "de": "aufhören zu; fertig werden mit",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Ho finito di lavorare.",
+     "de": "Ich bin mit der Arbeit fertig."
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6010",
+   "it": "smettere di",
+   "de": "aufhören zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Ho smesso di fumare.",
+     "de": "Ich habe aufgehört zu rauchen."
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6011",
+   "it": "cercare di",
+   "de": "versuchen zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Cerco di dormire.",
+     "de": "Ich versuche zu schlafen."
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6012",
+   "it": "decidere di",
+   "de": "beschließen zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Abbiamo deciso di partire.",
+     "de": "Wir haben beschlossen abzureisen."
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6013",
+   "it": "aiutare a",
+   "de": "helfen zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Mi aiuti a portare la valigia?",
+     "de": "Hilfst du mir, den Koffer zu tragen?"
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6014",
+   "it": "imparare a",
+   "de": "lernen zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Sto imparando a nuotare.",
+     "de": "Ich lerne gerade schwimmen."
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6015",
+   "it": "riuscire a",
+   "de": "schaffen zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Non riesco a dormire.",
+     "de": "Ich kann nicht schlafen."
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6016",
+   "it": "continuare a",
+   "de": "weitermachen mit; weiter …",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Continua a piovere.",
+     "de": "Es regnet weiter."
+    }
+   ],
+   "lesson": "l-0302"
+  },
+  {
+   "id": "w-6017",
+   "it": "dimenticare di",
+   "de": "vergessen zu",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Ho dimenticato di chiamarti.",
+     "de": "Ich habe vergessen, dich anzurufen."
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6018",
+   "it": "ricordarsi di",
+   "de": "sich erinnern an; daran denken",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Ti ricordi di me?",
+     "de": "Erinnerst du dich an mich?"
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6019",
+   "it": "occuparsi di",
+   "de": "sich kümmern um",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Mi occupo io dei bambini.",
+     "de": "Ich kümmere mich um die Kinder."
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6020",
+   "it": "innamorarsi di",
+   "de": "sich verlieben in",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Si è innamorata di un pittore.",
+     "de": "Sie hat sich in einen Maler verliebt."
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6021",
+   "it": "interessarsi di",
+   "de": "sich interessieren für",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Mi interesso di musica.",
+     "de": "Ich interessiere mich für Musik."
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6022",
+   "it": "fidarsi di",
+   "de": "vertrauen",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Mi fido di te.",
+     "de": "Ich vertraue dir."
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6023",
+   "it": "lamentarsi di",
+   "de": "sich beschweren über",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Si lamenta sempre del tempo.",
+     "de": "Er beschwert sich immer über das Wetter."
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6024",
+   "it": "accorgersi di",
+   "de": "bemerken",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Non mi sono accorto di niente.",
+     "de": "Ich habe nichts bemerkt."
+    }
+   ],
+   "lesson": "l-0303"
+  },
+  {
+   "id": "w-6025",
+   "it": "abituarsi a",
+   "de": "sich gewöhnen an",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Mi sono abituato al freddo.",
+     "de": "Ich habe mich an die Kälte gewöhnt."
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6026",
+   "it": "partecipare a",
+   "de": "teilnehmen an",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Partecipo a un corso d'italiano.",
+     "de": "Ich nehme an einem Italienischkurs teil."
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6027",
+   "it": "rinunciare a",
+   "de": "verzichten auf",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Non rinuncio al caffè.",
+     "de": "Ich verzichte nicht auf den Kaffee."
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6028",
+   "it": "giocare a",
+   "de": "spielen (Spiel, Sport)",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Giochiamo a carte?",
+     "de": "Spielen wir Karten?"
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6029",
+   "it": "assomigliare a",
+   "de": "ähneln",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Assomigli a tuo padre.",
+     "de": "Du ähnelst deinem Vater."
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6030",
+   "it": "servire a",
+   "de": "nützen; gut sein für",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "A cosa serve?",
+     "de": "Wozu dient das?"
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6031",
+   "it": "dipendere da",
+   "de": "abhängen von",
+   "pos": "vprep",
+   "article": null,
+   "prep": "da",
+   "examples": [
+    {
+     "it": "Dipende dal tempo.",
+     "de": "Das hängt vom Wetter ab."
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6032",
+   "it": "andare a",
+   "de": "gehen zu (+ Infinitiv)",
+   "pos": "vprep",
+   "article": null,
+   "prep": "a",
+   "examples": [
+    {
+     "it": "Vado a prendere il pane.",
+     "de": "Ich gehe Brot holen."
+    }
+   ],
+   "lesson": "l-0304"
+  },
+  {
+   "id": "w-6033",
+   "it": "sposarsi con",
+   "de": "heiraten",
+   "pos": "vprep",
+   "article": null,
+   "prep": "con",
+   "examples": [
+    {
+     "it": "Si è sposato con una francese.",
+     "de": "Er hat eine Französin geheiratet."
+    }
+   ],
+   "lesson": "l-0305"
+  },
+  {
+   "id": "w-6034",
+   "it": "arrabbiarsi con",
+   "de": "sich ärgern über; böse sein auf",
+   "pos": "vprep",
+   "article": null,
+   "prep": "con",
+   "examples": [
+    {
+     "it": "Non arrabbiarti con me!",
+     "de": "Sei nicht böse auf mich!"
+    }
+   ],
+   "lesson": "l-0305"
+  },
+  {
+   "id": "w-6035",
+   "it": "uscire con",
+   "de": "ausgehen mit",
+   "pos": "vprep",
+   "article": null,
+   "prep": "con",
+   "examples": [
+    {
+     "it": "Esco con Luca stasera.",
+     "de": "Ich gehe heute Abend mit Luca aus."
+    }
+   ],
+   "lesson": "l-0305"
+  },
+  {
+   "id": "w-6036",
+   "it": "ringraziare per",
+   "de": "danken für",
+   "pos": "vprep",
+   "article": null,
+   "prep": "per",
+   "examples": [
+    {
+     "it": "Ti ringrazio per l'aiuto.",
+     "de": "Ich danke dir für die Hilfe."
+    }
+   ],
+   "lesson": "l-0305"
+  },
+  {
+   "id": "w-6037",
+   "it": "preoccuparsi per",
+   "de": "sich Sorgen machen um",
+   "pos": "vprep",
+   "article": null,
+   "prep": "per",
+   "examples": [
+    {
+     "it": "Mi preoccupo per te.",
+     "de": "Ich mache mir Sorgen um dich."
+    }
+   ],
+   "lesson": "l-0305"
+  },
+  {
+   "id": "w-6038",
+   "it": "passare per",
+   "de": "vorbeikommen; gehen über",
+   "pos": "vprep",
+   "article": null,
+   "prep": "per",
+   "examples": [
+    {
+     "it": "Passo per Bologna.",
+     "de": "Ich fahre über Bologna."
+    }
+   ],
+   "lesson": "l-0305"
+  },
+  {
+   "id": "w-6039",
+   "it": "sognare di",
+   "de": "träumen von",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Sogno di vivere al mare.",
+     "de": "Ich träume davon, am Meer zu leben."
+    }
+   ],
+   "lesson": "l-0305"
+  },
+  {
+   "id": "w-6040",
+   "it": "essere contento di",
+   "de": "sich freuen über; zufrieden sein mit",
+   "pos": "vprep",
+   "article": null,
+   "prep": "di",
+   "examples": [
+    {
+     "it": "Sono contento del risultato.",
+     "de": "Ich bin mit dem Ergebnis zufrieden."
+    }
+   ],
+   "lesson": "l-0305"
+  }
+ ]
+}

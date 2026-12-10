@@ -1,0 +1,1855 @@
+{
+ "id": "saetze-01",
+ "title": "Alltagssätze",
+ "description": "Begrüßen, Höflichkeit, Kennenlernen, Café, Einkaufen, Unterwegs, Verabreden, Reaktionen, Redewendungen und Sprichwörter.",
+ "lessons": [
+  {
+   "id": "l-0201",
+   "title": "Begrüßen & Verabschieden 1",
+   "chapter": "Begrüßen & Verabschieden",
+   "type": "sentences",
+   "order": 10
+  },
+  {
+   "id": "l-0202",
+   "title": "Begrüßen & Verabschieden 2",
+   "chapter": "Begrüßen & Verabschieden",
+   "type": "sentences",
+   "order": 20
+  },
+  {
+   "id": "l-0203",
+   "title": "Begrüßen & Verabschieden 3",
+   "chapter": "Begrüßen & Verabschieden",
+   "type": "sentences",
+   "order": 30
+  },
+  {
+   "id": "l-0204",
+   "title": "Höflichkeit 1",
+   "chapter": "Höflichkeit",
+   "type": "sentences",
+   "order": 40
+  },
+  {
+   "id": "l-0205",
+   "title": "Höflichkeit 2",
+   "chapter": "Höflichkeit",
+   "type": "sentences",
+   "order": 50
+  },
+  {
+   "id": "l-0206",
+   "title": "Kennenlernen & Smalltalk 1",
+   "chapter": "Kennenlernen & Smalltalk",
+   "type": "sentences",
+   "order": 60
+  },
+  {
+   "id": "l-0207",
+   "title": "Kennenlernen & Smalltalk 2",
+   "chapter": "Kennenlernen & Smalltalk",
+   "type": "sentences",
+   "order": 70
+  },
+  {
+   "id": "l-0208",
+   "title": "Kennenlernen & Smalltalk 3",
+   "chapter": "Kennenlernen & Smalltalk",
+   "type": "sentences",
+   "order": 80
+  },
+  {
+   "id": "l-0209",
+   "title": "Verstehen & Sprache 1",
+   "chapter": "Verstehen & Sprache",
+   "type": "sentences",
+   "order": 90
+  },
+  {
+   "id": "l-0210",
+   "title": "Verstehen & Sprache 2",
+   "chapter": "Verstehen & Sprache",
+   "type": "sentences",
+   "order": 100
+  },
+  {
+   "id": "l-0211",
+   "title": "Café & Restaurant 1",
+   "chapter": "Café & Restaurant",
+   "type": "sentences",
+   "order": 110
+  },
+  {
+   "id": "l-0212",
+   "title": "Café & Restaurant 2",
+   "chapter": "Café & Restaurant",
+   "type": "sentences",
+   "order": 120
+  },
+  {
+   "id": "l-0213",
+   "title": "Einkaufen 1",
+   "chapter": "Einkaufen",
+   "type": "sentences",
+   "order": 130
+  },
+  {
+   "id": "l-0214",
+   "title": "Einkaufen 2",
+   "chapter": "Einkaufen",
+   "type": "sentences",
+   "order": 140
+  },
+  {
+   "id": "l-0215",
+   "title": "Unterwegs 1",
+   "chapter": "Unterwegs",
+   "type": "sentences",
+   "order": 150
+  },
+  {
+   "id": "l-0216",
+   "title": "Unterwegs 2",
+   "chapter": "Unterwegs",
+   "type": "sentences",
+   "order": 160
+  },
+  {
+   "id": "l-0217",
+   "title": "Verabreden & Zeit 1",
+   "chapter": "Verabreden & Zeit",
+   "type": "sentences",
+   "order": 170
+  },
+  {
+   "id": "l-0218",
+   "title": "Verabreden & Zeit 2",
+   "chapter": "Verabreden & Zeit",
+   "type": "sentences",
+   "order": 180
+  },
+  {
+   "id": "l-0219",
+   "title": "Reaktionen 1",
+   "chapter": "Reaktionen",
+   "type": "sentences",
+   "order": 190
+  },
+  {
+   "id": "l-0220",
+   "title": "Reaktionen 2",
+   "chapter": "Reaktionen",
+   "type": "sentences",
+   "order": 200
+  },
+  {
+   "id": "l-0221",
+   "title": "Meinung",
+   "chapter": "Meinung",
+   "type": "sentences",
+   "order": 210
+  },
+  {
+   "id": "l-0222",
+   "title": "Wünsche & Anlässe",
+   "chapter": "Wünsche & Anlässe",
+   "type": "sentences",
+   "order": 220
+  },
+  {
+   "id": "l-0223",
+   "title": "Alltag",
+   "chapter": "Alltag",
+   "type": "sentences",
+   "order": 230
+  },
+  {
+   "id": "l-0224",
+   "title": "Gesundheit & Notfall",
+   "chapter": "Gesundheit & Notfall",
+   "type": "sentences",
+   "order": 240
+  },
+  {
+   "id": "l-0225",
+   "title": "Redewendungen",
+   "chapter": "Redewendungen",
+   "type": "sentences",
+   "order": 250
+  },
+  {
+   "id": "l-0226",
+   "title": "Sprichwörter",
+   "chapter": "Sprichwörter",
+   "type": "sentences",
+   "order": 260
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-0001",
+   "it": "Ciao!",
+   "de": "Hallo! / Tschüss!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "informell, zur Begrüßung und zum Abschied",
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0002",
+   "it": "Buongiorno!",
+   "de": "Guten Morgen! / Guten Tag!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "bis etwa zum frühen Nachmittag",
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0003",
+   "it": "Buonasera!",
+   "de": "Guten Abend!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "ab dem Nachmittag",
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0004",
+   "it": "Buonanotte!",
+   "de": "Gute Nacht!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "nur vor dem Schlafengehen",
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0005",
+   "it": "Salve!",
+   "de": "Hallo! / Grüß Gott!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "neutral, passt fast immer",
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0006",
+   "it": "Arrivederci!",
+   "de": "Auf Wiedersehen!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0007",
+   "it": "ArrivederLa!",
+   "de": "Auf Wiedersehen!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "sehr höflich, zu einer Person mit Lei",
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0008",
+   "it": "A presto!",
+   "de": "Bis bald!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0201"
+  },
+  {
+   "id": "s-0009",
+   "it": "A dopo!",
+   "de": "Bis später!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "am selben Tag",
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0010",
+   "it": "A domani!",
+   "de": "Bis morgen!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0011",
+   "it": "Ci vediamo!",
+   "de": "Wir sehen uns!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0012",
+   "it": "Come stai?",
+   "de": "Wie geht es dir?",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0013",
+   "it": "Come sta?",
+   "de": "Wie geht es Ihnen?",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "höflich (Lei)",
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0014",
+   "it": "Bene, grazie. E tu?",
+   "de": "Gut, danke. Und dir?",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0015",
+   "it": "Non c'è male.",
+   "de": "Nicht schlecht.",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0016",
+   "it": "Così così.",
+   "de": "Es geht so.",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0202"
+  },
+  {
+   "id": "s-0017",
+   "it": "Benvenuto! / Benvenuta!",
+   "de": "Willkommen!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "-o zu einem Mann, -a zu einer Frau",
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0018",
+   "it": "Buona giornata!",
+   "de": "Einen schönen Tag!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": "beim Abschied",
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0019",
+   "it": "Buona serata!",
+   "de": "Einen schönen Abend!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0020",
+   "it": "Saluti a tua madre!",
+   "de": "Grüße an deine Mutter!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0021",
+   "it": "Che piacere vederti!",
+   "de": "Wie schön, dich zu sehen!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0022",
+   "it": "Quanto tempo!",
+   "de": "Lange nicht gesehen!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0023",
+   "it": "Devo andare.",
+   "de": "Ich muss gehen.",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0024",
+   "it": "Fai buon viaggio!",
+   "de": "Gute Reise!",
+   "category": "Begrüßen & Verabschieden",
+   "hint": null,
+   "lesson": "l-0203"
+  },
+  {
+   "id": "s-0025",
+   "it": "Per favore.",
+   "de": "Bitte.",
+   "category": "Höflichkeit",
+   "hint": "beim Bitten",
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0026",
+   "it": "Grazie mille!",
+   "de": "Vielen Dank!",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0027",
+   "it": "Prego.",
+   "de": "Bitte. / Gern geschehen.",
+   "category": "Höflichkeit",
+   "hint": "als Antwort auf grazie, auch: „Bitte schön, treten Sie ein“",
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0028",
+   "it": "Di niente.",
+   "de": "Keine Ursache.",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0029",
+   "it": "Scusa!",
+   "de": "Entschuldigung!",
+   "category": "Höflichkeit",
+   "hint": "zu einer Person mit tu",
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0030",
+   "it": "Scusi!",
+   "de": "Entschuldigen Sie!",
+   "category": "Höflichkeit",
+   "hint": "höflich (Lei), auch um jemanden anzusprechen",
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0031",
+   "it": "Mi dispiace.",
+   "de": "Es tut mir leid.",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0032",
+   "it": "Permesso?",
+   "de": "Darf ich? / Darf ich vorbei?",
+   "category": "Höflichkeit",
+   "hint": "beim Eintreten oder Durchgehen",
+   "lesson": "l-0204"
+  },
+  {
+   "id": "s-0033",
+   "it": "Posso?",
+   "de": "Darf ich?",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0034",
+   "it": "Con piacere.",
+   "de": "Gern.",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0035",
+   "it": "Non si preoccupi.",
+   "de": "Machen Sie sich keine Sorgen.",
+   "category": "Höflichkeit",
+   "hint": "höflich (Lei)",
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0036",
+   "it": "Non ti preoccupare.",
+   "de": "Mach dir keine Sorgen.",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0037",
+   "it": "Molto gentile!",
+   "de": "Sehr nett!",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0038",
+   "it": "È molto gentile da parte tua.",
+   "de": "Das ist sehr nett von dir.",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0039",
+   "it": "Le dispiace se apro la finestra?",
+   "de": "Stört es Sie, wenn ich das Fenster öffne?",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0040",
+   "it": "Grazie, altrettanto!",
+   "de": "Danke, gleichfalls!",
+   "category": "Höflichkeit",
+   "hint": null,
+   "lesson": "l-0205"
+  },
+  {
+   "id": "s-0041",
+   "it": "Come ti chiami?",
+   "de": "Wie heißt du?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0042",
+   "it": "Mi chiamo …",
+   "de": "Ich heiße …",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0043",
+   "it": "Piacere!",
+   "de": "Freut mich!",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": "beim Vorstellen",
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0044",
+   "it": "Di dove sei?",
+   "de": "Woher kommst du?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0045",
+   "it": "Sono austriaco. / Sono austriaca.",
+   "de": "Ich bin Österreicher. / Ich bin Österreicherin.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0046",
+   "it": "Sono tedesco. / Sono tedesca.",
+   "de": "Ich bin Deutscher. / Ich bin Deutsche.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0047",
+   "it": "Dove abiti?",
+   "de": "Wo wohnst du?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0048",
+   "it": "Abito a Vienna.",
+   "de": "Ich wohne in Wien.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0206"
+  },
+  {
+   "id": "s-0049",
+   "it": "Quanti anni hai?",
+   "de": "Wie alt bist du?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0050",
+   "it": "Ho trent'anni.",
+   "de": "Ich bin dreißig.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0051",
+   "it": "Che lavoro fai?",
+   "de": "Was arbeitest du?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0052",
+   "it": "Lavoro in un ufficio.",
+   "de": "Ich arbeite in einem Büro.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0053",
+   "it": "Sei qui in vacanza?",
+   "de": "Bist du hier im Urlaub?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0054",
+   "it": "È la prima volta che vengo in Italia.",
+   "de": "Ich bin zum ersten Mal in Italien.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0055",
+   "it": "Hai fratelli?",
+   "de": "Hast du Geschwister?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0056",
+   "it": "Sono sposato. / Sono sposata.",
+   "de": "Ich bin verheiratet.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0207"
+  },
+  {
+   "id": "s-0057",
+   "it": "Che bel tempo oggi!",
+   "de": "Was für schönes Wetter heute!",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0058",
+   "it": "Ti piace qui?",
+   "de": "Gefällt es dir hier?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0059",
+   "it": "Mi piace molto.",
+   "de": "Es gefällt mir sehr.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0060",
+   "it": "Che cosa fai nel tempo libero?",
+   "de": "Was machst du in deiner Freizeit?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0061",
+   "it": "Mi piace leggere.",
+   "de": "Ich lese gern.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0062",
+   "it": "Ti presento mia moglie.",
+   "de": "Ich stelle dir meine Frau vor.",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0063",
+   "it": "Diamoci del tu!",
+   "de": "Lass uns du sagen!",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0064",
+   "it": "Posso darti del tu?",
+   "de": "Darf ich du zu dir sagen?",
+   "category": "Kennenlernen & Smalltalk",
+   "hint": null,
+   "lesson": "l-0208"
+  },
+  {
+   "id": "s-0065",
+   "it": "Non capisco.",
+   "de": "Ich verstehe nicht.",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0066",
+   "it": "Può ripetere, per favore?",
+   "de": "Können Sie das bitte wiederholen?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0067",
+   "it": "Più piano, per favore.",
+   "de": "Langsamer, bitte.",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0068",
+   "it": "Parla tedesco?",
+   "de": "Sprechen Sie Deutsch?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0069",
+   "it": "Parlo solo un po' d'italiano.",
+   "de": "Ich spreche nur ein bisschen Italienisch.",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0070",
+   "it": "Come si dice … in italiano?",
+   "de": "Wie sagt man … auf Italienisch?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0071",
+   "it": "Che cosa significa?",
+   "de": "Was bedeutet das?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0072",
+   "it": "Come si scrive?",
+   "de": "Wie schreibt man das?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0209"
+  },
+  {
+   "id": "s-0073",
+   "it": "Sto imparando l'italiano.",
+   "de": "Ich lerne gerade Italienisch.",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0074",
+   "it": "Ho capito.",
+   "de": "Ich habe verstanden.",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0075",
+   "it": "Non ho capito bene.",
+   "de": "Ich habe es nicht richtig verstanden.",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0076",
+   "it": "Mi può aiutare?",
+   "de": "Können Sie mir helfen?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0077",
+   "it": "Puoi parlare più lentamente?",
+   "de": "Kannst du langsamer sprechen?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0078",
+   "it": "Non lo so.",
+   "de": "Ich weiß es nicht.",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0079",
+   "it": "Mi correggi, per favore?",
+   "de": "Korrigierst du mich bitte?",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0080",
+   "it": "Parli benissimo!",
+   "de": "Du sprichst sehr gut!",
+   "category": "Verstehen & Sprache",
+   "hint": null,
+   "lesson": "l-0210"
+  },
+  {
+   "id": "s-0081",
+   "it": "Un caffè, per favore.",
+   "de": "Einen Espresso, bitte.",
+   "category": "Café & Restaurant",
+   "hint": "caffè ist in Italien immer ein Espresso",
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0082",
+   "it": "Vorrei un cappuccino.",
+   "de": "Ich hätte gern einen Cappuccino.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0083",
+   "it": "Un tavolo per due, per favore.",
+   "de": "Einen Tisch für zwei, bitte.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0084",
+   "it": "Avete un tavolo libero?",
+   "de": "Haben Sie einen freien Tisch?",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0085",
+   "it": "Il menù, per favore.",
+   "de": "Die Speisekarte, bitte.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0086",
+   "it": "Che cosa mi consiglia?",
+   "de": "Was empfehlen Sie mir?",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0087",
+   "it": "Per me la pasta al pomodoro.",
+   "de": "Für mich die Nudeln mit Tomatensoße.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0088",
+   "it": "Da bere?",
+   "de": "Was möchten Sie trinken?",
+   "category": "Café & Restaurant",
+   "hint": "so fragt der Kellner",
+   "lesson": "l-0211"
+  },
+  {
+   "id": "s-0089",
+   "it": "Una bottiglia d'acqua naturale.",
+   "de": "Eine Flasche stilles Wasser.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0090",
+   "it": "Acqua frizzante o naturale?",
+   "de": "Sprudel- oder stilles Wasser?",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0091",
+   "it": "Un bicchiere di vino rosso.",
+   "de": "Ein Glas Rotwein.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0092",
+   "it": "Sono vegetariano. / Sono vegetariana.",
+   "de": "Ich bin Vegetarier. / Ich bin Vegetarierin.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0093",
+   "it": "Era tutto buonissimo!",
+   "de": "Es war alles sehr lecker!",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0094",
+   "it": "Il conto, per favore.",
+   "de": "Die Rechnung, bitte.",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0095",
+   "it": "Posso pagare con la carta?",
+   "de": "Kann ich mit Karte zahlen?",
+   "category": "Café & Restaurant",
+   "hint": null,
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0096",
+   "it": "Tenga il resto.",
+   "de": "Stimmt so.",
+   "category": "Café & Restaurant",
+   "hint": "beim Trinkgeld",
+   "lesson": "l-0212"
+  },
+  {
+   "id": "s-0097",
+   "it": "Quanto costa?",
+   "de": "Wie viel kostet das?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0098",
+   "it": "Quanto costano?",
+   "de": "Wie viel kosten die?",
+   "category": "Einkaufen",
+   "hint": "bei mehreren Dingen",
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0099",
+   "it": "Sto solo guardando.",
+   "de": "Ich schaue nur.",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0100",
+   "it": "Vorrei un chilo di pomodori.",
+   "de": "Ich hätte gern ein Kilo Tomaten.",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0101",
+   "it": "Ne vorrei due etti.",
+   "de": "Davon hätte ich gern 200 Gramm.",
+   "category": "Einkaufen",
+   "hint": "un etto = 100 Gramm",
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0102",
+   "it": "Altro?",
+   "de": "Sonst noch etwas?",
+   "category": "Einkaufen",
+   "hint": "fragt der Verkäufer",
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0103",
+   "it": "No, basta così, grazie.",
+   "de": "Nein, das ist alles, danke.",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0104",
+   "it": "Avete questa maglietta in un'altra taglia?",
+   "de": "Haben Sie dieses T-Shirt in einer anderen Größe?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0213"
+  },
+  {
+   "id": "s-0105",
+   "it": "Posso provarla?",
+   "de": "Kann ich es anprobieren?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0106",
+   "it": "È troppo caro.",
+   "de": "Das ist zu teuer.",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0107",
+   "it": "Lo prendo.",
+   "de": "Ich nehme es.",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0108",
+   "it": "A che ora chiude il negozio?",
+   "de": "Um wie viel Uhr schließt der Laden?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0109",
+   "it": "Mi serve un sacchetto.",
+   "de": "Ich brauche eine Tüte.",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0110",
+   "it": "Dov'è la cassa?",
+   "de": "Wo ist die Kasse?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0111",
+   "it": "Accettate carte di credito?",
+   "de": "Nehmen Sie Kreditkarten?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0112",
+   "it": "Mi può fare uno sconto?",
+   "de": "Können Sie mir einen Rabatt geben?",
+   "category": "Einkaufen",
+   "hint": null,
+   "lesson": "l-0214"
+  },
+  {
+   "id": "s-0113",
+   "it": "Dov'è la stazione?",
+   "de": "Wo ist der Bahnhof?",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0114",
+   "it": "Scusi, come arrivo al centro?",
+   "de": "Entschuldigung, wie komme ich ins Zentrum?",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0115",
+   "it": "Sempre dritto.",
+   "de": "Immer geradeaus.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0116",
+   "it": "Giri a destra.",
+   "de": "Biegen Sie rechts ab.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0117",
+   "it": "Giri a sinistra.",
+   "de": "Biegen Sie links ab.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0118",
+   "it": "È lontano?",
+   "de": "Ist es weit?",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0119",
+   "it": "È qui vicino.",
+   "de": "Es ist hier in der Nähe.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0120",
+   "it": "Posso andarci a piedi?",
+   "de": "Kann ich zu Fuß hingehen?",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0215"
+  },
+  {
+   "id": "s-0121",
+   "it": "Un biglietto per Roma, per favore.",
+   "de": "Eine Fahrkarte nach Rom, bitte.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0122",
+   "it": "Andata e ritorno.",
+   "de": "Hin und zurück.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0123",
+   "it": "Da quale binario parte il treno?",
+   "de": "Von welchem Gleis fährt der Zug ab?",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0124",
+   "it": "Il treno è in ritardo.",
+   "de": "Der Zug hat Verspätung.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0125",
+   "it": "Dove si comprano i biglietti dell'autobus?",
+   "de": "Wo kauft man die Busfahrkarten?",
+   "category": "Unterwegs",
+   "hint": "in Italien oft im Tabakladen",
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0126",
+   "it": "A che ora parte l'ultimo autobus?",
+   "de": "Um wie viel Uhr fährt der letzte Bus?",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0127",
+   "it": "Mi può chiamare un taxi?",
+   "de": "Können Sie mir ein Taxi rufen?",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0128",
+   "it": "Mi sono perso. / Mi sono persa.",
+   "de": "Ich habe mich verlaufen.",
+   "category": "Unterwegs",
+   "hint": null,
+   "lesson": "l-0216"
+  },
+  {
+   "id": "s-0129",
+   "it": "Che ore sono?",
+   "de": "Wie spät ist es?",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0130",
+   "it": "Sono le tre.",
+   "de": "Es ist drei Uhr.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0131",
+   "it": "È l'una.",
+   "de": "Es ist ein Uhr.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0132",
+   "it": "Sono le otto e mezza.",
+   "de": "Es ist halb neun.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0133",
+   "it": "Sei libero stasera? / Sei libera stasera?",
+   "de": "Hast du heute Abend Zeit?",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0134",
+   "it": "Usciamo stasera?",
+   "de": "Gehen wir heute Abend aus?",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0135",
+   "it": "Ci vediamo alle sette davanti al cinema.",
+   "de": "Wir treffen uns um sieben vor dem Kino.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0136",
+   "it": "Va bene.",
+   "de": "Okay. / In Ordnung.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0217"
+  },
+  {
+   "id": "s-0137",
+   "it": "A che ora ci vediamo?",
+   "de": "Um wie viel Uhr treffen wir uns?",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0138",
+   "it": "Facciamo domani?",
+   "de": "Machen wir es morgen?",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0139",
+   "it": "Oggi non posso.",
+   "de": "Heute kann ich nicht.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0140",
+   "it": "Sono in ritardo, scusa!",
+   "de": "Ich bin spät dran, sorry!",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0141",
+   "it": "Arrivo tra dieci minuti.",
+   "de": "Ich komme in zehn Minuten.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0142",
+   "it": "Ti aspetto.",
+   "de": "Ich warte auf dich.",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0143",
+   "it": "Che giorno è oggi?",
+   "de": "Welcher Tag ist heute?",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0144",
+   "it": "Ci sentiamo!",
+   "de": "Wir hören voneinander!",
+   "category": "Verabreden & Zeit",
+   "hint": null,
+   "lesson": "l-0218"
+  },
+  {
+   "id": "s-0145",
+   "it": "Davvero?",
+   "de": "Wirklich?",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0146",
+   "it": "Certo!",
+   "de": "Natürlich!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0147",
+   "it": "Perfetto!",
+   "de": "Perfekt!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0148",
+   "it": "Che bello!",
+   "de": "Wie schön!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0149",
+   "it": "Che peccato!",
+   "de": "Wie schade!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0150",
+   "it": "Magari!",
+   "de": "Schön wär's!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0151",
+   "it": "Meno male!",
+   "de": "Zum Glück!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0152",
+   "it": "Boh!",
+   "de": "Keine Ahnung!",
+   "category": "Reaktionen",
+   "hint": "umgangssprachlich",
+   "lesson": "l-0219"
+  },
+  {
+   "id": "s-0153",
+   "it": "Dai!",
+   "de": "Komm schon!",
+   "category": "Reaktionen",
+   "hint": "auch: „Nicht wahr!“",
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0154",
+   "it": "Non ci credo!",
+   "de": "Ich glaub's nicht!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0155",
+   "it": "Che schifo!",
+   "de": "Wie eklig!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0156",
+   "it": "Mamma mia!",
+   "de": "Meine Güte!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0157",
+   "it": "Peccato.",
+   "de": "Schade.",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0158",
+   "it": "Non importa.",
+   "de": "Macht nichts.",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0159",
+   "it": "Esatto!",
+   "de": "Genau!",
+   "category": "Reaktionen",
+   "hint": null,
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0160",
+   "it": "Figurati!",
+   "de": "Aber ich bitte dich! / Keine Ursache!",
+   "category": "Reaktionen",
+   "hint": "als Antwort auf Dank oder Entschuldigung",
+   "lesson": "l-0220"
+  },
+  {
+   "id": "s-0161",
+   "it": "Secondo me hai ragione.",
+   "de": "Meiner Meinung nach hast du recht.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0162",
+   "it": "Penso di sì.",
+   "de": "Ich glaube schon.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0163",
+   "it": "Penso di no.",
+   "de": "Ich glaube nicht.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0164",
+   "it": "Sono d'accordo.",
+   "de": "Ich bin einverstanden.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0165",
+   "it": "Non sono d'accordo.",
+   "de": "Ich bin nicht einverstanden.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0166",
+   "it": "Dipende.",
+   "de": "Kommt darauf an.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0167",
+   "it": "Hai torto.",
+   "de": "Du hast unrecht.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0168",
+   "it": "Mi sembra una buona idea.",
+   "de": "Das scheint mir eine gute Idee.",
+   "category": "Meinung",
+   "hint": null,
+   "lesson": "l-0221"
+  },
+  {
+   "id": "s-0169",
+   "it": "Buon compleanno!",
+   "de": "Alles Gute zum Geburtstag!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0170",
+   "it": "Auguri!",
+   "de": "Herzlichen Glückwunsch! / Alles Gute!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0171",
+   "it": "Buon Natale!",
+   "de": "Frohe Weihnachten!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0172",
+   "it": "Buon anno!",
+   "de": "Frohes neues Jahr!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0173",
+   "it": "Buon appetito!",
+   "de": "Guten Appetit!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0174",
+   "it": "Salute! / Cin cin!",
+   "de": "Prost!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0175",
+   "it": "Buone vacanze!",
+   "de": "Schöne Ferien!",
+   "category": "Wünsche & Anlässe",
+   "hint": null,
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0176",
+   "it": "In bocca al lupo! – Crepi!",
+   "de": "Viel Glück! – Danke!",
+   "category": "Wünsche & Anlässe",
+   "hint": "wörtlich: „Ins Maul des Wolfes“ – man antwortet nicht mit grazie",
+   "lesson": "l-0222"
+  },
+  {
+   "id": "s-0177",
+   "it": "Ho fame.",
+   "de": "Ich habe Hunger.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0178",
+   "it": "Ho sete.",
+   "de": "Ich habe Durst.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0179",
+   "it": "Sono stanco. / Sono stanca.",
+   "de": "Ich bin müde.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0180",
+   "it": "Ho freddo.",
+   "de": "Mir ist kalt.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0181",
+   "it": "Fa caldo oggi.",
+   "de": "Heute ist es heiß.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0182",
+   "it": "Dov'è il bagno?",
+   "de": "Wo ist die Toilette?",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0183",
+   "it": "Non ho tempo.",
+   "de": "Ich habe keine Zeit.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0184",
+   "it": "Ho fretta.",
+   "de": "Ich habe es eilig.",
+   "category": "Alltag",
+   "hint": null,
+   "lesson": "l-0223"
+  },
+  {
+   "id": "s-0185",
+   "it": "Aiuto!",
+   "de": "Hilfe!",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0186",
+   "it": "Chiamate un'ambulanza!",
+   "de": "Ruft einen Krankenwagen!",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0187",
+   "it": "Non mi sento bene.",
+   "de": "Ich fühle mich nicht gut.",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0188",
+   "it": "Mi fa male la testa.",
+   "de": "Ich habe Kopfschmerzen.",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0189",
+   "it": "Ho bisogno di un medico.",
+   "de": "Ich brauche einen Arzt.",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0190",
+   "it": "Dov'è la farmacia più vicina?",
+   "de": "Wo ist die nächste Apotheke?",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0191",
+   "it": "Sono allergico. / Sono allergica.",
+   "de": "Ich bin allergisch.",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0192",
+   "it": "Ho perso il passaporto.",
+   "de": "Ich habe meinen Pass verloren.",
+   "category": "Gesundheit & Notfall",
+   "hint": null,
+   "lesson": "l-0224"
+  },
+  {
+   "id": "s-0193",
+   "it": "Non vedo l'ora!",
+   "de": "Ich kann es kaum erwarten!",
+   "category": "Redewendungen",
+   "hint": null,
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0194",
+   "it": "Fa niente.",
+   "de": "Macht nichts.",
+   "category": "Redewendungen",
+   "hint": null,
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0195",
+   "it": "Ne vale la pena.",
+   "de": "Es lohnt sich.",
+   "category": "Redewendungen",
+   "hint": null,
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0196",
+   "it": "Che ci vuoi fare?",
+   "de": "Was soll man machen?",
+   "category": "Redewendungen",
+   "hint": null,
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0197",
+   "it": "Ho le mani bucate.",
+   "de": "Das Geld rinnt mir durch die Finger.",
+   "category": "Redewendungen",
+   "hint": "wörtlich: „Ich habe Löcher in den Händen“",
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0198",
+   "it": "Costa un occhio della testa.",
+   "de": "Das kostet ein Vermögen.",
+   "category": "Redewendungen",
+   "hint": "wörtlich: „ein Auge aus dem Kopf“",
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0199",
+   "it": "Sono al verde.",
+   "de": "Ich bin pleite.",
+   "category": "Redewendungen",
+   "hint": null,
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0200",
+   "it": "Acqua in bocca!",
+   "de": "Nichts verraten!",
+   "category": "Redewendungen",
+   "hint": "wörtlich: „Wasser in den Mund“",
+   "lesson": "l-0225"
+  },
+  {
+   "id": "s-0201",
+   "it": "Chi dorme non piglia pesci.",
+   "de": "Wer schläft, fängt keine Fische.",
+   "category": "Sprichwörter",
+   "hint": "≈ Der frühe Vogel fängt den Wurm",
+   "lesson": "l-0226"
+  },
+  {
+   "id": "s-0202",
+   "it": "Meglio tardi che mai.",
+   "de": "Besser spät als nie.",
+   "category": "Sprichwörter",
+   "hint": null,
+   "lesson": "l-0226"
+  },
+  {
+   "id": "s-0203",
+   "it": "Chi va piano va sano e va lontano.",
+   "de": "Wer langsam geht, kommt gesund und weit.",
+   "category": "Sprichwörter",
+   "hint": "≈ Eile mit Weile",
+   "lesson": "l-0226"
+  },
+  {
+   "id": "s-0204",
+   "it": "Tutte le strade portano a Roma.",
+   "de": "Alle Wege führen nach Rom.",
+   "category": "Sprichwörter",
+   "hint": null,
+   "lesson": "l-0226"
+  },
+  {
+   "id": "s-0205",
+   "it": "L'appetito vien mangiando.",
+   "de": "Der Appetit kommt beim Essen.",
+   "category": "Sprichwörter",
+   "hint": null,
+   "lesson": "l-0226"
+  },
+  {
+   "id": "s-0206",
+   "it": "Non tutto il male vien per nuocere.",
+   "de": "Nicht alles Schlechte kommt, um zu schaden.",
+   "category": "Sprichwörter",
+   "hint": "≈ Wer weiß, wofür es gut ist",
+   "lesson": "l-0226"
+  },
+  {
+   "id": "s-0207",
+   "it": "Dimmi con chi vai e ti dirò chi sei.",
+   "de": "Sag mir, mit wem du gehst, und ich sage dir, wer du bist.",
+   "category": "Sprichwörter",
+   "hint": null,
+   "lesson": "l-0226"
+  },
+  {
+   "id": "s-0208",
+   "it": "Paese che vai, usanza che trovi.",
+   "de": "Andere Länder, andere Sitten.",
+   "category": "Sprichwörter",
+   "hint": null,
+   "lesson": "l-0226"
+  }
+ ]
+}

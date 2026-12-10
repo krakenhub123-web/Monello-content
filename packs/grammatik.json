@@ -1,7 +1,7 @@
 {
  "id": "grammatik",
- "title": "Grammatik: Zeiten und Erklärungen",
- "description": "Gepflegte Verbformen für den Zeiten-Trainer und Grammatik-Erklärungen zum Nachlesen.",
+ "title": "Grammatik: Zeiten, Präpositionen und Erklärungen",
+ "description": "Gepflegte Verbformen für den Zeiten-Trainer, Präpositionssätze und Grammatik-Erklärungen zum Nachlesen.",
  "lessons": [],
  "tenses": [
   {
@@ -1202,6 +1202,548 @@
    "obj": "a dormire"
   }
  ],
+ "prepositions": [
+  {
+   "id": "p-0001",
+   "it": "Abito ___ Vienna.",
+   "answer": "a",
+   "de": "Ich wohne in Wien."
+  },
+  {
+   "id": "p-0002",
+   "it": "Vado ___ Italia.",
+   "answer": "in",
+   "de": "Ich fahre nach Italien."
+  },
+  {
+   "id": "p-0003",
+   "it": "Sono ___ Germania.",
+   "answer": "di",
+   "de": "Ich komme aus Deutschland."
+  },
+  {
+   "id": "p-0004",
+   "it": "Vengo ___ Milano.",
+   "answer": "da",
+   "de": "Ich komme aus Mailand."
+  },
+  {
+   "id": "p-0005",
+   "it": "Il libro è ___ tavolo.",
+   "answer": "sul",
+   "de": "Das Buch liegt auf dem Tisch."
+  },
+  {
+   "id": "p-0006",
+   "it": "Le chiavi sono ___ borsa.",
+   "answer": "nella",
+   "de": "Die Schlüssel sind in der Tasche."
+  },
+  {
+   "id": "p-0007",
+   "it": "Vado ___ medico.",
+   "answer": "dal",
+   "de": "Ich gehe zum Arzt."
+  },
+  {
+   "id": "p-0008",
+   "it": "Vado ___ mare.",
+   "answer": "al",
+   "de": "Ich fahre ans Meer."
+  },
+  {
+   "id": "p-0009",
+   "it": "Andiamo ___ montagna.",
+   "answer": "in",
+   "de": "Wir fahren in die Berge."
+  },
+  {
+   "id": "p-0010",
+   "it": "Vado ___ ufficio in bici.",
+   "answer": "in",
+   "de": "Ich fahre mit dem Rad ins Büro."
+  },
+  {
+   "id": "p-0011",
+   "it": "Vado al lavoro ___ macchina.",
+   "answer": "in",
+   "de": "Ich fahre mit dem Auto zur Arbeit."
+  },
+  {
+   "id": "p-0012",
+   "it": "Viaggio sempre ___ treno.",
+   "answer": "in",
+   "de": "Ich reise immer mit dem Zug."
+  },
+  {
+   "id": "p-0013",
+   "it": "Vado ___ piedi.",
+   "answer": "a",
+   "de": "Ich gehe zu Fuß."
+  },
+  {
+   "id": "p-0014",
+   "it": "Esco ___ i miei amici.",
+   "answer": "con",
+   "de": "Ich gehe mit meinen Freunden aus."
+  },
+  {
+   "id": "p-0015",
+   "it": "Questo regalo è ___ te.",
+   "answer": "per",
+   "de": "Dieses Geschenk ist für dich."
+  },
+  {
+   "id": "p-0016",
+   "it": "Parto ___ Roma domani.",
+   "answer": "per",
+   "de": "Ich fahre morgen nach Rom ab."
+  },
+  {
+   "id": "p-0017",
+   "it": "Studio italiano ___ un anno.",
+   "answer": "da",
+   "de": "Ich lerne seit einem Jahr Italienisch."
+  },
+  {
+   "id": "p-0018",
+   "it": "Torno ___ due settimane.",
+   "answer": "tra|fra",
+   "de": "Ich komme in zwei Wochen zurück."
+  },
+  {
+   "id": "p-0019",
+   "it": "È la macchina ___ Marco.",
+   "answer": "di",
+   "de": "Das ist Marcos Auto."
+  },
+  {
+   "id": "p-0020",
+   "it": "Una tazza ___ caffè.",
+   "answer": "di",
+   "de": "Eine Tasse Kaffee."
+  },
+  {
+   "id": "p-0021",
+   "it": "Il treno ___ Firenze parte alle nove.",
+   "answer": "per",
+   "de": "Der Zug nach Florenz fährt um neun ab."
+  },
+  {
+   "id": "p-0022",
+   "it": "Ci vediamo ___ otto.",
+   "answer": "alle",
+   "de": "Wir sehen uns um acht."
+  },
+  {
+   "id": "p-0023",
+   "it": "Il negozio è aperto dalle nove ___ sette.",
+   "answer": "alle",
+   "de": "Der Laden hat von neun bis sieben geöffnet."
+  },
+  {
+   "id": "p-0024",
+   "it": "Lavoro dal lunedì ___ venerdì.",
+   "answer": "al",
+   "de": "Ich arbeite von Montag bis Freitag."
+  },
+  {
+   "id": "p-0025",
+   "it": "Sono nato ___ 1990.",
+   "answer": "nel",
+   "de": "Ich bin 1990 geboren."
+  },
+  {
+   "id": "p-0026",
+   "it": "Andiamo al mare ___ agosto.",
+   "answer": "in|ad",
+   "de": "Wir fahren im August ans Meer."
+  },
+  {
+   "id": "p-0027",
+   "it": "Abito ___ terzo piano.",
+   "answer": "al",
+   "de": "Ich wohne im dritten Stock."
+  },
+  {
+   "id": "p-0028",
+   "it": "La farmacia è ___ alla banca.",
+   "answer": "accanto",
+   "de": "Die Apotheke ist neben der Bank."
+  },
+  {
+   "id": "p-0029",
+   "it": "Il gatto dorme ___ il letto.",
+   "answer": "sotto",
+   "de": "Die Katze schläft unter dem Bett."
+  },
+  {
+   "id": "p-0030",
+   "it": "La lampada è ___ il tavolo.",
+   "answer": "sopra",
+   "de": "Die Lampe ist über dem Tisch."
+  },
+  {
+   "id": "p-0031",
+   "it": "Ti aspetto ___ al cinema.",
+   "answer": "davanti",
+   "de": "Ich warte vor dem Kino auf dich."
+  },
+  {
+   "id": "p-0032",
+   "it": "Il giardino è ___ la casa.",
+   "answer": "dietro",
+   "de": "Der Garten ist hinter dem Haus."
+  },
+  {
+   "id": "p-0033",
+   "it": "Ho dormito ___ il viaggio.",
+   "answer": "durante",
+   "de": "Ich habe während der Reise geschlafen."
+  },
+  {
+   "id": "p-0034",
+   "it": "Non posso vivere ___ caffè.",
+   "answer": "senza",
+   "de": "Ich kann nicht ohne Kaffee leben."
+  },
+  {
+   "id": "p-0035",
+   "it": "Telefono ___ mia madre.",
+   "answer": "a",
+   "de": "Ich rufe meine Mutter an."
+  },
+  {
+   "id": "p-0036",
+   "it": "Scrivo una mail ___ capo.",
+   "answer": "al",
+   "de": "Ich schreibe dem Chef eine Mail."
+  },
+  {
+   "id": "p-0037",
+   "it": "Siamo ___ Anna stasera.",
+   "answer": "da",
+   "de": "Wir sind heute Abend bei Anna."
+  },
+  {
+   "id": "p-0038",
+   "it": "Resto ___ casa.",
+   "answer": "a",
+   "de": "Ich bleibe zu Hause."
+  },
+  {
+   "id": "p-0039",
+   "it": "Abito ___ centro.",
+   "answer": "in",
+   "de": "Ich wohne im Zentrum."
+  },
+  {
+   "id": "p-0040",
+   "it": "Ci sono molti turisti ___ città.",
+   "answer": "in",
+   "de": "In der Stadt sind viele Touristen."
+  },
+  {
+   "id": "p-0041",
+   "it": "Il latte è ___ frigo.",
+   "answer": "nel",
+   "de": "Die Milch ist im Kühlschrank."
+  },
+  {
+   "id": "p-0042",
+   "it": "Metti il vino ___ tavola!",
+   "answer": "in",
+   "de": "Stell den Wein auf den Tisch!"
+  },
+  {
+   "id": "p-0043",
+   "it": "Il quadro è appeso ___ muro.",
+   "answer": "al",
+   "de": "Das Bild hängt an der Wand."
+  },
+  {
+   "id": "p-0044",
+   "it": "Prendo un gelato ___ cioccolato.",
+   "answer": "al",
+   "de": "Ich nehme ein Schokoladeneis."
+  },
+  {
+   "id": "p-0045",
+   "it": "Spaghetti ___ vongole.",
+   "answer": "alle",
+   "de": "Spaghetti mit Venusmuscheln."
+  },
+  {
+   "id": "p-0046",
+   "it": "Un panino ___ prosciutto.",
+   "answer": "al|col|con il",
+   "de": "Ein Brötchen mit Schinken."
+  },
+  {
+   "id": "p-0047",
+   "it": "È un libro ___ storia.",
+   "answer": "di",
+   "de": "Das ist ein Geschichtsbuch."
+  },
+  {
+   "id": "p-0048",
+   "it": "La chiave ___ camera, per favore.",
+   "answer": "della",
+   "de": "Den Zimmerschlüssel, bitte."
+  },
+  {
+   "id": "p-0049",
+   "it": "Il prezzo ___ biglietto è alto.",
+   "answer": "del",
+   "de": "Der Preis der Fahrkarte ist hoch."
+  },
+  {
+   "id": "p-0050",
+   "it": "Ho parlato ___ professore.",
+   "answer": "con il|col",
+   "de": "Ich habe mit dem Lehrer gesprochen."
+  },
+  {
+   "id": "p-0051",
+   "it": "Esco ___ ufficio alle sei.",
+   "answer": "dall'",
+   "de": "Ich gehe um sechs aus dem Büro."
+  },
+  {
+   "id": "p-0052",
+   "it": "Torno ___ vacanze.",
+   "answer": "dalle",
+   "de": "Ich komme aus dem Urlaub zurück."
+  },
+  {
+   "id": "p-0053",
+   "it": "Ho messo i soldi ___ portafoglio.",
+   "answer": "nel",
+   "de": "Ich habe das Geld in den Geldbeutel gesteckt."
+  },
+  {
+   "id": "p-0054",
+   "it": "Sali ___ treno!",
+   "answer": "sul",
+   "de": "Steig in den Zug!"
+  },
+  {
+   "id": "p-0055",
+   "it": "Scendo ___ autobus.",
+   "answer": "dall'",
+   "de": "Ich steige aus dem Bus."
+  },
+  {
+   "id": "p-0056",
+   "it": "Il bambino gioca ___ giardino.",
+   "answer": "in|nel",
+   "de": "Das Kind spielt im Garten."
+  },
+  {
+   "id": "p-0057",
+   "it": "Ho visto il film ___ televisione.",
+   "answer": "alla",
+   "de": "Ich habe den Film im Fernsehen gesehen."
+  },
+  {
+   "id": "p-0058",
+   "it": "L'ho letto ___ giornale.",
+   "answer": "sul",
+   "de": "Ich habe es in der Zeitung gelesen."
+  },
+  {
+   "id": "p-0059",
+   "it": "Ho trovato una foto ___ internet.",
+   "answer": "su",
+   "de": "Ich habe im Internet ein Foto gefunden."
+  },
+  {
+   "id": "p-0060",
+   "it": "Vado ___ bar a prendere un caffè.",
+   "answer": "al",
+   "de": "Ich gehe in die Bar, einen Kaffee trinken."
+  },
+  {
+   "id": "p-0061",
+   "it": "Vado ___ supermercato.",
+   "answer": "al",
+   "de": "Ich gehe in den Supermarkt."
+  },
+  {
+   "id": "p-0062",
+   "it": "Vado ___ farmacia.",
+   "answer": "in",
+   "de": "Ich gehe in die Apotheke."
+  },
+  {
+   "id": "p-0063",
+   "it": "Vado ___ banca.",
+   "answer": "in",
+   "de": "Ich gehe zur Bank."
+  },
+  {
+   "id": "p-0064",
+   "it": "Andiamo ___ cinema?",
+   "answer": "al",
+   "de": "Gehen wir ins Kino?"
+  },
+  {
+   "id": "p-0065",
+   "it": "Vado ___ letto.",
+   "answer": "a",
+   "de": "Ich gehe ins Bett."
+  },
+  {
+   "id": "p-0066",
+   "it": "Torno ___ casa tardi.",
+   "answer": "a",
+   "de": "Ich komme spät nach Hause."
+  },
+  {
+   "id": "p-0067",
+   "it": "Abito ___ Sicilia.",
+   "answer": "in",
+   "de": "Ich wohne in Sizilien."
+  },
+  {
+   "id": "p-0068",
+   "it": "Mio fratello vive ___ Stati Uniti.",
+   "answer": "negli",
+   "de": "Mein Bruder lebt in den USA."
+  },
+  {
+   "id": "p-0069",
+   "it": "Ho comprato un regalo ___ bambini.",
+   "answer": "per i|ai",
+   "de": "Ich habe ein Geschenk für die Kinder gekauft."
+  },
+  {
+   "id": "p-0070",
+   "it": "Do il libro ___ studenti.",
+   "answer": "agli",
+   "de": "Ich gebe den Studenten das Buch."
+  },
+  {
+   "id": "p-0071",
+   "it": "Parlo ___ amici.",
+   "answer": "con gli|cogli",
+   "de": "Ich spreche mit den Freunden."
+  },
+  {
+   "id": "p-0072",
+   "it": "Il museo è ___ la stazione e il centro.",
+   "answer": "tra|fra",
+   "de": "Das Museum liegt zwischen dem Bahnhof und dem Zentrum."
+  },
+  {
+   "id": "p-0073",
+   "it": "Grazie ___ aiuto!",
+   "answer": "dell'|per l'",
+   "de": "Danke für die Hilfe!"
+  },
+  {
+   "id": "p-0074",
+   "it": "Ho bisogno ___ te.",
+   "answer": "di",
+   "de": "Ich brauche dich."
+  },
+  {
+   "id": "p-0075",
+   "it": "Ho paura ___ cani.",
+   "answer": "dei",
+   "de": "Ich habe Angst vor Hunden."
+  },
+  {
+   "id": "p-0076",
+   "it": "È facile ___ capire.",
+   "answer": "da",
+   "de": "Das ist leicht zu verstehen."
+  },
+  {
+   "id": "p-0077",
+   "it": "Ho molto ___ fare.",
+   "answer": "da",
+   "de": "Ich habe viel zu tun."
+  },
+  {
+   "id": "p-0078",
+   "it": "Una camera ___ letto.",
+   "answer": "da",
+   "de": "Ein Schlafzimmer."
+  },
+  {
+   "id": "p-0079",
+   "it": "Gli occhiali ___ sole.",
+   "answer": "da",
+   "de": "Die Sonnenbrille."
+  },
+  {
+   "id": "p-0080",
+   "it": "Una macchina ___ caffè.",
+   "answer": "da|per il",
+   "de": "Eine Kaffeemaschine."
+  },
+  {
+   "id": "p-0081",
+   "it": "È arrivata ___ ritardo.",
+   "answer": "in",
+   "de": "Sie ist zu spät gekommen."
+  },
+  {
+   "id": "p-0082",
+   "it": "Lo faccio ___ piacere.",
+   "answer": "con",
+   "de": "Ich mache es gern."
+  },
+  {
+   "id": "p-0083",
+   "it": "Pago ___ contanti.",
+   "answer": "in",
+   "de": "Ich zahle bar."
+  },
+  {
+   "id": "p-0084",
+   "it": "Ho comprato le scarpe ___ cinquanta euro.",
+   "answer": "per|a",
+   "de": "Ich habe die Schuhe für fünfzig Euro gekauft."
+  },
+  {
+   "id": "p-0085",
+   "it": "Ci vediamo ___ un'ora.",
+   "answer": "tra|fra",
+   "de": "Wir sehen uns in einer Stunde."
+  },
+  {
+   "id": "p-0086",
+   "it": "Sono ___ casa tua tra cinque minuti.",
+   "answer": "a",
+   "de": "Ich bin in fünf Minuten bei dir zu Hause."
+  },
+  {
+   "id": "p-0087",
+   "it": "Ci siamo conosciuti ___ una festa.",
+   "answer": "a|ad",
+   "de": "Wir haben uns auf einer Party kennengelernt."
+  },
+  {
+   "id": "p-0088",
+   "it": "Stasera esco ___ cena con Paola.",
+   "answer": "a",
+   "de": "Heute Abend gehe ich mit Paola essen."
+  },
+  {
+   "id": "p-0089",
+   "it": "È il ragazzo ___ cui ti ho parlato.",
+   "answer": "di",
+   "de": "Das ist der Junge, von dem ich dir erzählt habe."
+  },
+  {
+   "id": "p-0090",
+   "it": "Abitiamo qui ___ 2015.",
+   "answer": "dal",
+   "de": "Wir wohnen hier seit 2015."
+  }
+ ],
  "guides": [
   {
    "id": "artikel",
@@ -1510,11 +2052,11 @@
    ]
   },
   {
-   "id": "praepositionen",
+   "id": "prep",
    "title": "Präpositionen und Artikel",
    "short": "di, a, da, in, su + il = del, al, dal, nel, sul",
    "group": "Artikel & Nomen",
-   "practice": null,
+   "practice": "prep",
    "source": "Themen nach Langenscheidt, Kap. 3 und 30",
    "sections": [
     {
@@ -4060,6 +4602,104 @@
      "blocks": [
       {
        "p": "Merke dir zuerst die vier Formen, die man ständig hört: ***sia, abbia, vada, faccia*** – und die Signalwörter *penso che, spero che, è importante che*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vprep",
+   "title": "Verben mit Präposition",
+   "short": "pensare a, parlare di, aver bisogno di",
+   "group": "Verben",
+   "practice": "prep",
+   "source": "Themen nach Langenscheidt, Kap. 30",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Viele Verben verlangen eine feste Präposition – oft eine andere als im Deutschen. Am häufigsten sind **a** und **di**."
+      },
+      {
+       "list": [
+        "**a**: *pensare a* (denken an), *cominciare a* (anfangen zu), *aiutare a*, *imparare a*, *riuscire a*, *abituarsi a*, *partecipare a*, *giocare a*.",
+        "**di**: *parlare di* (sprechen über), *aver bisogno di* (brauchen), *aver paura di*, *finire di*, *smettere di*, *cercare di* (versuchen zu), *decidere di*, *ricordarsi di*.",
+        "**con, per, da**: *sposarsi con* (heiraten), *ringraziare per* (danken für), *dipendere da* (abhängen von)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Vor einem Nomen mit Artikel verschmilzt die Präposition: *penso **al** viaggio*, *parliamo **del** film*, *dipende **dal** tempo*."
+      },
+      {
+       "p": "Vor einem Infinitiv steht sie ohne Artikel: *Comincio **a** capire.* *Ho finito **di** lavorare.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Penso a te.",
+         "de": "Ich denke an dich."
+        },
+        {
+         "it": "Ho bisogno di aiuto.",
+         "de": "Ich brauche Hilfe."
+        },
+        {
+         "it": "Cerco di capire.",
+         "de": "Ich versuche zu verstehen."
+        },
+        {
+         "it": "Si è sposata con Marco.",
+         "de": "Sie hat Marco geheiratet."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Penso di te.*",
+         "right": "**Penso a te.**",
+         "why": "„denken an“ heißt pensare a."
+        },
+        {
+         "wrong": "*Ho bisogno un caffè.*",
+         "right": "**Ho bisogno di un caffè.**",
+         "why": "aver bisogno immer mit di."
+        },
+        {
+         "wrong": "*Si è sposata Marco.*",
+         "right": "**Si è sposata con Marco.**",
+         "why": "sposarsi con."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Lerne diese Verben immer zusammen mit ihrer Präposition – genau so stehen sie in der App: *pensare a*, nicht nur *pensare*."
       }
      ]
     }
