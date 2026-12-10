@@ -351,7 +351,9 @@
     "inf",
     "de",
     "pres",
-    "past",
+    "cong",
+    "impf",
+    "fut",
     "part",
     "aux",
     "obj"
@@ -372,27 +374,40 @@
     },
     "pres": {
      "type": "array",
+     "minItems": 6,
+     "maxItems": 6,
      "items": {
       "type": "string",
       "minLength": 1
      },
-     "description": "ik, jij, hij/zij, wij/jullie/zij"
+     "description": "Presente: io, tu, lui/lei, noi, voi, loro; Varianten mit |"
     },
-    "past": {
-     "type": "array",
-     "items": {
-      "type": "string",
-      "minLength": 1
-     },
-     "description": "Imperfekt Singular, Plural"
+    "cong": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Congiuntivo presente Einzahl (che io/tu/lui)"
+    },
+    "impf": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Imperfetto-Stamm (Endungen -vo … -vano; essere fest eingebaut)"
+    },
+    "fut": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Futur-Stamm (Futuro und Condizionale)"
     },
     "part": {
      "type": "string",
-     "minLength": 1
+     "minLength": 1,
+     "description": "Partizip, männlich Einzahl"
     },
     "aux": {
      "type": "string",
-     "pattern": "^(hebben|zijn)(\\|(hebben|zijn))?$"
+     "enum": [
+      "avere",
+      "essere"
+     ]
     },
     "obj": {
      "type": "string"

@@ -1,5 +1,5 @@
 {
-  "contentVersion": 2,
+  "contentVersion": 3,
   "packs": [
     {
       "id": "woerter-01",
@@ -12,6 +12,12 @@
       "file": "packs/woerter-02.json",
       "version": 1,
       "sha256": "c400b11bbecad1ee4b6aee39dedb476029a90b729babea2a89a81026204383dc"
+    },
+    {
+      "id": "grammatik",
+      "file": "packs/grammatik.json",
+      "version": 1,
+      "sha256": "7b33cb01e4c3ed6f66405d01bc38a892c9e7d6ff7ebfa204f39ab0949523270e"
     }
   ]
 }

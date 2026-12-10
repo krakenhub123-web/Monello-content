@@ -1,0 +1,4609 @@
+{
+ "id": "grammatik",
+ "title": "Grammatik: Zeiten und Erklärungen",
+ "description": "Gepflegte Verbformen für den Zeiten-Trainer und Grammatik-Erklärungen zum Nachlesen.",
+ "lessons": [],
+ "tenses": [
+  {
+   "id": "t-0001",
+   "inf": "essere",
+   "de": "sein",
+   "pres": [
+    "sono",
+    "sei",
+    "è",
+    "siamo",
+    "siete",
+    "sono"
+   ],
+   "cong": "sia",
+   "impf": "e",
+   "fut": "sar",
+   "part": "stato",
+   "aux": "essere",
+   "obj": "a casa"
+  },
+  {
+   "id": "t-0002",
+   "inf": "avere",
+   "de": "haben",
+   "pres": [
+    "ho",
+    "hai",
+    "ha",
+    "abbiamo",
+    "avete",
+    "hanno"
+   ],
+   "cong": "abbia",
+   "impf": "ave",
+   "fut": "avr",
+   "part": "avuto",
+   "aux": "avere",
+   "obj": "fame"
+  },
+  {
+   "id": "t-0003",
+   "inf": "fare",
+   "de": "machen; tun",
+   "pres": [
+    "faccio",
+    "fai",
+    "fa",
+    "facciamo",
+    "fate",
+    "fanno"
+   ],
+   "cong": "faccia",
+   "impf": "face",
+   "fut": "far",
+   "part": "fatto",
+   "aux": "avere",
+   "obj": "una passeggiata"
+  },
+  {
+   "id": "t-0004",
+   "inf": "andare",
+   "de": "gehen; fahren",
+   "pres": [
+    "vado",
+    "vai",
+    "va",
+    "andiamo",
+    "andate",
+    "vanno"
+   ],
+   "cong": "vada",
+   "impf": "anda",
+   "fut": "andr",
+   "part": "andato",
+   "aux": "essere",
+   "obj": "a Roma"
+  },
+  {
+   "id": "t-0005",
+   "inf": "venire",
+   "de": "kommen",
+   "pres": [
+    "vengo",
+    "vieni",
+    "viene",
+    "veniamo",
+    "venite",
+    "vengono"
+   ],
+   "cong": "venga",
+   "impf": "veni",
+   "fut": "verr",
+   "part": "venuto",
+   "aux": "essere",
+   "obj": "alla festa"
+  },
+  {
+   "id": "t-0006",
+   "inf": "stare",
+   "de": "bleiben; sich befinden",
+   "pres": [
+    "sto",
+    "stai",
+    "sta",
+    "stiamo",
+    "state",
+    "stanno"
+   ],
+   "cong": "stia",
+   "impf": "sta",
+   "fut": "star",
+   "part": "stato",
+   "aux": "essere",
+   "obj": "bene"
+  },
+  {
+   "id": "t-0007",
+   "inf": "dare",
+   "de": "geben",
+   "pres": [
+    "do",
+    "dai",
+    "dà",
+    "diamo",
+    "date",
+    "danno"
+   ],
+   "cong": "dia",
+   "impf": "da",
+   "fut": "dar",
+   "part": "dato",
+   "aux": "avere",
+   "obj": "una mano"
+  },
+  {
+   "id": "t-0008",
+   "inf": "dire",
+   "de": "sagen",
+   "pres": [
+    "dico",
+    "dici",
+    "dice",
+    "diciamo",
+    "dite",
+    "dicono"
+   ],
+   "cong": "dica",
+   "impf": "dice",
+   "fut": "dir",
+   "part": "detto",
+   "aux": "avere",
+   "obj": "la verità"
+  },
+  {
+   "id": "t-0009",
+   "inf": "potere",
+   "de": "können",
+   "pres": [
+    "posso",
+    "puoi",
+    "può",
+    "possiamo",
+    "potete",
+    "possono"
+   ],
+   "cong": "possa",
+   "impf": "pote",
+   "fut": "potr",
+   "part": "potuto",
+   "aux": "avere",
+   "obj": "aiutare"
+  },
+  {
+   "id": "t-0010",
+   "inf": "volere",
+   "de": "wollen",
+   "pres": [
+    "voglio",
+    "vuoi",
+    "vuole",
+    "vogliamo",
+    "volete",
+    "vogliono"
+   ],
+   "cong": "voglia",
+   "impf": "vole",
+   "fut": "vorr",
+   "part": "voluto",
+   "aux": "avere",
+   "obj": "un caffè"
+  },
+  {
+   "id": "t-0011",
+   "inf": "dovere",
+   "de": "müssen",
+   "pres": [
+    "devo|debbo",
+    "devi",
+    "deve",
+    "dobbiamo",
+    "dovete",
+    "devono|debbono"
+   ],
+   "cong": "debba",
+   "impf": "dove",
+   "fut": "dovr",
+   "part": "dovuto",
+   "aux": "avere",
+   "obj": "lavorare"
+  },
+  {
+   "id": "t-0012",
+   "inf": "sapere",
+   "de": "wissen",
+   "pres": [
+    "so",
+    "sai",
+    "sa",
+    "sappiamo",
+    "sapete",
+    "sanno"
+   ],
+   "cong": "sappia",
+   "impf": "sape",
+   "fut": "sapr",
+   "part": "saputo",
+   "aux": "avere",
+   "obj": "la risposta"
+  },
+  {
+   "id": "t-0013",
+   "inf": "vedere",
+   "de": "sehen",
+   "pres": [
+    "vedo",
+    "vedi",
+    "vede",
+    "vediamo",
+    "vedete",
+    "vedono"
+   ],
+   "cong": "veda",
+   "impf": "vede",
+   "fut": "vedr",
+   "part": "visto",
+   "aux": "avere",
+   "obj": "il mare"
+  },
+  {
+   "id": "t-0014",
+   "inf": "parlare",
+   "de": "sprechen",
+   "pres": [
+    "parlo",
+    "parli",
+    "parla",
+    "parliamo",
+    "parlate",
+    "parlano"
+   ],
+   "cong": "parli",
+   "impf": "parla",
+   "fut": "parler",
+   "part": "parlato",
+   "aux": "avere",
+   "obj": "italiano"
+  },
+  {
+   "id": "t-0015",
+   "inf": "mangiare",
+   "de": "essen",
+   "pres": [
+    "mangio",
+    "mangi",
+    "mangia",
+    "mangiamo",
+    "mangiate",
+    "mangiano"
+   ],
+   "cong": "mangi",
+   "impf": "mangia",
+   "fut": "manger",
+   "part": "mangiato",
+   "aux": "avere",
+   "obj": "la pizza"
+  },
+  {
+   "id": "t-0016",
+   "inf": "lavorare",
+   "de": "arbeiten",
+   "pres": [
+    "lavoro",
+    "lavori",
+    "lavora",
+    "lavoriamo",
+    "lavorate",
+    "lavorano"
+   ],
+   "cong": "lavori",
+   "impf": "lavora",
+   "fut": "lavorer",
+   "part": "lavorato",
+   "aux": "avere",
+   "obj": "in ufficio"
+  },
+  {
+   "id": "t-0017",
+   "inf": "abitare",
+   "de": "wohnen",
+   "pres": [
+    "abito",
+    "abiti",
+    "abita",
+    "abitiamo",
+    "abitate",
+    "abitano"
+   ],
+   "cong": "abiti",
+   "impf": "abita",
+   "fut": "abiter",
+   "part": "abitato",
+   "aux": "avere",
+   "obj": "a Milano"
+  },
+  {
+   "id": "t-0018",
+   "inf": "comprare",
+   "de": "kaufen",
+   "pres": [
+    "compro",
+    "compri",
+    "compra",
+    "compriamo",
+    "comprate",
+    "comprano"
+   ],
+   "cong": "compri",
+   "impf": "compra",
+   "fut": "comprer",
+   "part": "comprato",
+   "aux": "avere",
+   "obj": "il pane"
+  },
+  {
+   "id": "t-0019",
+   "inf": "cercare",
+   "de": "suchen",
+   "pres": [
+    "cerco",
+    "cerchi",
+    "cerca",
+    "cerchiamo",
+    "cercate",
+    "cercano"
+   ],
+   "cong": "cerchi",
+   "impf": "cerca",
+   "fut": "cercher",
+   "part": "cercato",
+   "aux": "avere",
+   "obj": "le chiavi"
+  },
+  {
+   "id": "t-0020",
+   "inf": "pagare",
+   "de": "bezahlen",
+   "pres": [
+    "pago",
+    "paghi",
+    "paga",
+    "paghiamo",
+    "pagate",
+    "pagano"
+   ],
+   "cong": "paghi",
+   "impf": "paga",
+   "fut": "pagher",
+   "part": "pagato",
+   "aux": "avere",
+   "obj": "il conto"
+  },
+  {
+   "id": "t-0021",
+   "inf": "cominciare",
+   "de": "anfangen",
+   "pres": [
+    "comincio",
+    "cominci",
+    "comincia",
+    "cominciamo",
+    "cominciate",
+    "cominciano"
+   ],
+   "cong": "cominci",
+   "impf": "comincia",
+   "fut": "comincer",
+   "part": "cominciato",
+   "aux": "avere",
+   "obj": "il corso"
+  },
+  {
+   "id": "t-0022",
+   "inf": "studiare",
+   "de": "lernen; studieren",
+   "pres": [
+    "studio",
+    "studi",
+    "studia",
+    "studiamo",
+    "studiate",
+    "studiano"
+   ],
+   "cong": "studi",
+   "impf": "studia",
+   "fut": "studier",
+   "part": "studiato",
+   "aux": "avere",
+   "obj": "l'italiano"
+  },
+  {
+   "id": "t-0023",
+   "inf": "giocare",
+   "de": "spielen",
+   "pres": [
+    "gioco",
+    "giochi",
+    "gioca",
+    "giochiamo",
+    "giocate",
+    "giocano"
+   ],
+   "cong": "giochi",
+   "impf": "gioca",
+   "fut": "giocher",
+   "part": "giocato",
+   "aux": "avere",
+   "obj": "a calcio"
+  },
+  {
+   "id": "t-0024",
+   "inf": "trovare",
+   "de": "finden",
+   "pres": [
+    "trovo",
+    "trovi",
+    "trova",
+    "troviamo",
+    "trovate",
+    "trovano"
+   ],
+   "cong": "trovi",
+   "impf": "trova",
+   "fut": "trover",
+   "part": "trovato",
+   "aux": "avere",
+   "obj": "un lavoro"
+  },
+  {
+   "id": "t-0025",
+   "inf": "aspettare",
+   "de": "warten",
+   "pres": [
+    "aspetto",
+    "aspetti",
+    "aspetta",
+    "aspettiamo",
+    "aspettate",
+    "aspettano"
+   ],
+   "cong": "aspetti",
+   "impf": "aspetta",
+   "fut": "aspetter",
+   "part": "aspettato",
+   "aux": "avere",
+   "obj": "l'autobus"
+  },
+  {
+   "id": "t-0026",
+   "inf": "ascoltare",
+   "de": "zuhören; hören",
+   "pres": [
+    "ascolto",
+    "ascolti",
+    "ascolta",
+    "ascoltiamo",
+    "ascoltate",
+    "ascoltano"
+   ],
+   "cong": "ascolti",
+   "impf": "ascolta",
+   "fut": "ascolter",
+   "part": "ascoltato",
+   "aux": "avere",
+   "obj": "la musica"
+  },
+  {
+   "id": "t-0027",
+   "inf": "guardare",
+   "de": "anschauen",
+   "pres": [
+    "guardo",
+    "guardi",
+    "guarda",
+    "guardiamo",
+    "guardate",
+    "guardano"
+   ],
+   "cong": "guardi",
+   "impf": "guarda",
+   "fut": "guarder",
+   "part": "guardato",
+   "aux": "avere",
+   "obj": "la televisione"
+  },
+  {
+   "id": "t-0028",
+   "inf": "arrivare",
+   "de": "ankommen",
+   "pres": [
+    "arrivo",
+    "arrivi",
+    "arriva",
+    "arriviamo",
+    "arrivate",
+    "arrivano"
+   ],
+   "cong": "arrivi",
+   "impf": "arriva",
+   "fut": "arriver",
+   "part": "arrivato",
+   "aux": "essere",
+   "obj": "in ritardo"
+  },
+  {
+   "id": "t-0029",
+   "inf": "tornare",
+   "de": "zurückkommen",
+   "pres": [
+    "torno",
+    "torni",
+    "torna",
+    "torniamo",
+    "tornate",
+    "tornano"
+   ],
+   "cong": "torni",
+   "impf": "torna",
+   "fut": "torner",
+   "part": "tornato",
+   "aux": "essere",
+   "obj": "dal lavoro"
+  },
+  {
+   "id": "t-0030",
+   "inf": "entrare",
+   "de": "hineingehen",
+   "pres": [
+    "entro",
+    "entri",
+    "entra",
+    "entriamo",
+    "entrate",
+    "entrano"
+   ],
+   "cong": "entri",
+   "impf": "entra",
+   "fut": "entrer",
+   "part": "entrato",
+   "aux": "essere",
+   "obj": "nel negozio"
+  },
+  {
+   "id": "t-0031",
+   "inf": "prendere",
+   "de": "nehmen",
+   "pres": [
+    "prendo",
+    "prendi",
+    "prende",
+    "prendiamo",
+    "prendete",
+    "prendono"
+   ],
+   "cong": "prenda",
+   "impf": "prende",
+   "fut": "prender",
+   "part": "preso",
+   "aux": "avere",
+   "obj": "il treno"
+  },
+  {
+   "id": "t-0032",
+   "inf": "mettere",
+   "de": "legen; stellen",
+   "pres": [
+    "metto",
+    "metti",
+    "mette",
+    "mettiamo",
+    "mettete",
+    "mettono"
+   ],
+   "cong": "metta",
+   "impf": "mette",
+   "fut": "metter",
+   "part": "messo",
+   "aux": "avere",
+   "obj": "il libro sul tavolo"
+  },
+  {
+   "id": "t-0033",
+   "inf": "leggere",
+   "de": "lesen",
+   "pres": [
+    "leggo",
+    "leggi",
+    "legge",
+    "leggiamo",
+    "leggete",
+    "leggono"
+   ],
+   "cong": "legga",
+   "impf": "legge",
+   "fut": "legger",
+   "part": "letto",
+   "aux": "avere",
+   "obj": "il giornale"
+  },
+  {
+   "id": "t-0034",
+   "inf": "scrivere",
+   "de": "schreiben",
+   "pres": [
+    "scrivo",
+    "scrivi",
+    "scrive",
+    "scriviamo",
+    "scrivete",
+    "scrivono"
+   ],
+   "cong": "scriva",
+   "impf": "scrive",
+   "fut": "scriver",
+   "part": "scritto",
+   "aux": "avere",
+   "obj": "una lettera"
+  },
+  {
+   "id": "t-0035",
+   "inf": "vivere",
+   "de": "leben",
+   "pres": [
+    "vivo",
+    "vivi",
+    "vive",
+    "viviamo",
+    "vivete",
+    "vivono"
+   ],
+   "cong": "viva",
+   "impf": "vive",
+   "fut": "vivr",
+   "part": "vissuto",
+   "aux": "avere",
+   "obj": "in Italia"
+  },
+  {
+   "id": "t-0036",
+   "inf": "chiudere",
+   "de": "schließen",
+   "pres": [
+    "chiudo",
+    "chiudi",
+    "chiude",
+    "chiudiamo",
+    "chiudete",
+    "chiudono"
+   ],
+   "cong": "chiuda",
+   "impf": "chiude",
+   "fut": "chiuder",
+   "part": "chiuso",
+   "aux": "avere",
+   "obj": "la porta"
+  },
+  {
+   "id": "t-0037",
+   "inf": "credere",
+   "de": "glauben",
+   "pres": [
+    "credo",
+    "credi",
+    "crede",
+    "crediamo",
+    "credete",
+    "credono"
+   ],
+   "cong": "creda",
+   "impf": "crede",
+   "fut": "creder",
+   "part": "creduto",
+   "aux": "avere",
+   "obj": "alla storia"
+  },
+  {
+   "id": "t-0038",
+   "inf": "vendere",
+   "de": "verkaufen",
+   "pres": [
+    "vendo",
+    "vendi",
+    "vende",
+    "vendiamo",
+    "vendete",
+    "vendono"
+   ],
+   "cong": "venda",
+   "impf": "vende",
+   "fut": "vender",
+   "part": "venduto",
+   "aux": "avere",
+   "obj": "la macchina"
+  },
+  {
+   "id": "t-0039",
+   "inf": "chiedere",
+   "de": "fragen; bitten um",
+   "pres": [
+    "chiedo",
+    "chiedi",
+    "chiede",
+    "chiediamo",
+    "chiedete",
+    "chiedono"
+   ],
+   "cong": "chieda",
+   "impf": "chiede",
+   "fut": "chieder",
+   "part": "chiesto",
+   "aux": "avere",
+   "obj": "un favore"
+  },
+  {
+   "id": "t-0040",
+   "inf": "rispondere",
+   "de": "antworten",
+   "pres": [
+    "rispondo",
+    "rispondi",
+    "risponde",
+    "rispondiamo",
+    "rispondete",
+    "rispondono"
+   ],
+   "cong": "risponda",
+   "impf": "risponde",
+   "fut": "risponder",
+   "part": "risposto",
+   "aux": "avere",
+   "obj": "subito"
+  },
+  {
+   "id": "t-0041",
+   "inf": "perdere",
+   "de": "verlieren; verpassen",
+   "pres": [
+    "perdo",
+    "perdi",
+    "perde",
+    "perdiamo",
+    "perdete",
+    "perdono"
+   ],
+   "cong": "perda",
+   "impf": "perde",
+   "fut": "perder",
+   "part": "perso",
+   "aux": "avere",
+   "obj": "l'autobus"
+  },
+  {
+   "id": "t-0042",
+   "inf": "conoscere",
+   "de": "kennen",
+   "pres": [
+    "conosco",
+    "conosci",
+    "conosce",
+    "conosciamo",
+    "conoscete",
+    "conoscono"
+   ],
+   "cong": "conosca",
+   "impf": "conosce",
+   "fut": "conoscer",
+   "part": "conosciuto",
+   "aux": "avere",
+   "obj": "Marco"
+  },
+  {
+   "id": "t-0043",
+   "inf": "bere",
+   "de": "trinken",
+   "pres": [
+    "bevo",
+    "bevi",
+    "beve",
+    "beviamo",
+    "bevete",
+    "bevono"
+   ],
+   "cong": "beva",
+   "impf": "beve",
+   "fut": "berr",
+   "part": "bevuto",
+   "aux": "avere",
+   "obj": "un bicchiere d'acqua"
+  },
+  {
+   "id": "t-0044",
+   "inf": "rimanere",
+   "de": "bleiben",
+   "pres": [
+    "rimango",
+    "rimani",
+    "rimane",
+    "rimaniamo",
+    "rimanete",
+    "rimangono"
+   ],
+   "cong": "rimanga",
+   "impf": "rimane",
+   "fut": "rimarr",
+   "part": "rimasto",
+   "aux": "essere",
+   "obj": "in Italia"
+  },
+  {
+   "id": "t-0045",
+   "inf": "tenere",
+   "de": "halten",
+   "pres": [
+    "tengo",
+    "tieni",
+    "tiene",
+    "teniamo",
+    "tenete",
+    "tengono"
+   ],
+   "cong": "tenga",
+   "impf": "tene",
+   "fut": "terr",
+   "part": "tenuto",
+   "aux": "avere",
+   "obj": "la borsa"
+  },
+  {
+   "id": "t-0046",
+   "inf": "scegliere",
+   "de": "wählen; aussuchen",
+   "pres": [
+    "scelgo",
+    "scegli",
+    "sceglie",
+    "scegliamo",
+    "scegliete",
+    "scelgono"
+   ],
+   "cong": "scelga",
+   "impf": "sceglie",
+   "fut": "sceglier",
+   "part": "scelto",
+   "aux": "avere",
+   "obj": "il vino"
+  },
+  {
+   "id": "t-0047",
+   "inf": "nascere",
+   "de": "geboren werden",
+   "pres": [
+    "nasco",
+    "nasci",
+    "nasce",
+    "nasciamo",
+    "nascete",
+    "nascono"
+   ],
+   "cong": "nasca",
+   "impf": "nasce",
+   "fut": "nascer",
+   "part": "nato",
+   "aux": "essere",
+   "obj": "a Napoli"
+  },
+  {
+   "id": "t-0048",
+   "inf": "cadere",
+   "de": "fallen; stürzen",
+   "pres": [
+    "cado",
+    "cadi",
+    "cade",
+    "cadiamo",
+    "cadete",
+    "cadono"
+   ],
+   "cong": "cada",
+   "impf": "cade",
+   "fut": "cadr",
+   "part": "caduto",
+   "aux": "essere",
+   "obj": "dalla bici"
+  },
+  {
+   "id": "t-0049",
+   "inf": "correre",
+   "de": "laufen; rennen",
+   "pres": [
+    "corro",
+    "corri",
+    "corre",
+    "corriamo",
+    "correte",
+    "corrono"
+   ],
+   "cong": "corra",
+   "impf": "corre",
+   "fut": "correr",
+   "part": "corso",
+   "aux": "avere",
+   "obj": "nel parco"
+  },
+  {
+   "id": "t-0050",
+   "inf": "dormire",
+   "de": "schlafen",
+   "pres": [
+    "dormo",
+    "dormi",
+    "dorme",
+    "dormiamo",
+    "dormite",
+    "dormono"
+   ],
+   "cong": "dorma",
+   "impf": "dormi",
+   "fut": "dormir",
+   "part": "dormito",
+   "aux": "avere",
+   "obj": "bene"
+  },
+  {
+   "id": "t-0051",
+   "inf": "partire",
+   "de": "abfahren; abreisen",
+   "pres": [
+    "parto",
+    "parti",
+    "parte",
+    "partiamo",
+    "partite",
+    "partono"
+   ],
+   "cong": "parta",
+   "impf": "parti",
+   "fut": "partir",
+   "part": "partito",
+   "aux": "essere",
+   "obj": "per Firenze"
+  },
+  {
+   "id": "t-0052",
+   "inf": "sentire",
+   "de": "hören; fühlen",
+   "pres": [
+    "sento",
+    "senti",
+    "sente",
+    "sentiamo",
+    "sentite",
+    "sentono"
+   ],
+   "cong": "senta",
+   "impf": "senti",
+   "fut": "sentir",
+   "part": "sentito",
+   "aux": "avere",
+   "obj": "un rumore"
+  },
+  {
+   "id": "t-0053",
+   "inf": "aprire",
+   "de": "öffnen",
+   "pres": [
+    "apro",
+    "apri",
+    "apre",
+    "apriamo",
+    "aprite",
+    "aprono"
+   ],
+   "cong": "apra",
+   "impf": "apri",
+   "fut": "aprir",
+   "part": "aperto",
+   "aux": "avere",
+   "obj": "la finestra"
+  },
+  {
+   "id": "t-0054",
+   "inf": "offrire",
+   "de": "anbieten; spendieren",
+   "pres": [
+    "offro",
+    "offri",
+    "offre",
+    "offriamo",
+    "offrite",
+    "offrono"
+   ],
+   "cong": "offra",
+   "impf": "offri",
+   "fut": "offrir",
+   "part": "offerto",
+   "aux": "avere",
+   "obj": "un gelato"
+  },
+  {
+   "id": "t-0055",
+   "inf": "capire",
+   "de": "verstehen",
+   "pres": [
+    "capisco",
+    "capisci",
+    "capisce",
+    "capiamo",
+    "capite",
+    "capiscono"
+   ],
+   "cong": "capisca",
+   "impf": "capi",
+   "fut": "capir",
+   "part": "capito",
+   "aux": "avere",
+   "obj": "la domanda"
+  },
+  {
+   "id": "t-0056",
+   "inf": "finire",
+   "de": "beenden",
+   "pres": [
+    "finisco",
+    "finisci",
+    "finisce",
+    "finiamo",
+    "finite",
+    "finiscono"
+   ],
+   "cong": "finisca",
+   "impf": "fini",
+   "fut": "finir",
+   "part": "finito",
+   "aux": "avere",
+   "obj": "il lavoro"
+  },
+  {
+   "id": "t-0057",
+   "inf": "preferire",
+   "de": "lieber mögen; vorziehen",
+   "pres": [
+    "preferisco",
+    "preferisci",
+    "preferisce",
+    "preferiamo",
+    "preferite",
+    "preferiscono"
+   ],
+   "cong": "preferisca",
+   "impf": "preferi",
+   "fut": "preferir",
+   "part": "preferito",
+   "aux": "avere",
+   "obj": "il mare"
+  },
+  {
+   "id": "t-0058",
+   "inf": "pulire",
+   "de": "putzen",
+   "pres": [
+    "pulisco",
+    "pulisci",
+    "pulisce",
+    "puliamo",
+    "pulite",
+    "puliscono"
+   ],
+   "cong": "pulisca",
+   "impf": "puli",
+   "fut": "pulir",
+   "part": "pulito",
+   "aux": "avere",
+   "obj": "la cucina"
+  },
+  {
+   "id": "t-0059",
+   "inf": "uscire",
+   "de": "ausgehen; hinausgehen",
+   "pres": [
+    "esco",
+    "esci",
+    "esce",
+    "usciamo",
+    "uscite",
+    "escono"
+   ],
+   "cong": "esca",
+   "impf": "usci",
+   "fut": "uscir",
+   "part": "uscito",
+   "aux": "essere",
+   "obj": "con gli amici"
+  },
+  {
+   "id": "t-0060",
+   "inf": "salire",
+   "de": "einsteigen; hinaufgehen",
+   "pres": [
+    "salgo",
+    "sali",
+    "sale",
+    "saliamo",
+    "salite",
+    "salgono"
+   ],
+   "cong": "salga",
+   "impf": "sali",
+   "fut": "salir",
+   "part": "salito",
+   "aux": "essere",
+   "obj": "sul treno"
+  },
+  {
+   "id": "t-0061",
+   "inf": "morire",
+   "de": "sterben",
+   "pres": [
+    "muoio",
+    "muori",
+    "muore",
+    "moriamo",
+    "morite",
+    "muoiono"
+   ],
+   "cong": "muoia",
+   "impf": "mori",
+   "fut": "morir",
+   "part": "morto",
+   "aux": "essere",
+   "obj": "giovane"
+  },
+  {
+   "id": "t-0062",
+   "inf": "tradurre",
+   "de": "übersetzen",
+   "pres": [
+    "traduco",
+    "traduci",
+    "traduce",
+    "traduciamo",
+    "traducete",
+    "traducono"
+   ],
+   "cong": "traduca",
+   "impf": "traduce",
+   "fut": "tradurr",
+   "part": "tradotto",
+   "aux": "avere",
+   "obj": "il testo"
+  },
+  {
+   "id": "t-0063",
+   "inf": "riuscire",
+   "de": "schaffen; gelingen",
+   "pres": [
+    "riesco",
+    "riesci",
+    "riesce",
+    "riusciamo",
+    "riuscite",
+    "riescono"
+   ],
+   "cong": "riesca",
+   "impf": "riusci",
+   "fut": "riuscir",
+   "part": "riuscito",
+   "aux": "essere",
+   "obj": "a dormire"
+  }
+ ],
+ "guides": [
+  {
+   "id": "artikel",
+   "title": "Der Artikel: il, lo, la, l'",
+   "short": "Bestimmter und unbestimmter Artikel",
+   "group": "Artikel & Nomen",
+   "practice": "artikel",
+   "source": "Themen nach Langenscheidt, Kap. 2",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Jedes italienische Nomen ist **maskulin** oder **feminin**. Welcher Artikel davorsteht, hängt vom Geschlecht **und vom Anfang des Wortes** ab."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "maskulin",
+         "feminin"
+        ],
+        "rows": [
+         [
+          "vor Konsonant",
+          "**il** libro · **i** libri",
+          "**la** casa · **le** case"
+         ],
+         [
+          "vor s + Konsonant, z, gn, ps, x, y",
+          "**lo** studente · **gli** studenti",
+          "**la** strada · **le** strade"
+         ],
+         [
+          "vor Vokal",
+          "**l'**amico · **gli** amici",
+          "**l'**amica · **le** amiche"
+         ],
+         [
+          "unbestimmt",
+          "**un** libro, **uno** studente, **un** amico",
+          "**una** casa, **un'**amica"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Die Form **lo** klingt zuerst ungewohnt, ist aber reine Aussprache: *il studente* wäre schwer zu sprechen, also **lo studente**, **lo zaino**, **lo psicologo**. In der Mehrzahl wird lo zu **gli**."
+      },
+      {
+       "p": "Vor Vokal wird **lo** und **la** zu **l'**. Bei *l'* siehst du das Geschlecht nicht mehr – deshalb zeigt die App bei diesen Wörtern „männlich“ oder „weiblich“ an."
+      },
+      {
+       "p": "Der unbestimmte Artikel folgt denselben Regeln: **un** (wie il und l'), **uno** (wie lo), **una**, vor Vokal **un'** – aber nur bei femininen Wörtern: *un amico*, *un'amica*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann braucht man den Artikel?",
+     "blocks": [
+      {
+       "list": [
+        "Fast immer vor einem Nomen, auch bei Allgemeinem: ***Il** caffè italiano è forte* = Italienischer Kaffee ist stark.",
+        "Vor Possessivbegleitern: ***la** mia casa* = mein Haus (Ausnahme: Familie im Singular, *mia madre*).",
+        "Bei Uhrzeiten und Datum: ***le** otto*, ***il** 3 maggio*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "il treno",
+         "de": "der Zug"
+        },
+        {
+         "it": "lo zucchero",
+         "de": "der Zucker"
+        },
+        {
+         "it": "la stazione",
+         "de": "der Bahnhof"
+        },
+        {
+         "it": "l'albero",
+         "de": "der Baum (maskulin)"
+        },
+        {
+         "it": "l'isola",
+         "de": "die Insel (feminin)"
+        },
+        {
+         "it": "gli studenti",
+         "de": "die Studenten"
+        },
+        {
+         "it": "uno zaino e un'arancia",
+         "de": "ein Rucksack und eine Orange"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Endungen, die helfen",
+     "blocks": [
+      {
+       "list": [
+        "**-o** ist fast immer maskulin: *il libro* – aber *la mano*, *la radio*, *la foto*.",
+        "**-a** ist meist feminin: *la casa* – aber *il problema*, *il programma*, *il cinema*, *il tema*.",
+        "**-zione, -sione, -tà, -tù** sind feminin: *la stazione*, *la città*, *la virtù*.",
+        "**-e** kann beides sein: *il fiore*, *la chiave* – hier hilft nur Lernen."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*il studente*",
+         "right": "**lo studente**",
+         "why": "Vor s + Konsonant steht lo."
+        },
+        {
+         "wrong": "*la amica*",
+         "right": "**l'amica**",
+         "why": "Vor Vokal wird la zu l'."
+        },
+        {
+         "wrong": "*un'amico*",
+         "right": "**un amico**",
+         "why": "Den Apostroph gibt es nur bei un' + feminin."
+        },
+        {
+         "wrong": "*i amici*",
+         "right": "**gli amici**",
+         "why": "Vor Vokal heißt die Mehrzahl gli."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Lerne jedes Nomen mit Artikel – bei l'-Wörtern mit *un* oder *una* dazu: *un albero*, *un'isola*. Die Artikel-Übung trainiert genau das."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nomen",
+   "title": "Nomen: Geschlecht und Mehrzahl",
+   "short": "-o → -i, -a → -e, -e → -i",
+   "group": "Artikel & Nomen",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 1",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die Mehrzahl entsteht durch einen **Wechsel des Endvokals**, nicht durch Anhängen."
+      },
+      {
+       "table": {
+        "head": [
+         "Einzahl",
+         "Mehrzahl",
+         "Beispiel"
+        ],
+        "rows": [
+         [
+          "-o (m)",
+          "-i",
+          "il libro → i libri"
+         ],
+         [
+          "-a (f)",
+          "-e",
+          "la casa → le case"
+         ],
+         [
+          "-e (m/f)",
+          "-i",
+          "il fiore → i fiori · la chiave → le chiavi"
+         ],
+         [
+          "-a (m)",
+          "-i",
+          "il problema → i problemi"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "**Unveränderlich** sind Wörter mit Akzent am Ende (*la città → le città*), einsilbige Wörter (*il re → i re*), Fremdwörter (*il bar → i bar*, *lo sport → gli sport*) und Kurzwörter (*la foto → le foto*, *la moto*).",
+        "**-co / -go**: meist mit h, damit der Laut hart bleibt: *il parco → i parchi*, *il lago → i laghi*. Viele längere Wörter auf -ico verlieren den harten Laut: *l'amico → gli amici*, *il medico → i medici*.",
+        "**-ca / -ga** behalten immer den harten Laut: *l'amica → le amiche*, *la riga → le righe*.",
+        "**-cia / -gia**: nach Konsonant fällt das i weg (*l'arancia → le arance*), nach Vokal bleibt es (*la camicia → le camicie*)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "il ragazzo, i ragazzi",
+         "de": "der Junge, die Jungen"
+        },
+        {
+         "it": "la ragazza, le ragazze",
+         "de": "das Mädchen, die Mädchen"
+        },
+        {
+         "it": "il caffè, i caffè",
+         "de": "der Kaffee, die Kaffees"
+        },
+        {
+         "it": "il tedesco, i tedeschi",
+         "de": "der Deutsche, die Deutschen"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Ausnahmen",
+     "blocks": [
+      {
+       "list": [
+        "Einige maskuline Wörter auf -o werden in der Mehrzahl **feminin** auf -a: *il paio → le paia*, *l'uovo → le uova*, *il braccio → le braccia*, *il dito → le dita*.",
+        "*l'uomo → gli uomini*, *la mano → le mani*, *il dio → gli dei*.",
+        "Berufe auf -ista sind beides: *il turista / la turista* – Mehrzahl *i turisti / le turiste*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*le cittàs*",
+         "right": "**le città**",
+         "why": "Wörter mit Akzent am Ende bleiben gleich."
+        },
+        {
+         "wrong": "*i amice*",
+         "right": "**le amiche**",
+         "why": "Feminin auf -ca: Mehrzahl -che."
+        },
+        {
+         "wrong": "*i problemae*",
+         "right": "**i problemi**",
+         "why": "Maskulin auf -a: Mehrzahl -i."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Achte beim Lernen auf die Mehrzahl, die die App bei jedem Nomen anzeigt – sie verrät oft auch das Geschlecht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "praepositionen",
+   "title": "Präpositionen und Artikel",
+   "short": "di, a, da, in, su + il = del, al, dal, nel, sul",
+   "group": "Artikel & Nomen",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 3 und 30",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Die Präpositionen **di, a, da, in, su** verschmelzen mit dem bestimmten Artikel zu einem Wort."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "il",
+         "lo",
+         "la",
+         "l'",
+         "i",
+         "gli",
+         "le"
+        ],
+        "rows": [
+         [
+          "di",
+          "del",
+          "dello",
+          "della",
+          "dell'",
+          "dei",
+          "degli",
+          "delle"
+         ],
+         [
+          "a",
+          "al",
+          "allo",
+          "alla",
+          "all'",
+          "ai",
+          "agli",
+          "alle"
+         ],
+         [
+          "da",
+          "dal",
+          "dallo",
+          "dalla",
+          "dall'",
+          "dai",
+          "dagli",
+          "dalle"
+         ],
+         [
+          "in",
+          "nel",
+          "nello",
+          "nella",
+          "nell'",
+          "nei",
+          "negli",
+          "nelle"
+         ],
+         [
+          "su",
+          "sul",
+          "sullo",
+          "sulla",
+          "sull'",
+          "sui",
+          "sugli",
+          "sulle"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Wofür steht welche Präposition?",
+     "blocks": [
+      {
+       "list": [
+        "**di** – von, aus (Herkunft der Person), Besitz: *il libro **di** Marco*, *sono **di** Roma*.",
+        "**a** – nach, in bei Städten, an: *vado **a** Milano*, *abito **a** Napoli*, *scrivo **a** Luca*.",
+        "**da** – von … her, seit, zu (einer Person): *vengo **dal** medico*, *vado **da** Anna*, ***da** due anni*.",
+        "**in** – in bei Ländern, Regionen, Verkehrsmitteln: *vado **in** Italia*, ***in** treno*, ***in** centro*.",
+        "**su** – auf, über: *il libro è **sul** tavolo*.",
+        "**con, per, tra/fra** verschmelzen nicht: *con il treno*, *per la mamma*, *tra due giorni*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Der Teilungsartikel",
+     "blocks": [
+      {
+       "p": "**di + Artikel** bedeutet auch „etwas, einige“: *Vorrei **del** pane* = Ich hätte gern Brot. *Ho comprato **delle** mele* = Ich habe Äpfel gekauft. Im Deutschen steht dort meist nichts."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Vado al mare.",
+         "de": "Ich fahre ans Meer."
+        },
+        {
+         "it": "Le chiavi sono nella borsa.",
+         "de": "Die Schlüssel sind in der Tasche."
+        },
+        {
+         "it": "Vengo dall'ufficio.",
+         "de": "Ich komme aus dem Büro."
+        },
+        {
+         "it": "il numero della camera",
+         "de": "die Zimmernummer"
+        },
+        {
+         "it": "Vado dal dentista.",
+         "de": "Ich gehe zum Zahnarzt."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*in la casa*",
+         "right": "**nella casa**",
+         "why": "in + la verschmilzt zu nella."
+        },
+        {
+         "wrong": "*vado in Roma*",
+         "right": "**vado a Roma**",
+         "why": "Bei Städten steht a."
+        },
+        {
+         "wrong": "*vado a Italia*",
+         "right": "**vado in Italia**",
+         "why": "Bei Ländern steht in."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Bei Städten **a**, bei Ländern **in**, zu Personen **da** – das deckt die meisten Alltagssätze ab."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demonstrativ",
+   "title": "questo und quello",
+   "short": "dieser, diese, dieses – jener",
+   "group": "Artikel & Nomen",
+   "practice": "ditdeze",
+   "source": "Themen nach Langenscheidt, Kap. 8",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**questo** (dieser hier) richtet sich wie ein Adjektiv nach dem Nomen:"
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "Einzahl",
+         "Mehrzahl"
+        ],
+        "rows": [
+         [
+          "maskulin",
+          "**questo** libro",
+          "**questi** libri"
+         ],
+         [
+          "feminin",
+          "**questa** casa",
+          "**queste** case"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Vor Vokal wird oft verkürzt: ***quest'**anno*, ***quest'**estate*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "quello – jener, der dort",
+     "blocks": [
+      {
+       "p": "**quello** verhält sich wie der bestimmte Artikel: *il → quel*, *lo → quello*, *l' → quell'*, *i → quei*, *gli → quegli*, *la → quella*, *le → quelle*."
+      },
+      {
+       "p": "*quel ragazzo*, *quello zaino*, *quell'albero*, *quei ragazzi*, *quegli amici*, *quella donna*."
+      },
+      {
+       "p": "Ohne Nomen (als Pronomen) heißt es einfach **questo / quello**: *Quale vuoi? – **Questo**.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "questo treno",
+         "de": "dieser Zug"
+        },
+        {
+         "it": "questa sera",
+         "de": "heute Abend"
+        },
+        {
+         "it": "questi giorni",
+         "de": "diese Tage"
+        },
+        {
+         "it": "queste scarpe",
+         "de": "diese Schuhe"
+        },
+        {
+         "it": "quell'uomo laggiù",
+         "de": "der Mann dort hinten"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*questo casa*",
+         "right": "**questa casa**",
+         "why": "questa für feminine Nomen."
+        },
+        {
+         "wrong": "*questi case*",
+         "right": "**queste case**",
+         "why": "Mehrzahl feminin: queste."
+        },
+        {
+         "wrong": "*quello ragazzo*",
+         "right": "**quel ragazzo**",
+         "why": "quello vor Nomen wie der Artikel: il → quel."
+        },
+        {
+         "wrong": "*questi uova*",
+         "right": "**queste uova**",
+         "why": "le uova ist in der Mehrzahl feminin."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "**questo** = hier bei mir, **quello** = dort drüben. Bei *questo* einfach auf die Endung des Nomens achten: -o/-a/-i/-e."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "possessiv",
+   "title": "il mio, la mia",
+   "short": "Besitzbegleiter",
+   "group": "Artikel & Nomen",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 9",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Der Besitzbegleiter steht **mit Artikel** und richtet sich nach dem **Besitz**, nicht nach dem Besitzer."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "m Sg.",
+         "f Sg.",
+         "m Pl.",
+         "f Pl."
+        ],
+        "rows": [
+         [
+          "mein",
+          "il mio",
+          "la mia",
+          "i miei",
+          "le mie"
+         ],
+         [
+          "dein",
+          "il tuo",
+          "la tua",
+          "i tuoi",
+          "le tue"
+         ],
+         [
+          "sein/ihr/Ihr",
+          "il suo",
+          "la sua",
+          "i suoi",
+          "le sue"
+         ],
+         [
+          "unser",
+          "il nostro",
+          "la nostra",
+          "i nostri",
+          "le nostre"
+         ],
+         [
+          "euer",
+          "il vostro",
+          "la vostra",
+          "i vostri",
+          "le vostre"
+         ],
+         [
+          "ihr (Pl.)",
+          "il loro",
+          "la loro",
+          "i loro",
+          "le loro"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "*suo* heißt „sein“ **und** „ihr“: *Marco e **la sua** macchina*, *Anna e **la sua** macchina*. Entscheidend ist nur *la macchina* (feminin)."
+      },
+      {
+       "p": "**loro** ändert sich nie: *il loro figlio*, *le loro figlie*."
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Familie ohne Artikel",
+     "blocks": [
+      {
+       "p": "Bei Verwandten **in der Einzahl** fällt der Artikel weg: ***mia** madre, **tuo** fratello, **suo** marito*. Mit Mehrzahl, *loro* oder Koseformen kommt er zurück: ***i miei** fratelli*, ***la loro** madre*, ***la mia** mamma*."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "la mia famiglia",
+         "de": "meine Familie"
+        },
+        {
+         "it": "i nostri amici",
+         "de": "unsere Freunde"
+        },
+        {
+         "it": "mia sorella",
+         "de": "meine Schwester"
+        },
+        {
+         "it": "Dov'è il tuo telefono?",
+         "de": "Wo ist dein Handy?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*mio casa*",
+         "right": "**la mia casa**",
+         "why": "Artikel und Angleichung an casa (feminin)."
+        },
+        {
+         "wrong": "*la mia madre*",
+         "right": "**mia madre**",
+         "why": "Verwandte im Singular ohne Artikel."
+        },
+        {
+         "wrong": "*Anna e il suo madre*",
+         "right": "**Anna e sua madre**",
+         "why": "suo/sua richtet sich nach madre."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adjektive",
+   "title": "Adjektive",
+   "short": "Angleichung und Stellung, bello und buono",
+   "group": "Satz",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 13",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Adjektive richten sich in Geschlecht und Zahl nach dem Nomen."
+      },
+      {
+       "table": {
+        "head": [
+         "Typ",
+         "m Sg.",
+         "f Sg.",
+         "m Pl.",
+         "f Pl."
+        ],
+        "rows": [
+         [
+          "-o",
+          "alto",
+          "alta",
+          "alti",
+          "alte"
+         ],
+         [
+          "-e",
+          "grande",
+          "grande",
+          "grandi",
+          "grandi"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Bei gemischten Gruppen steht die maskuline Form: *Marco e Anna sono **alti***."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Stellung",
+     "blocks": [
+      {
+       "p": "Die meisten Adjektive stehen **nach** dem Nomen: *una macchina **rossa***, *un libro **interessante***. Farben, Nationalität und Form stehen immer danach."
+      },
+      {
+       "p": "Einige kurze, häufige Adjektive stehen meist **davor**: *bello, buono, brutto, grande, piccolo, nuovo, vecchio, giovane* – *una **bella** giornata*."
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "bello und buono",
+     "blocks": [
+      {
+       "p": "**bello** vor dem Nomen verhält sich wie der Artikel: *un **bel** ragazzo, un **bello** zaino, un **bell'**albero, dei **bei** ragazzi, dei **begli** occhi, una **bella** casa*."
+      },
+      {
+       "p": "**buono** wie der unbestimmte Artikel: *un **buon** vino, un **buono** stipendio, una **buona** idea, una **buon'**amica*."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "una ragazza simpatica",
+         "de": "ein nettes Mädchen"
+        },
+        {
+         "it": "i vini italiani",
+         "de": "die italienischen Weine"
+        },
+        {
+         "it": "le case grandi",
+         "de": "die großen Häuser"
+        },
+        {
+         "it": "Che bel tempo!",
+         "de": "Was für schönes Wetter!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*una casa rosso*",
+         "right": "**una casa rossa**",
+         "why": "Angleichung an casa (feminin)."
+        },
+        {
+         "wrong": "*le case grande*",
+         "right": "**le case grandi**",
+         "why": "-e-Adjektive: Mehrzahl -i."
+        },
+        {
+         "wrong": "*un bello giorno*",
+         "right": "**un bel giorno**",
+         "why": "bello vor Nomen wie der Artikel il."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steigerung",
+   "title": "Steigerung",
+   "short": "più, meno, il più, migliore",
+   "group": "Satz",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 14–15",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "list": [
+        "Vergleich: **più … di** (mehr … als), **meno … di** (weniger … als), **(così) … come / (tanto) … quanto** (so … wie).",
+        "Höchststufe: **il/la più …** – *la città **più** bella* = die schönste Stadt.",
+        "Absolute Höchststufe: Endung **-issimo**: *bellissimo* = wunderschön, *buonissimo* = sehr gut."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "di oder che?",
+     "blocks": [
+      {
+       "p": "**di** vor Nomen und Pronomen: *Luca è più alto **di** Marco*. **che** beim Vergleich zweier Adjektive, Verben oder bei Mengen: *È più bello **che** utile*, *Mi piace più leggere **che** scrivere*."
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Unregelmäßige Formen",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Grundform",
+         "Vergleich",
+         "Höchststufe"
+        ],
+        "rows": [
+         [
+          "buono",
+          "migliore",
+          "il migliore, ottimo"
+         ],
+         [
+          "cattivo",
+          "peggiore",
+          "il peggiore, pessimo"
+         ],
+         [
+          "grande",
+          "maggiore",
+          "il maggiore"
+         ],
+         [
+          "piccolo",
+          "minore",
+          "il minore"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Beim Adverb: *bene → meglio*, *male → peggio*."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Roma è più grande di Firenze.",
+         "de": "Rom ist größer als Florenz."
+        },
+        {
+         "it": "Questo vino è migliore.",
+         "de": "Dieser Wein ist besser."
+        },
+        {
+         "it": "Sto meglio, grazie.",
+         "de": "Mir geht es besser, danke."
+        },
+        {
+         "it": "La pizza era buonissima!",
+         "de": "Die Pizza war super!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*più buono*",
+         "right": "**migliore**",
+         "why": "Bei Qualität sagt man meist migliore."
+        },
+        {
+         "wrong": "*sto più bene*",
+         "right": "**sto meglio**",
+         "why": "Das Adverb bene wird zu meglio."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adverbien",
+   "title": "Adverbien",
+   "short": "-mente, bene, male",
+   "group": "Satz",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 14",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Adverbien beschreiben, **wie** etwas geschieht. Viele entstehen aus der **femininen Form** des Adjektivs + **-mente**."
+      },
+      {
+       "table": {
+        "head": [
+         "Adjektiv",
+         "Adverb"
+        ],
+        "rows": [
+         [
+          "lento → lenta",
+          "lentamente"
+         ],
+         [
+          "veloce",
+          "velocemente"
+         ],
+         [
+          "facile",
+          "facilmente (-le/-re verlieren das e)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Die wichtigsten kurzen Adverbien",
+     "blocks": [
+      {
+       "p": "*bene* (gut), *male* (schlecht), *molto* (sehr, viel), *poco* (wenig), *troppo* (zu viel), *già* (schon), *ancora* (noch), *sempre* (immer), *mai* (nie), *presto* (früh, bald), *tardi* (spät)."
+      },
+      {
+       "p": "**molto** als Adverb bleibt gleich (*sono molto stanchi*), als Mengenwort vor Nomen wird es angeglichen (*molte persone*)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Parla lentamente, per favore.",
+         "de": "Sprich bitte langsam."
+        },
+        {
+         "it": "Sto bene.",
+         "de": "Mir geht es gut."
+        },
+        {
+         "it": "Sono molto contenta.",
+         "de": "Ich bin sehr zufrieden."
+        },
+        {
+         "it": "Ci sono molte persone.",
+         "de": "Es sind viele Leute da."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*parla buono italiano*",
+         "right": "**parla bene l'italiano**",
+         "why": "Beim Verb steht das Adverb bene."
+        },
+        {
+         "wrong": "*sono molte stanche*",
+         "right": "**sono molto stanche**",
+         "why": "molto vor Adjektiv bleibt gleich."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronomen",
+   "title": "Objektpronomen",
+   "short": "mi, ti, lo, la, gli, le – und me, te",
+   "group": "Pronomen",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 4–5 und 7",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Unbetonte Objektpronomen stehen **vor dem konjugierten Verb**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "direkt (wen?)",
+         "indirekt (wem?)",
+         "betont"
+        ],
+        "rows": [
+         [
+          "ich",
+          "mi",
+          "mi",
+          "me"
+         ],
+         [
+          "du",
+          "ti",
+          "ti",
+          "te"
+         ],
+         [
+          "er",
+          "lo",
+          "gli",
+          "lui"
+         ],
+         [
+          "sie",
+          "la",
+          "le",
+          "lei"
+         ],
+         [
+          "Sie",
+          "La",
+          "Le",
+          "Lei"
+         ],
+         [
+          "wir",
+          "ci",
+          "ci",
+          "noi"
+         ],
+         [
+          "ihr",
+          "vi",
+          "vi",
+          "voi"
+         ],
+         [
+          "sie (Pl.)",
+          "li / le",
+          "gli",
+          "loro"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "*Vedo Marco → **Lo** vedo.* *Scrivo ad Anna → **Le** scrivo.*"
+      },
+      {
+       "p": "Beim **Infinitiv** und beim **Imperativ** (du/wir/ihr) wird das Pronomen angehängt: *Voglio veder**lo**.* *Chiama**mi**!*"
+      },
+      {
+       "p": "Die **betonten** Formen stehen nach Präpositionen oder zur Betonung: *Vieni con **me**?* *Lo dico a **te**, non a **lui**.*"
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Doppelpronomen",
+     "blocks": [
+      {
+       "p": "Treffen zwei Pronomen zusammen, wird *mi, ti, ci, vi* zu **me, te, ce, ve**, und *gli/le* zu **glie-**: *Me lo dai?* *Glielo dico.* (= ich sage es ihm/ihr)"
+      },
+      {
+       "p": "Im Passato prossimo richtet sich das Partizip nach *lo, la, li, le*: *La pizza? L'ho mangiat**a**.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Ti amo.",
+         "de": "Ich liebe dich."
+        },
+        {
+         "it": "Gli telefono domani.",
+         "de": "Ich rufe ihn morgen an."
+        },
+        {
+         "it": "Puoi aiutarmi?",
+         "de": "Kannst du mir helfen?"
+        },
+        {
+         "it": "Me lo puoi dare?",
+         "de": "Kannst du es mir geben?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Vedo lo.*",
+         "right": "**Lo vedo.**",
+         "why": "Das Pronomen steht vor dem Verb."
+        },
+        {
+         "wrong": "*Le telefono a Marco.*",
+         "right": "**Gli telefono.**",
+         "why": "Für „ihm“ steht gli, für „ihr“ le."
+        },
+        {
+         "wrong": "*Vieni con mi?*",
+         "right": "**Vieni con me?**",
+         "why": "Nach Präpositionen die betonte Form."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ci-ne",
+   "title": "ci und ne",
+   "short": "dort, daran – davon",
+   "group": "Pronomen",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 6",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**ci** ersetzt einen Ort oder eine Ergänzung mit *a*: *Vai a Roma? – Sì, **ci** vado.* *Pensi al viaggio? – Sì, **ci** penso.*"
+      },
+      {
+       "p": "**ne** ersetzt eine Menge oder eine Ergänzung mit *di*: *Quanti figli hai? – **Ne** ho due.* *Parliamo del film? – Sì, **ne** parliamo.*"
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Feste Ausdrücke mit ci",
+     "blocks": [
+      {
+       "list": [
+        "**c'è / ci sono** = es gibt: *C'è un problema.* *Ci sono tante persone.*",
+        "**volerci** = brauchen (Zeit, Dinge): ***Ci vuole** un'ora.* ***Ci vogliono** due ore.*",
+        "**metterci** = (selbst) brauchen: ***Ci metto** dieci minuti.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Ci vado domani.",
+         "de": "Ich gehe morgen hin."
+        },
+        {
+         "it": "Ne vorrei un chilo.",
+         "de": "Ich hätte gern ein Kilo davon."
+        },
+        {
+         "it": "Non ne ho idea.",
+         "de": "Ich habe keine Ahnung."
+        },
+        {
+         "it": "C'è un bar qui vicino?",
+         "de": "Gibt es hier in der Nähe eine Bar?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ho due.*",
+         "right": "**Ne ho due.**",
+         "why": "Bei Mengen ohne Nomen braucht man ne."
+        },
+        {
+         "wrong": "*È un bar qui?*",
+         "right": "**C'è un bar qui?**",
+         "why": "„Es gibt“ heißt c'è."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fragen",
+   "title": "Fragen",
+   "short": "Satzmelodie und Fragewörter",
+   "group": "Satz",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 11",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Eine Ja/Nein-Frage unterscheidet sich vom Aussagesatz oft **nur durch die Satzmelodie**: *Parli italiano.* – *Parli italiano?* Die Wortstellung bleibt gleich."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Fragewörter",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "",
+         ""
+        ],
+        "rows": [
+         [
+          "chi?",
+          "wer? wen?"
+         ],
+         [
+          "che cosa? / cosa?",
+          "was?"
+         ],
+         [
+          "quale? (qual è)",
+          "welcher?"
+         ],
+         [
+          "quanto/a/i/e?",
+          "wie viel? wie viele?"
+         ],
+         [
+          "dove?",
+          "wo? wohin?"
+         ],
+         [
+          "quando?",
+          "wann?"
+         ],
+         [
+          "come?",
+          "wie?"
+         ],
+         [
+          "perché?",
+          "warum? (auch: weil)"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Das Subjekt steht nach Fragewörtern meist **hinter** dem Verb: *Dove abita Marco?*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Come ti chiami?",
+         "de": "Wie heißt du?"
+        },
+        {
+         "it": "Quanto costa?",
+         "de": "Wie viel kostet das?"
+        },
+        {
+         "it": "Dov'è la stazione?",
+         "de": "Wo ist der Bahnhof?"
+        },
+        {
+         "it": "Qual è il tuo numero?",
+         "de": "Was ist deine Nummer?"
+        },
+        {
+         "it": "Perché non vieni? – Perché sono stanco.",
+         "de": "Warum kommst du nicht? – Weil ich müde bin."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Quale è …?*",
+         "right": "**Qual è …?**",
+         "why": "Vor è wird quale ohne Apostroph verkürzt."
+        },
+        {
+         "wrong": "*Quanto costano la pizza?*",
+         "right": "**Quanto costa la pizza?**",
+         "why": "Das Verb richtet sich nach der Sache."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relativ",
+   "title": "Relativpronomen",
+   "short": "che, cui, il quale",
+   "group": "Satz",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 12",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**che** ist das Allzweck-Relativpronomen für Subjekt und direktes Objekt – für Personen und Sachen, Einzahl und Mehrzahl: *il ragazzo **che** parla*, *il libro **che** leggo*."
+      },
+      {
+       "p": "Nach einer Präposition steht **cui**: *la città **in cui** abito*, *l'amico **con cui** esco*, *il motivo **per cui** …*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "il quale",
+     "blocks": [
+      {
+       "p": "**il quale / la quale / i quali / le quali** ersetzt *che* oder *cui*, vor allem in geschriebener Sprache, wenn sonst unklar ist, worauf es sich bezieht: *la sorella di Marco, **la quale** vive a Roma*."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "La donna che vedi è mia zia.",
+         "de": "Die Frau, die du siehst, ist meine Tante."
+        },
+        {
+         "it": "Il film che abbiamo visto era bello.",
+         "de": "Der Film, den wir gesehen haben, war schön."
+        },
+        {
+         "it": "È la ragione per cui sono qui.",
+         "de": "Das ist der Grund, warum ich hier bin."
+        },
+        {
+         "it": "la casa in cui sono nato",
+         "de": "das Haus, in dem ich geboren bin"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*la città in che abito*",
+         "right": "**la città in cui abito**",
+         "why": "Nach Präposition steht cui."
+        },
+        {
+         "wrong": "*il ragazzo cui parla*",
+         "right": "**il ragazzo che parla**",
+         "why": "Ohne Präposition steht che."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verneinung",
+   "title": "Die Verneinung",
+   "short": "non, non … mai, niente, nessuno",
+   "group": "Satz",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 10",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**non** steht direkt vor dem Verb (und vor unbetonten Pronomen): *Non lo so.*"
+      },
+      {
+       "p": "Weitere Verneinungswörter stehen **nach** dem Verb, **non** bleibt trotzdem davor – eine doppelte Verneinung ist im Italienischen richtig."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         ""
+        ],
+        "rows": [
+         [
+          "non … mai",
+          "nie"
+         ],
+         [
+          "non … niente / nulla",
+          "nichts"
+         ],
+         [
+          "non … nessuno",
+          "niemand"
+         ],
+         [
+          "non … più",
+          "nicht mehr"
+         ],
+         [
+          "non … ancora",
+          "noch nicht"
+         ],
+         [
+          "non … neanche",
+          "nicht einmal, auch nicht"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Steht das Verneinungswort **am Satzanfang**, fällt *non* weg: ***Nessuno** è venuto.* ***Niente** è impossibile.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Non parlo tedesco.",
+         "de": "Ich spreche kein Deutsch."
+        },
+        {
+         "it": "Non vado mai al cinema.",
+         "de": "Ich gehe nie ins Kino."
+        },
+        {
+         "it": "Non ho visto nessuno.",
+         "de": "Ich habe niemanden gesehen."
+        },
+        {
+         "it": "Non abito più qui.",
+         "de": "Ich wohne nicht mehr hier."
+        },
+        {
+         "it": "Non ho capito niente.",
+         "de": "Ich habe nichts verstanden."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ho visto nessuno.*",
+         "right": "**Non ho visto nessuno.**",
+         "why": "non vor dem Verb bleibt stehen."
+        },
+        {
+         "wrong": "*Io parlo non.*",
+         "right": "**Io non parlo.**",
+         "why": "non steht vor dem Verb."
+        },
+        {
+         "wrong": "*Non ho niente non.*",
+         "right": "**Non ho niente.**",
+         "why": "non nur einmal, vor dem Verb."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reflexiv",
+   "title": "Reflexive Verben",
+   "short": "mi chiamo, mi alzo",
+   "group": "Verben",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 16 und 18",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Reflexive Verben enden im Infinitiv auf **-si**: *chiamarsi, alzarsi, divertirsi*. Das Reflexivpronomen steht vor dem konjugierten Verb."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "alzarsi (aufstehen)"
+        ],
+        "rows": [
+         [
+          "io",
+          "**mi** alzo"
+         ],
+         [
+          "tu",
+          "**ti** alzi"
+         ],
+         [
+          "lui/lei",
+          "**si** alza"
+         ],
+         [
+          "noi",
+          "**ci** alziamo"
+         ],
+         [
+          "voi",
+          "**vi** alzate"
+         ],
+         [
+          "loro",
+          "**si** alzano"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Vergangenheit",
+     "blocks": [
+      {
+       "p": "Reflexive Verben bilden das Passato prossimo **immer mit essere**, das Partizip wird angeglichen: *Mi sono alzat**o**/alzat**a** presto.* *Ci siamo divertit**i**.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Mi chiamo Laura.",
+         "de": "Ich heiße Laura."
+        },
+        {
+         "it": "A che ora ti svegli?",
+         "de": "Um wie viel Uhr wachst du auf?"
+        },
+        {
+         "it": "Ci vediamo domani!",
+         "de": "Wir sehen uns morgen!"
+        },
+        {
+         "it": "Si è sposata l'anno scorso.",
+         "de": "Sie hat letztes Jahr geheiratet."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ho alzato presto.*",
+         "right": "**Mi sono alzato presto.**",
+         "why": "Reflexiv immer mit essere und Pronomen."
+        },
+        {
+         "wrong": "*Io chiamo Laura.*",
+         "right": "**Mi chiamo Laura.**",
+         "why": "Ohne mi heißt es „Ich rufe Laura“."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenses",
+   "title": "Die Zeiten im Überblick",
+   "short": "Was du zum Sprechen und Verstehen brauchst",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 16–23",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die sieben Zeitformen des Trainers",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Zeitform",
+         "Beispiel",
+         "wofür?"
+        ],
+        "rows": [
+         [
+          "Presente",
+          "parlo",
+          "jetzt, immer, oft auch für die nahe Zukunft"
+         ],
+         [
+          "Passato prossimo",
+          "ho parlato, sono andato",
+          "abgeschlossene Ereignisse"
+         ],
+         [
+          "Imperfetto",
+          "parlavo, ero",
+          "Beschreibung, Gewohnheit, Hintergrund"
+         ],
+         [
+          "Trapassato prossimo",
+          "avevo parlato",
+          "noch früher als die Vergangenheit"
+         ],
+         [
+          "Futuro semplice",
+          "parlerò",
+          "Zukunft, Vermutung"
+         ],
+         [
+          "Condizionale",
+          "parlerei",
+          "höfliche Bitte, Wunsch, Bedingung"
+         ],
+         [
+          "Congiuntivo presente",
+          "che io parli",
+          "nach Meinung, Wunsch, Gefühl (penso che …)"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So hängen sie zusammen",
+     "blocks": [
+      {
+       "list": [
+        "Futuro und Condizionale haben **denselben Stamm**: *sarò – sarei*, *andrò – andrei*.",
+        "Passato prossimo und Trapassato prossimo bilden sich gleich: **avere/essere + Partizip** – einmal im Präsens, einmal im Imperfekt.",
+        "Der Congiuntivo baut auf der **io-Form des Präsens** auf: *vengo → che io venga*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Womit anfangen?",
+     "blocks": [
+      {
+       "p": "Für den Alltag reichen zuerst **Presente**, **Passato prossimo** und **Imperfetto** – genau das sind die ersten drei Stufen im Zeiten-Einstieg. Danach die Zukunft und *vorrei* (Condizionale) für höfliche Bitten."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Oggi lavoro.",
+         "de": "Heute arbeite ich."
+        },
+        {
+         "it": "Ieri ho lavorato.",
+         "de": "Gestern habe ich gearbeitet."
+        },
+        {
+         "it": "Da bambino lavoravo poco.",
+         "de": "Als Kind habe ich wenig gearbeitet."
+        },
+        {
+         "it": "Domani lavorerò.",
+         "de": "Morgen werde ich arbeiten."
+        },
+        {
+         "it": "Vorrei un caffè.",
+         "de": "Ich hätte gern einen Kaffee."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Erzählen funktioniert mit zwei Zeiten: **Imperfetto** für die Kulisse („es regnete, ich war müde“), **Passato prossimo** für das, was passiert ist („dann ist er gekommen“)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-praesens",
+   "title": "Gegenwart (Presente)",
+   "short": "io parlo, tu parli, noi parliamo",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 16–17",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Es gibt drei Verbgruppen nach der Infinitiv-Endung. Der Stamm bleibt, die Endung zeigt die Person."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parlare",
+         "vendere",
+         "dormire",
+         "finire (-isc-)"
+        ],
+        "rows": [
+         [
+          "io",
+          "parlo",
+          "vendo",
+          "dormo",
+          "finisco"
+         ],
+         [
+          "tu",
+          "parli",
+          "vendi",
+          "dormi",
+          "finisci"
+         ],
+         [
+          "lui/lei",
+          "parla",
+          "vende",
+          "dorme",
+          "finisce"
+         ],
+         [
+          "noi",
+          "parliamo",
+          "vendiamo",
+          "dormiamo",
+          "finiamo"
+         ],
+         [
+          "voi",
+          "parlate",
+          "vendete",
+          "dormite",
+          "finite"
+         ],
+         [
+          "loro",
+          "parlano",
+          "vendono",
+          "dormono",
+          "finiscono"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Das Subjektpronomen lässt man meist weg – die Endung sagt schon, wer gemeint ist: ***Parlo** italiano.*"
+      },
+      {
+       "p": "Viele -ire-Verben schieben **-isc-** ein (außer bei noi und voi): *capire, finire, preferire, pulire*."
+      },
+      {
+       "p": "Schreibregeln: Bei **-care/-gare** kommt vor i ein **h** dazu (*cerchi, paghiamo*), bei **-iare** wird doppeltes i nur einmal geschrieben (*mangi, studiamo*)."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man die Gegenwart?",
+     "blocks": [
+      {
+       "list": [
+        "Für jetzt und für Gewohnheiten: *Lavoro a Milano.*",
+        "Oft auch für die nahe Zukunft: ***Domani vado** al mare.*",
+        "Mit **da** für etwas, das noch andauert: ***Studio** italiano **da** un anno* = Ich lerne seit einem Jahr Italienisch."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Abito a Vienna.",
+         "de": "Ich wohne in Wien."
+        },
+        {
+         "it": "Che cosa fai stasera?",
+         "de": "Was machst du heute Abend?"
+        },
+        {
+         "it": "Capisco tutto.",
+         "de": "Ich verstehe alles."
+        },
+        {
+         "it": "Andiamo al cinema?",
+         "de": "Gehen wir ins Kino?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Unregelmäßige Verben",
+     "blocks": [
+      {
+       "p": "Die häufigsten Verben sind unregelmäßig: *essere (sono, sei, è …), avere (ho, hai, ha …), fare (faccio), andare (vado), venire (vengo), stare (sto), dire (dico), potere (posso), volere (voglio), dovere (devo), uscire (esco)*. Der Zeiten-Trainer zeigt dir ihre Formen."
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*io parlare*",
+         "right": "**io parlo**",
+         "why": "Das Verb muss konjugiert werden."
+        },
+        {
+         "wrong": "*tu cerci*",
+         "right": "**tu cerchi**",
+         "why": "-care: vor i ein h, damit c hart bleibt."
+        },
+        {
+         "wrong": "*io capo*",
+         "right": "**io capisco**",
+         "why": "capire gehört zu den -isc-Verben."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Die loro-Form wird auf derselben Silbe betont wie die io-Form: *PARlo – PARlano*, *ABito – ABitano*. Nicht *abiTAno*!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-perfekt",
+   "title": "Perfekt (Passato prossimo)",
+   "short": "ho parlato, sono andato",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 18",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Passato prossimo = **avere** oder **essere** im Präsens + **Partizip**."
+      },
+      {
+       "table": {
+        "head": [
+         "Gruppe",
+         "Partizip"
+        ],
+        "rows": [
+         [
+          "-are",
+          "parl**ato**"
+         ],
+         [
+          "-ere",
+          "vend**uto**"
+         ],
+         [
+          "-ire",
+          "dorm**ito**"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Viele häufige Partizipien sind unregelmäßig: *fatto, detto, visto, preso, messo, letto, scritto, aperto, chiuso, rimasto, venuto, nato, morto, stato*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So bildest du es",
+     "blocks": [
+      {
+       "p": "*Ho mangiato una pizza.* *Abbiamo visto un film.*"
+      },
+      {
+       "p": "Mit **essere** wird das Partizip angeglichen wie ein Adjektiv: *Marco è andat**o***, *Anna è andat**a***, *Siamo andat**i***, *Le ragazze sono andat**e***."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "avere oder essere?",
+     "blocks": [
+      {
+       "list": [
+        "**avere**: die meisten Verben, vor allem alle, die ein direktes Objekt haben können (*mangiare, fare, vedere*).",
+        "**essere**: Verben der Bewegung zu einem Ziel und der Veränderung (*andare, venire, arrivare, partire, tornare, uscire, entrare, nascere, morire, diventare*), Zustand (*stare, rimanere, essere*), alle reflexiven Verben und *piacere*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Ieri ho lavorato tanto.",
+         "de": "Gestern habe ich viel gearbeitet."
+        },
+        {
+         "it": "Sono arrivata alle otto.",
+         "de": "Ich bin um acht angekommen. (Frau)"
+        },
+        {
+         "it": "Avete già mangiato?",
+         "de": "Habt ihr schon gegessen?"
+        },
+        {
+         "it": "I ragazzi sono usciti.",
+         "de": "Die Jungs sind ausgegangen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Passato prossimo oder Imperfetto?",
+     "blocks": [
+      {
+       "p": "Passato prossimo für **abgeschlossene Ereignisse** („was ist passiert?“), Imperfetto für **Beschreibung und Gewohnheit** („wie war es?“): *Mentre **dormivo**, **è suonato** il telefono.*"
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Ho andato a Roma.*",
+         "right": "**Sono andato a Roma.**",
+         "why": "andare bildet das Perfekt mit essere."
+        },
+        {
+         "wrong": "*Anna è andato.*",
+         "right": "**Anna è andata.**",
+         "why": "Mit essere wird angeglichen."
+        },
+        {
+         "wrong": "*Ho facciuto.*",
+         "right": "**Ho fatto.**",
+         "why": "fare hat das Partizip fatto."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Frag dich bei Bewegung: Gibt es ein Ziel oder eine Veränderung? Dann **essere**. Bei allem mit Objekt: **avere**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-imperfekt",
+   "title": "Imperfekt (Imperfetto)",
+   "short": "parlavo, ero",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 19",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Infinitiv ohne **-re** + **-vo, -vi, -va, -vamo, -vate, -vano**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parlare",
+         "vedere",
+         "dormire",
+         "essere"
+        ],
+        "rows": [
+         [
+          "io",
+          "parlavo",
+          "vedevo",
+          "dormivo",
+          "ero"
+         ],
+         [
+          "tu",
+          "parlavi",
+          "vedevi",
+          "dormivi",
+          "eri"
+         ],
+         [
+          "lui/lei",
+          "parlava",
+          "vedeva",
+          "dormiva",
+          "era"
+         ],
+         [
+          "noi",
+          "parlavamo",
+          "vedevamo",
+          "dormivamo",
+          "eravamo"
+         ],
+         [
+          "voi",
+          "parlavate",
+          "vedevate",
+          "dormivate",
+          "eravate"
+         ],
+         [
+          "loro",
+          "parlavano",
+          "vedevano",
+          "dormivano",
+          "erano"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Das Imperfetto ist fast immer regelmäßig. Ausnahmen: **essere** (ero …) und ein paar Verben mit altem Stamm: *fare → facevo, dire → dicevo, bere → bevevo, tradurre → traducevo*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man es?",
+     "blocks": [
+      {
+       "list": [
+        "Beschreibung in der Vergangenheit: *Era una bella giornata.*",
+        "Gewohnheiten: *Da bambino **andavo** sempre al mare.*",
+        "Hintergrund, während etwas passiert: ***Leggevo** quando è arrivato Luca.*",
+        "Höfliche Bitte: ***Volevo** chiedere …* = Ich wollte fragen …"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Quando ero piccolo, abitavo in campagna.",
+         "de": "Als ich klein war, wohnte ich auf dem Land."
+        },
+        {
+         "it": "Faceva freddo.",
+         "de": "Es war kalt."
+        },
+        {
+         "it": "Ogni estate andavamo in Sicilia.",
+         "de": "Jeden Sommer fuhren wir nach Sizilien."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*fava*",
+         "right": "**faceva**",
+         "why": "fare bildet das Imperfetto mit dem alten Stamm face-."
+        },
+        {
+         "wrong": "*essevo*",
+         "right": "**ero**",
+         "why": "essere ist unregelmäßig."
+        },
+        {
+         "wrong": "*Da bambino sono andato sempre al mare.*",
+         "right": "**… andavo sempre al mare.**",
+         "why": "Gewohnheit → Imperfetto."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Signalwörter für das Imperfetto: *sempre, ogni giorno, di solito, mentre, da bambino*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-plusq",
+   "title": "Vorvergangenheit (Trapassato prossimo)",
+   "short": "avevo parlato, ero andato",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 19",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Trapassato prossimo = **avere** oder **essere** im **Imperfetto** + Partizip. Die Wahl des Hilfsverbs und die Angleichung funktionieren wie im Passato prossimo."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "*avevo, avevi, aveva, avevamo, avevate, avevano* + *mangiato* · *ero, eri, era, eravamo, eravate, erano* + *andato/a/i/e*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man sie?",
+     "blocks": [
+      {
+       "p": "Für etwas, das **vor** einem anderen vergangenen Ereignis passiert war: *Quando sono arrivato, il treno **era** già **partito**.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Non avevo mai visto il mare.",
+         "de": "Ich hatte noch nie das Meer gesehen."
+        },
+        {
+         "it": "Lei era già uscita.",
+         "de": "Sie war schon gegangen."
+        },
+        {
+         "it": "Avevamo prenotato un tavolo.",
+         "de": "Wir hatten einen Tisch reserviert."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Quando sono arrivato, il treno è già partito.*",
+         "right": "**… era già partito.**",
+         "why": "Das frühere Ereignis steht im Trapassato."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Deutsch „hatte/war … + Partizip“ = Italienisch „avevo/ero … + Partizip“ – fast eins zu eins."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-futur",
+   "title": "Zukunft (Futuro semplice)",
+   "short": "parlerò, sarò",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 21",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Futur-Stamm + **-ò, -ai, -à, -emo, -ete, -anno**. Der Stamm ist der Infinitiv ohne -e, bei -are-Verben wird das a zu **e**."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parlare",
+         "vendere",
+         "dormire"
+        ],
+        "rows": [
+         [
+          "io",
+          "parlerò",
+          "venderò",
+          "dormirò"
+         ],
+         [
+          "tu",
+          "parlerai",
+          "venderai",
+          "dormirai"
+         ],
+         [
+          "lui/lei",
+          "parlerà",
+          "venderà",
+          "dormirà"
+         ],
+         [
+          "noi",
+          "parleremo",
+          "venderemo",
+          "dormiremo"
+         ],
+         [
+          "voi",
+          "parlerete",
+          "venderete",
+          "dormirete"
+         ],
+         [
+          "loro",
+          "parleranno",
+          "venderanno",
+          "dormiranno"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Schreibregeln: *cercare → cercherò*, *pagare → pagherò* (h bleibt hart), *mangiare → mangerò*, *cominciare → comincerò* (i fällt weg)."
+      },
+      {
+       "p": "Unregelmäßige Stämme: *essere → sar-*, *avere → avr-*, *andare → andr-*, *venire → verr-*, *volere → vorr-*, *potere → potr-*, *dovere → dovr-*, *sapere → sapr-*, *vedere → vedr-*, *fare → far-*, *bere → berr-*, *rimanere → rimarr-*, *tenere → terr-*."
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man sie?",
+     "blocks": [
+      {
+       "list": [
+        "Für Pläne und Vorhersagen: *L'anno prossimo **andrò** in Italia.*",
+        "Für Vermutungen: *Dov'è Marco? – **Sarà** a casa.* = Er wird wohl zu Hause sein.",
+        "Für die nahe Zukunft reicht oft das Präsens: *Domani vado al mare.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Ti chiamerò stasera.",
+         "de": "Ich rufe dich heute Abend an."
+        },
+        {
+         "it": "Che tempo farà domani?",
+         "de": "Wie wird morgen das Wetter?"
+        },
+        {
+         "it": "Saranno le dieci.",
+         "de": "Es wird etwa zehn Uhr sein."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*parlarò*",
+         "right": "**parlerò**",
+         "why": "Bei -are wird a zu e."
+        },
+        {
+         "wrong": "*anderò*",
+         "right": "**andrò**",
+         "why": "andare hat einen verkürzten Stamm."
+        },
+        {
+         "wrong": "*cercerò*",
+         "right": "**cercherò**",
+         "why": "h, damit c hart bleibt."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Die Einzahl-Endungen klingen wie *avere* im Präsens: *ho, hai, ha* → *-ò, -ai, -à*; *hanno* → *-anno*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-kond",
+   "title": "Bedingungsform (Condizionale)",
+   "short": "vorrei, sarebbe",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 22",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Futur-Stamm + **-ei, -esti, -ebbe, -emmo, -este, -ebbero**. Alle Unregelmäßigkeiten des Futuro gelten genauso: *sarei, avrei, andrei, vorrei, potrei*."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "",
+         "parlare",
+         "volere",
+         "essere"
+        ],
+        "rows": [
+         [
+          "io",
+          "parlerei",
+          "vorrei",
+          "sarei"
+         ],
+         [
+          "tu",
+          "parleresti",
+          "vorresti",
+          "saresti"
+         ],
+         [
+          "lui/lei",
+          "parlerebbe",
+          "vorrebbe",
+          "sarebbe"
+         ],
+         [
+          "noi",
+          "parleremmo",
+          "vorremmo",
+          "saremmo"
+         ],
+         [
+          "voi",
+          "parlereste",
+          "vorreste",
+          "sareste"
+         ],
+         [
+          "loro",
+          "parlerebbero",
+          "vorrebbero",
+          "sarebbero"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann benutzt man es?",
+     "blocks": [
+      {
+       "list": [
+        "Höfliche Bitte: ***Vorrei** un caffè.* ***Potrebbe** aiutarmi?*",
+        "Wunsch: *Mi **piacerebbe** viaggiare.*",
+        "Rat: ***Dovresti** riposare.* = Du solltest dich ausruhen.",
+        "Ungesichertes, z. B. in Nachrichten: *Il ministro **sarebbe** malato.*"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Vorrei prenotare un tavolo.",
+         "de": "Ich möchte einen Tisch reservieren."
+        },
+        {
+         "it": "Sarebbe bello!",
+         "de": "Das wäre schön!"
+        },
+        {
+         "it": "Al tuo posto andrei dal medico.",
+         "de": "An deiner Stelle würde ich zum Arzt gehen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*voglio un caffè* (beim Bestellen)",
+         "right": "**vorrei un caffè**",
+         "why": "Mit vorrei klingt es höflich."
+        },
+        {
+         "wrong": "*noi parleremo* (würden)",
+         "right": "**noi parleremmo**",
+         "why": "Condizionale mit doppeltem m – parleremo ist Futur."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Futur und Condizionale unterscheiden sich bei noi nur durch ein **m**: *parleremo* (werden) – *parleremmo* (würden)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tense-cong",
+   "title": "Konjunktiv (Congiuntivo presente)",
+   "short": "che io parli, che tu venga",
+   "group": "Zeiten",
+   "practice": "tense",
+   "source": "Themen nach Langenscheidt, Kap. 23",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Der Congiuntivo steht in Nebensätzen mit **che** nach Ausdrücken der Meinung, des Wunsches, des Gefühls und des Zweifels."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parlare",
+         "vendere",
+         "dormire",
+         "finire"
+        ],
+        "rows": [
+         [
+          "che io/tu/lui",
+          "parli",
+          "venda",
+          "dorma",
+          "finisca"
+         ],
+         [
+          "che noi",
+          "parliamo",
+          "vendiamo",
+          "dormiamo",
+          "finiamo"
+         ],
+         [
+          "che voi",
+          "parliate",
+          "vendiate",
+          "dormiate",
+          "finiate"
+         ],
+         [
+          "che loro",
+          "parlino",
+          "vendano",
+          "dormano",
+          "finiscano"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "list": [
+        "-are-Verben bekommen **-i**, -ere/-ire-Verben **-a** – also genau „umgekehrt“ zum Präsens.",
+        "Die drei Einzahlformen sind gleich – deshalb steht oft das Pronomen dabei: *che **tu** venga*.",
+        "**noi** ist wie im Präsens, **voi** endet auf -iate, **loro** = Einzahl + -no.",
+        "Unregelmäßige Verben bauen auf der io-Form auf: *vengo → venga*, *faccio → faccia*, *vado → vada*, *esco → esca*. Ganz eigen sind *essere → sia*, *avere → abbia*, *sapere → sappia*, *dare → dia*, *stare → stia*."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "when",
+     "title": "Wann braucht man ihn?",
+     "blocks": [
+      {
+       "list": [
+        "Meinung: *Penso che, credo che, mi sembra che …*",
+        "Wunsch und Wille: *Voglio che, spero che …*",
+        "Gefühl: *Sono contento che, ho paura che …*",
+        "Unpersönlich: *È importante che, bisogna che, è meglio che …*",
+        "Nach *benché/sebbene* (obwohl), *perché* (damit), *prima che* (bevor)."
+       ]
+      },
+      {
+       "p": "Bei Tatsachen nach *so che, è vero che, sono sicuro che* steht dagegen der normale Indikativ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Penso che sia vero.",
+         "de": "Ich glaube, dass es stimmt."
+        },
+        {
+         "it": "Spero che tu stia bene.",
+         "de": "Ich hoffe, dass es dir gut geht."
+        },
+        {
+         "it": "È meglio che andiamo.",
+         "de": "Es ist besser, dass wir gehen."
+        },
+        {
+         "it": "Voglio che tu venga.",
+         "de": "Ich will, dass du kommst."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Penso che è vero.*",
+         "right": "**Penso che sia vero.**",
+         "why": "Nach penso che steht der Congiuntivo."
+        },
+        {
+         "wrong": "*che lui parla* (nach spero)",
+         "right": "**che lui parli**",
+         "why": "-are-Verben: Endung -i."
+        },
+        {
+         "wrong": "*Voglio che vengo.*",
+         "right": "**Voglio venire.**",
+         "why": "Gleiches Subjekt: Infinitiv statt che-Satz."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Merke dir zuerst die vier Formen, die man ständig hört: ***sia, abbia, vada, faccia*** – und die Signalwörter *penso che, spero che, è importante che*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imperativ",
+   "title": "Imperativ",
+   "short": "Mangia! Non mangiare! Mi scusi!",
+   "group": "Verben",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 24",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "",
+         "parlare",
+         "prendere",
+         "sentire"
+        ],
+        "rows": [
+         [
+          "tu",
+          "parla!",
+          "prendi!",
+          "senti!"
+         ],
+         [
+          "noi",
+          "parliamo!",
+          "prendiamo!",
+          "sentiamo!"
+         ],
+         [
+          "voi",
+          "parlate!",
+          "prendete!",
+          "sentite!"
+         ],
+         [
+          "Lei (Höflichkeit)",
+          "parli!",
+          "prenda!",
+          "senta!"
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Für **tu** gilt: -are-Verben enden auf **-a**, alle anderen wie im Präsens auf **-i**. Die Höflichkeitsform **Lei** ist der Congiuntivo: *Senta, scusi!*"
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "Verneinung und Pronomen",
+     "blocks": [
+      {
+       "p": "Verneint bei **tu**: **non + Infinitiv**: ***Non parlare!*** *Non preoccuparti!* Bei den anderen Personen nur *non* davor: *Non parlate!*"
+      },
+      {
+       "p": "Pronomen werden bei tu/noi/voi **angehängt**: *Dimmi!* *Aspettami!* *Andiamoci!* Bei Lei stehen sie davor: *Mi scusi!*"
+      }
+     ]
+    },
+    {
+     "type": "exceptions",
+     "title": "Kurze Formen",
+     "blocks": [
+      {
+       "p": "*andare → va'*, *dare → da'*, *dire → di'*, *fare → fa'*, *stare → sta'*. Mit Pronomen verdoppelt sich der Konsonant: ***Dimmi!*** *Fammi vedere!*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Guarda!",
+         "de": "Schau!"
+        },
+        {
+         "it": "Mi scusi, dov'è il bagno?",
+         "de": "Entschuldigen Sie, wo ist die Toilette?"
+        },
+        {
+         "it": "Non ti preoccupare!",
+         "de": "Mach dir keine Sorgen!"
+        },
+        {
+         "it": "Andiamo!",
+         "de": "Gehen wir!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Non parla!* (zu du)",
+         "right": "**Non parlare!**",
+         "why": "Verneinter Imperativ bei tu: non + Infinitiv."
+        },
+        {
+         "wrong": "*Scusa!* (zu Fremden)",
+         "right": "**Scusi!**",
+         "why": "Höflichkeitsform Lei."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modalverben",
+   "title": "Modalverben",
+   "short": "potere, volere, dovere, sapere",
+   "group": "Verben",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 26",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Modalverben stehen mit einem **Infinitiv** ohne Präposition: *Posso entrare?* *Devo lavorare.* *Vuoi venire?*"
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "potere",
+         "volere",
+         "dovere"
+        ],
+        "rows": [
+         [
+          "io",
+          "posso",
+          "voglio",
+          "devo"
+         ],
+         [
+          "tu",
+          "puoi",
+          "vuoi",
+          "devi"
+         ],
+         [
+          "lui/lei",
+          "può",
+          "vuole",
+          "deve"
+         ],
+         [
+          "noi",
+          "possiamo",
+          "vogliamo",
+          "dobbiamo"
+         ],
+         [
+          "voi",
+          "potete",
+          "volete",
+          "dovete"
+         ],
+         [
+          "loro",
+          "possono",
+          "vogliono",
+          "devono"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "potere oder sapere?",
+     "blocks": [
+      {
+       "p": "**sapere** + Infinitiv = etwas **gelernt haben** (können): *So nuotare.* **potere** = die Möglichkeit oder Erlaubnis haben: *Oggi non posso nuotare, piove.*"
+      },
+      {
+       "p": "Im Passato prossimo nimmt das Modalverb gern das Hilfsverb des folgenden Verbs: *Sono dovuto partire.* – *Ho dovuto lavorare.*"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Posso pagare con la carta?",
+         "de": "Kann ich mit Karte zahlen?"
+        },
+        {
+         "it": "Devo andare.",
+         "de": "Ich muss gehen."
+        },
+        {
+         "it": "Sai cucinare?",
+         "de": "Kannst du kochen?"
+        },
+        {
+         "it": "Vuoi qualcosa da bere?",
+         "de": "Willst du etwas trinken?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Posso parlare italiano* (gelernt)",
+         "right": "**So parlare italiano**",
+         "why": "Gelerntes Können: sapere."
+        },
+        {
+         "wrong": "*Devo di lavorare.*",
+         "right": "**Devo lavorare.**",
+         "why": "Kein di nach Modalverben."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "si",
+   "title": "Die unpersönliche Form mit si",
+   "short": "man",
+   "group": "Verben",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 25 und 27",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "**si** + Verb in der 3. Person entspricht dem deutschen **man**: *In Italia **si mangia** bene.*"
+      },
+      {
+       "p": "Steht ein Nomen in der Mehrzahl dabei, steht auch das Verb in der Mehrzahl: ***Si vendono** case.* = Häuser zu verkaufen."
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "In zusammengesetzten Zeiten steht **essere**: ***Si è mangiato** bene.*"
+      },
+      {
+       "p": "Mit Reflexivverben wird es zu **ci si**: ***Ci si alza** presto.* = Man steht früh auf."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Come si dice in italiano?",
+         "de": "Wie sagt man das auf Italienisch?"
+        },
+        {
+         "it": "Qui si parla tedesco.",
+         "de": "Hier spricht man Deutsch."
+        },
+        {
+         "it": "Non si fuma.",
+         "de": "Rauchen verboten."
+        },
+        {
+         "it": "Si affittano camere.",
+         "de": "Zimmer zu vermieten."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Si vende case.*",
+         "right": "**Si vendono case.**",
+         "why": "Bei Mehrzahl-Nomen steht das Verb in der Mehrzahl."
+        },
+        {
+         "wrong": "*Uno dice …*",
+         "right": "**Si dice …**",
+         "why": "„man sagt“ heißt si dice."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passato-remoto",
+   "title": "Passato remoto",
+   "short": "parlò, fu, ebbe – die Erzählzeit",
+   "group": "Zeiten",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 20",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "p": "Das Passato remoto ist die Vergangenheit für **abgeschlossene, weit zurückliegende** Ereignisse – in Büchern, Geschichte und Märchen. Im Gespräch benutzt man in Norditalien fast nur das Passato prossimo, im Süden hört man das remoto auch im Alltag."
+      },
+      {
+       "table": {
+        "head": [
+         "",
+         "parlare",
+         "vendere",
+         "dormire"
+        ],
+        "rows": [
+         [
+          "io",
+          "parlai",
+          "vendei",
+          "dormii"
+         ],
+         [
+          "tu",
+          "parlasti",
+          "vendesti",
+          "dormisti"
+         ],
+         [
+          "lui/lei",
+          "parlò",
+          "vendé",
+          "dormì"
+         ],
+         [
+          "noi",
+          "parlammo",
+          "vendemmo",
+          "dormimmo"
+         ],
+         [
+          "voi",
+          "parlaste",
+          "vendeste",
+          "dormiste"
+         ],
+         [
+          "loro",
+          "parlarono",
+          "venderono",
+          "dormirono"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So erkennst du es",
+     "blocks": [
+      {
+       "p": "Viele häufige Verben sind unregelmäßig, vor allem in der 3. Person: *essere → fu, furono*, *avere → ebbe, ebbero*, *fare → fece*, *dire → disse*, *venire → venne*, *vedere → vide*, *prendere → prese*, *nascere → nacque*."
+      },
+      {
+       "p": "Zum Lesen genügt es, die Formen zu **erkennen** – sprechen musst du sie nicht."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Dante nacque a Firenze.",
+         "de": "Dante wurde in Florenz geboren."
+        },
+        {
+         "it": "C'era una volta un re che ebbe tre figli.",
+         "de": "Es war einmal ein König, der drei Söhne hatte."
+        },
+        {
+         "it": "La guerra finì nel 1945.",
+         "de": "Der Krieg endete 1945."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Endung **-ò** oder **-ì** mit Akzent am Ende (*parlò, finì*) oder **-arono/-irono**: Das ist fast immer Passato remoto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bedingung",
+   "title": "Bedingungssätze",
+   "short": "se + Präsens, se + Congiuntivo",
+   "group": "Satz",
+   "practice": null,
+   "source": "Themen nach Langenscheidt, Kap. 29",
+   "sections": [
+    {
+     "type": "rule",
+     "title": "Die Regel",
+     "blocks": [
+      {
+       "table": {
+        "head": [
+         "Fall",
+         "se-Satz",
+         "Hauptsatz"
+        ],
+        "rows": [
+         [
+          "wirklich (wenn)",
+          "Presente",
+          "Presente / Futuro"
+         ],
+         [
+          "möglich (falls, wenn … würde)",
+          "Congiuntivo imperfetto",
+          "Condizionale"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "type": "how",
+     "title": "So funktioniert's",
+     "blocks": [
+      {
+       "p": "Wirklich: ***Se piove, resto** a casa.* = Wenn es regnet, bleibe ich zu Hause."
+      },
+      {
+       "p": "Möglich oder nur gedacht: ***Se avessi** tempo, **verrei**.* = Wenn ich Zeit hätte, würde ich kommen."
+      },
+      {
+       "p": "Der Congiuntivo imperfetto ist leicht zu erkennen: *avessi, fossi, andassi, parlassi* (Stamm + **-ssi**). Am wichtigsten sind *se fossi* (wenn ich wäre) und *se avessi* (wenn ich hätte)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "title": "Beispiele",
+     "blocks": [
+      {
+       "examples": [
+        {
+         "it": "Se hai fame, mangia!",
+         "de": "Wenn du Hunger hast, iss!"
+        },
+        {
+         "it": "Se vieni, sono contenta.",
+         "de": "Wenn du kommst, freue ich mich."
+        },
+        {
+         "it": "Se fossi ricco, comprerei una casa al mare.",
+         "de": "Wenn ich reich wäre, würde ich ein Haus am Meer kaufen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistakes",
+     "title": "Typische Fehler",
+     "blocks": [
+      {
+       "mistakes": [
+        {
+         "wrong": "*Se avrei tempo …*",
+         "right": "**Se avessi tempo …**",
+         "why": "Nach se nie Condizionale."
+        },
+        {
+         "wrong": "*Se sarei te …*",
+         "right": "**Se fossi in te …**",
+         "why": "„An deiner Stelle“ = se fossi in te."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tip",
+     "title": "Merktipp",
+     "blocks": [
+      {
+       "p": "Nach **se** steht nie *-rei*: Das Condizionale gehört in den Hauptsatz."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
